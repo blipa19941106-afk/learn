@@ -52,6 +52,7 @@ import app.priors.model.Card
 import app.priors.model.Content
 import app.priors.model.DAY
 import app.priors.model.Guess
+import app.priors.model.UserStore
 import app.priors.model.cardKey
 
 data class Route(val name: String, val arg: String = "")
