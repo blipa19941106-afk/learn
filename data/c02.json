@@ -15,7 +15,7 @@
 "Treating a low-certainty rating as evidence of no effect."
 ],
 "u": "Read this as a lesson in how evidence standards drive conclusions. If you want to act, moderation of processed meat is a defensible hedge; nobody claims it is risky to eat less.",
-"d": "NutriRECS (Johnston, Guyatt and colleagues) hold that observational nutrition data justify only low certainty and that recommendations should reflect small absolute effects and people's preferences. Critics, including nutrition epidemiologists who wrote formal rebuttals, hold that consistent cohort evidence with plausible mechanisms is the best available and that GRADE downgrades it unfairly. The disagreement is about methodology, not about the numbers.",
+"d": "NutriRECS (Johnston, Guyatt and colleagues) hold that observational nutrition data justify only low certainty and that recommendations should reflect small absolute effects and people's preferences. Qian, Hu and colleagues reply that GRADE was designed for drug trials and systematically rates nutrition cohorts as low quality, that the panel misread the Women's Health Initiative as a meat-reduction trial when its intervention was a low-fat diet with only a small difference in meat intake, and that it discounted heterogeneity and left environmental effects out of scope. The disagreement is about method, not about the numbers.",
 "src": [
 [
 "Johnston BC, Zeraatkar D, Han MA, Vernooij RWM, Valli C, El Dib R, et al.; Guyatt GH",
@@ -25,11 +25,11 @@
 "10.7326/M19-1621"
 ],
 [
-"",
+"Qian F, Riddle MC, Wylie-Rosett J, Hu FB",
 2020,
-"Commentary arguing that the NutriRECS red and processed meat recommendations suffer from methodological limitations",
-"Full text on PubMed Central",
-"https://pmc.ncbi.nlm.nih.gov/articles/PMC6971786"
+"Red and processed meats and health risks: how strong is the evidence?",
+"Diabetes Care 43(2):265-271",
+"10.2337/dci19-0063"
 ]
 ],
 "q": [
