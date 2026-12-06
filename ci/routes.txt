@@ -1,2 +1,17 @@
 # name route [seed|scroll]
 today today seed
+today-b today scroll
+learn learn
+path path:read-a-study
+lesson lesson:rs-1 scroll
+explore explore
+area area:mind
+finding finding:mammography-screening scroll
+finding-es finding:venting-anger scroll
+review review
+you you
+night
+today-dark today
+finding-dark finding:bmi-mortality scroll
+guess guess
+settings settings
