@@ -204,9 +204,9 @@ null
 "pr": {
 "q": "In the NordICC trial, how many people had to be invited to colonoscopy to prevent one colorectal cancer over 10 years?",
 "o": [
-"45",
+"4,550",
 "455",
-"4,550"
+"45"
 ],
 "k": 1,
 "ord": true,
@@ -296,7 +296,7 @@ null
 "About 50% lower"
 ],
 "k": 1,
-"ord": true,
+"ord": false,
 "x": "About the same: HR 0.93 (95% CI 0.85 to 1.02)."
 }
 },
@@ -345,7 +345,7 @@ null
 "Clearly calmer"
 ],
 "k": 1,
-"ord": true,
+"ord": false,
 "x": "No detectable difference across 23 blinded studies."
 }
 },

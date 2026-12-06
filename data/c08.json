@@ -1,0 +1,157 @@
+[
+{
+"id": "forecasting-tournament",
+"a": "think",
+"s": "Judgement and decisions",
+"t": "Can forecasting be trained? The superforecaster studies",
+"c": "In a two-year geopolitical forecasting tournament, probability training, teamwork and grouping the best forecasters together appeared to improve accuracy; a 2024 reanalysis argues that much of the training and teaming benefit disappears once method variance is controlled.",
+"f": "In a tournament sponsored by IARPA, the US intelligence research agency, five university teams competed to forecast geopolitical events. The Good Judgment Project randomly assigned forecasters to different kinds of training, including probability training, and to work alone or in teams, and in the second year placed the top 2% of performers in elite teams. Mellers and colleagues reported that training, teaming and this tracking all improved calibration and resolution. The probability training covered avoiding cognitive biases, using reference classes and averaging several estimates. A 2024 reanalysis by Hauenstein and colleagues modelled latent forecasting ability with item response theory and argued that forecasters' freedom to choose questions and timing introduced method variance; once it was controlled, the effects of teaming and training were substantially reduced, eliminated or even reversed. An adversarial collaboration between the two sides has since been funded.",
+"g": "D",
+"gw": "A large randomised field experiment, but forecasters chose which questions to answer and when, and a reanalysis disputes how much of the benefit came from the interventions.",
+"e": "Reported as large gains in accuracy; contested after reanalysis.",
+"n": "Neither side shows that forecasting is untrainable or that the best forecasters were merely lucky; the dispute is about how much training and teams add.",
+"m": [
+"\"Anyone can become a superforecaster with a short course.\" The training effect is disputed.",
+"Ignoring that forecasters who choose their own questions and timing can look skilled for reasons other than skill."
+],
+"u": "Whatever the size of the training effect, its ingredients are cheap: start from base rates, average several estimates, put numbers on your beliefs and keep score.",
+"d": "Mellers, Tetlock and colleagues hold that training, teaming and tracking dramatically increased accuracy. Hauenstein and colleagues argue that uncontrolled method variance, from self-selected questions and forecast timing, inflated those effects, which shrank, vanished or reversed once modelled. The groups have agreed to an adversarial collaboration to test the question.",
+"src": [
+[
+"Mellers B, Ungar L, Baron J, Ramos J, Gurcay B, Fincher K, Scott SE, Moore D, Atanasov P, Swift SA, Murray T, Stone E, Tetlock PE",
+2014,
+"Psychological strategies for winning a geopolitical forecasting tournament",
+"Psychological Science 25(5):1106-1115",
+"10.1177/0956797614524255"
+],
+[
+"Hauenstein et al.",
+2024,
+"Rethinking the role of teams and training in geopolitical forecasting: the effect of uncontrolled method variance on statistical conclusions",
+"Psychological Science",
+"10.1177/09567976241266481"
+]
+],
+"q": [
+[
+"Which three interventions did Mellers and colleagues credit for better forecasting?",
+"Probability training, teaming, and tracking the best forecasters into elite teams."
+],
+[
+"What is the main objection raised in the 2024 reanalysis?",
+"Forecasters chose their own questions and timing; controlling for this method variance reduced or removed the effects of training and teaming."
+]
+]
+},
+{
+"id": "dunning-kruger",
+"a": "revised",
+"s": "Failed or shrunken findings",
+"v": "Shrank",
+"x": "think",
+"t": "The Dunning-Kruger effect is mostly a statistical artefact",
+"c": "The famous pattern in which the least skilled most overestimate themselves arises largely from regression to the mean and the general tendency to rate oneself above average; tested appropriately, a genuine effect is small or absent.",
+"f": "The classic analysis splits people into quartiles of measured ability and compares their self-assessments. Simulations show that regression to the mean, alone or combined with a better-than-average effect, produces the familiar picture even with random variables. Gignac and Zajenkowski proposed tests that avoid this: whether self-assessment errors spread more widely at low ability, and whether the link between ability and self-assessment is non-linear. In 929 adults who rated their own intelligence and took the Advanced Raven's Progressive Matrices, the traditional analysis showed the pattern but the valid tests did not. A replication by Dunkel and colleagues with 13,977 young adults found a statistically significant effect, but of minimal magnitude, which they said calls its meaningfulness into question.",
+"g": "B",
+"gw": "Methodological analyses and two large samples agree that the classic pattern is mostly artefact; whether a small genuine effect remains is still debated.",
+"e": "Small to negligible once regression to the mean is handled.",
+"n": "It does not show that people judge their abilities accurately: on average people overestimate themselves. It questions only the claim that the least able are uniquely blind to their incompetence.",
+"m": [
+"\"Incompetent people don't know they're incompetent, while experts doubt themselves.\" The classic graph appears even in random data.",
+"Using the effect to dismiss an opponent in an argument."
+],
+"u": "Do not use the label as a diagnosis of others. Everyone tends to rate themselves above average; calibrate by comparing your predictions with what happened.",
+"src": [
+[
+"Gignac GE, Zajenkowski M",
+2020,
+"The Dunning-Kruger effect is (mostly) a statistical artefact: valid approaches to testing the hypothesis with individual differences data",
+"Intelligence 80:101449",
+"10.1016/j.intell.2020.101449"
+],
+[
+"Dunkel CS, Nedelec JL, van der Linden D",
+2023,
+"Reevaluating the Dunning-Kruger effect: a response to and replication of Gignac and Zajenkowski (2020)",
+"Intelligence 96:101717",
+"10.1016/j.intell.2022.101717"
+]
+],
+"q": [
+[
+"Why does the classic Dunning-Kruger graph appear even with random data?",
+"Regression to the mean, together with a general tendency to rate oneself above average."
+],
+[
+"What did the replication with 13,977 young adults find?",
+"A statistically significant but minimal effect, of doubtful meaningfulness."
+]
+],
+"pr": {
+"q": "Tested in ways that avoid regression-to-the-mean artefacts, how large is the Dunning-Kruger effect for intelligence?",
+"o": [
+"Small or absent",
+"Moderate",
+"Large"
+],
+"k": 0,
+"ord": true,
+"x": "Small or absent: one study found none, a much larger one a significant but minimal effect."
+}
+},
+{
+"id": "deliberate-practice",
+"a": "act",
+"s": "Skill and expertise",
+"t": "How much does practice explain? The 10,000-hour debate",
+"c": "In a meta-analysis of 88 studies, accumulated deliberate practice explained about a quarter of the differences in performance in games, a fifth in music and sports, and far less in education and professions; a reanalysis using stricter criteria found larger shares.",
+"f": "Macnamara, Hambrick and Oswald pooled 88 studies that measured both accumulated practice and performance. Deliberate practice explained 26% of the variance in performance in games, 21% in music, 18% in sports, 4% in education and less than 1% in professions, about 12% overall. Nearly all studies found a positive relationship. Ericsson and Harwell replied that many of the included studies did not meet the original definition of deliberate practice; reanalysing the remaining effects, they estimated that accumulated practice explained 29% of the variance, or 61% after correcting for measurement error.",
+"g": "D",
+"gw": "Correlational studies of mostly self-reported practice; the leading researchers disagree about which studies count and how to correct for measurement error.",
+"e": "From about 12% of variance across all studies to 29%, or 61% corrected, in studies meeting strict criteria.",
+"n": "Neither estimate says practice is unimportant: more practice went with better performance almost everywhere. Both are correlational and cannot separate practice from talent or motivation.",
+"m": [
+"\"10,000 hours makes anyone an expert.\" Practice explained a minority of the variance in most domains.",
+"\"Practice doesn't matter.\" It mattered wherever it was measured."
+],
+"u": "Practise deliberately, with feedback and attention to weaknesses, but do not expect hours alone to make everyone equal.",
+"d": "Macnamara, Hambrick and colleagues conclude that deliberate practice is important but explains much less of performance than its proponents claimed. Ericsson and Harwell argue that most included studies measured practice too loosely, and that practice in the original sense, solitary work on specific goals set with a teacher, explains far more.",
+"src": [
+[
+"Macnamara BN, Hambrick DZ, Oswald FL",
+2014,
+"Deliberate practice and performance in music, games, sports, education, and professions: a meta-analysis",
+"Psychological Science 25(8):1608-1618",
+"10.1177/0956797614535810"
+],
+[
+"Ericsson KA, Harwell KW",
+2019,
+"Deliberate practice and proposed limits on the effects of practice on the acquisition of expert performance: why the original definition matters and recommendations for future research",
+"Frontiers in Psychology 10:2396",
+"10.3389/fpsyg.2019.02396"
+]
+],
+"q": [
+[
+"How much of the variance in performance did deliberate practice explain in games, music, sports, education and professions?",
+"About 26%, 21%, 18%, 4% and under 1%."
+],
+[
+"What is Ericsson and Harwell's objection to the meta-analysis?",
+"Many studies did not meet the strict definition of deliberate practice; using only those that did, practice explained 29% of the variance (61% corrected)."
+]
+],
+"pr": {
+"q": "In a meta-analysis of 88 studies, how much of the variance in music performance did accumulated deliberate practice explain?",
+"o": [
+"About 2%",
+"About 21%",
+"About 80%"
+],
+"k": 1,
+"ord": true,
+"x": "About 21%; 26% for games, 18% for sports, and much less for education and professions."
+}
+}
+]
