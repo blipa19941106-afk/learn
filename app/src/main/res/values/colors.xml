@@ -1,0 +1,9 @@
+<resources>
+    <color name="paper">#FFF6F3EE</color>
+    <color name="night">#FF0F1115</color>
+    <color name="icon_bg">#FF1F2A44</color>
+    <color name="widget_bg">#FFFFFFFF</color>
+    <color name="widget_ink">#FF1B1A1F</color>
+    <color name="widget_muted">#FF6A6770</color>
+    <color name="widget_accent">#FF7A4BD1</color>
+</resources>

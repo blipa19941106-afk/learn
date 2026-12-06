@@ -1,0 +1,461 @@
+[
+{
+"id": "red-meat",
+"a": "body",
+"s": "Nutrition",
+"t": "Red and processed meat: a guideline fight",
+"c": "Whether people should eat less red and processed meat is genuinely disputed: one panel judged the evidence too weak to advise change, while most nutrition bodies keep recommending less.",
+"f": "In 2019 the NutriRECS consortium based recommendations on five new systematic reviews rated with GRADE. Because the evidence linking meat to disease was of low certainty and the likely absolute effects small, the panel suggested that adults continue their current consumption of both unprocessed red meat and processed meat (weak recommendations, low-certainty evidence). Critics argued that the panel applied trial-oriented GRADE standards to nutrition questions that cannot be settled by long randomised trials, misinterpreted the observational evidence, and ignored that guidelines elsewhere recommend diets low in red and processed meat.",
+"g": "D",
+"gw": "Both sides accept that the associations are observational and modest. They disagree about how much certainty such evidence can ever provide and what a guideline should do with it.",
+"e": "The associations are small per serving in absolute terms. How much of them is causal is the open question.",
+"n": "Neither side's position shows that meat is harmless or that it is a major cause of disease for an individual.",
+"m": [
+"\"Scientists now say meat is fine.\" One panel said the evidence is too uncertain to recommend change.",
+"Treating a low-certainty rating as evidence of no effect."
+],
+"u": "Read this as a lesson in how evidence standards drive conclusions. If you want to act, moderation of processed meat is a defensible hedge; nobody claims it is risky to eat less.",
+"d": "NutriRECS (Johnston, Guyatt and colleagues) hold that observational nutrition data justify only low certainty and that recommendations should reflect small absolute effects and people's preferences. Critics, including nutrition epidemiologists who wrote formal rebuttals, hold that consistent cohort evidence with plausible mechanisms is the best available and that GRADE downgrades it unfairly. The disagreement is about methodology, not about the numbers.",
+"src": [
+[
+"Johnston BC, Zeraatkar D, Han MA, Vernooij RWM, Valli C, El Dib R, et al.; Guyatt GH",
+2019,
+"Unprocessed red meat and processed meat consumption: dietary guideline recommendations from the Nutritional Recommendations (NutriRECS) Consortium",
+"Annals of Internal Medicine 171(10):756-764",
+"10.7326/M19-1621"
+],
+[
+"",
+2020,
+"Commentary arguing that the NutriRECS red and processed meat recommendations suffer from methodological limitations",
+"Full text on PubMed Central",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC6971786"
+]
+],
+"q": [
+[
+"What did the NutriRECS panel recommend, and with what certainty?",
+"That adults continue current red and processed meat consumption; weak recommendations, low-certainty evidence."
+],
+[
+"What is the core of the disagreement?",
+"How much certainty observational nutrition evidence can provide, and how guidelines should handle it."
+]
+]
+},
+{
+"id": "saturated-fat",
+"a": "body",
+"s": "Nutrition",
+"t": "Cutting saturated fat",
+"c": "Reducing saturated fat for at least two years lowers combined cardiovascular events by about 17%, but has little or no effect on overall mortality.",
+"f": "A Cochrane review included 15 randomised trials (56,675 participants) that reduced saturated fat for at least two years. Combined cardiovascular events fell by 17% (RR 0.83, 95% CI 0.70 to 0.98; 12 trials, 53,758 participants; I² 67%, moderate-quality evidence). All-cause mortality barely changed (RR 0.96, 0.90 to 1.03). Over about four years, 56 people without and 53 with cardiovascular disease would need to cut saturated fat for one to avoid an event. Larger reductions gave larger benefits, and the benefits came from replacing saturated fat with polyunsaturated fat or starchy foods.",
+"g": "B",
+"gw": "Randomised trials with a dose-response, but substantial heterogeneity and some older trials of variable quality; rated moderate certainty by the authors.",
+"e": "Modest: a 17% relative reduction in cardiovascular events; one event avoided for every 53 to 56 people over about four years.",
+"n": "It does not show an effect on total mortality, and the benefit depends on what replaces the saturated fat.",
+"m": [
+"\"Saturated fat has been exonerated.\" The trials still show fewer cardiovascular events.",
+"Ignoring the replacement: swapping saturated fat for refined sugar is not what the trials tested."
+],
+"u": "Replace butter and fatty meat with plant oils and unsaturated fats where you can. The gain is real but modest.",
+"src": [
+[
+"Hooper L, Martin N, Jimoh OF, Kirk C, Foster E, Abdelhamid AS",
+2020,
+"Reduction in saturated fat intake for cardiovascular disease",
+"Cochrane Database of Systematic Reviews, Issue 8, CD011737",
+"10.1002/14651858.CD011737.pub3"
+]
+],
+"q": [
+[
+"By how much did cutting saturated fat reduce combined cardiovascular events, and what happened to mortality?",
+"About 17% fewer events (RR 0.83); little or no change in all-cause mortality."
+],
+[
+"Why does the replacement nutrient matter?",
+"Benefits came from replacing saturated fat with polyunsaturated fat or starchy foods, not from cutting fat alone."
+]
+],
+"pr": {
+"q": "In randomised trials lasting at least two years, cutting saturated fat changed cardiovascular events by about how much?",
+"o": [
+"No change",
+"About 17% fewer",
+"About 50% fewer"
+],
+"k": 1,
+"ord": true,
+"x": "About 17% fewer (RR 0.83), with little change in total deaths."
+},
+"fp": {
+"k": "RR",
+"n": "reduced versus usual saturated fat",
+"rows": [
+[
+"Cardiovascular events",
+0.83,
+0.7,
+0.98
+],
+[
+"All-cause death",
+0.96,
+0.9,
+1.03
+]
+]
+}
+},
+{
+"id": "grip-strength",
+"a": "body",
+"s": "Ageing",
+"t": "Grip strength as a warning sign",
+"c": "Weaker grip strength predicts earlier death more strongly than systolic blood pressure does, in rich and poor countries alike.",
+"f": "The PURE study measured grip strength with a dynamometer in 139,691 adults aged 35 to 70 in 17 countries and followed them for a median of four years, during which 3,379 died. Each 5 kg lower grip strength was associated with 16% higher all-cause mortality (HR 1.16, 95% CI 1.13 to 1.20), 17% higher cardiovascular and non-cardiovascular mortality, and modestly higher risk of heart attack (HR 1.07) and stroke (HR 1.09). Grip strength predicted death better than systolic blood pressure. It was a stronger predictor of dying from a disease than of getting it.",
+"g": "B",
+"gw": "Very large, multinational, objectively measured and adjusted for many factors. Observational, with short follow-up; the authors themselves call for trials of whether strengthening changes risk.",
+"e": "Moderate: 16% higher mortality per 5 kg weaker grip.",
+"n": "It does not show that training grip strength extends life. Grip is probably a marker of overall muscle strength and ageing.",
+"m": [
+"\"Squeeze a ball every day and live longer.\"",
+"Treating a predictor as a cause."
+],
+"u": "Treat strength as a vital sign worth maintaining. The strength-training entry describes what trials and cohorts suggest about dose.",
+"src": [
+[
+"Leong DP, Teo KK, Rangarajan S, Lopez-Jaramillo P, Avezum A, Orlandini A, et al.",
+2015,
+"Prognostic value of grip strength: findings from the Prospective Urban Rural Epidemiology (PURE) study",
+"The Lancet (2015)",
+"https://pubmed.ncbi.nlm.nih.gov/25982160/"
+]
+],
+"q": [
+[
+"What was the hazard ratio for all-cause mortality per 5 kg lower grip strength?",
+"1.16 (95% CI 1.13 to 1.20)."
+],
+[
+"Why should grip strength be read as a marker and not a target?",
+"The association is observational; grip probably reflects overall strength and ageing, not a cause in itself."
+]
+],
+"pr": {
+"q": "In 140,000 adults across 17 countries, each 5 kg weaker grip was linked to how much higher mortality?",
+"o": [
+"2%",
+"16%",
+"60%"
+],
+"k": 1,
+"ord": true,
+"x": "16% higher (HR 1.16), a stronger predictor than systolic blood pressure."
+},
+"fp": {
+"k": "HR",
+"n": "per 5 kg lower grip strength",
+"rows": [
+[
+"All-cause death",
+1.16,
+1.13,
+1.2
+],
+[
+"Cardiovascular death",
+1.17,
+1.11,
+1.24
+],
+[
+"Non-cardiovascular death",
+1.17,
+null,
+null
+],
+[
+"Heart attack",
+1.07,
+1.02,
+1.11
+],
+[
+"Stroke",
+1.09,
+1.05,
+1.15
+]
+]
+}
+},
+{
+"id": "metabolism-age",
+"a": "revised",
+"s": "Popular myths",
+"v": "Revised",
+"x": "body",
+"t": "Your metabolism does not slow in middle age",
+"c": "Adjusted for body size, daily energy expenditure is stable from about age 20 to 60 and declines only after that, contrary to the belief that metabolism slows in your 30s or 40s.",
+"f": "Researchers pooled doubly labelled water measurements, the gold standard for energy expenditure in daily life, from more than 6,600 people aged one week to 95 years in 29 countries. Adjusted for fat-free mass, expenditure rises to about 50% above adult levels around age one, declines slowly to adult levels by about 20, stays stable from 20 to 60 (including during pregnancy), and declines in older adults.",
+"g": "B",
+"gw": "A very large dataset using the best available measurement method. It is cross-sectional, so it compares people of different ages instead of following individuals.",
+"e": "No detectable decline in size-adjusted expenditure between 20 and 60.",
+"n": "It does not mean weight gain in midlife is imaginary, only that a slowing metabolism is not the explanation. Changes in activity, food and body composition remain.",
+"m": [
+"\"I gained weight at 40 because my metabolism crashed.\"",
+"Ignoring that absolute energy needs change with body size and muscle mass."
+],
+"u": "If your weight creeps up in midlife, look at intake, activity and muscle mass, not at a supposed metabolic slowdown.",
+"src": [
+[
+"Pontzer H, Yamada Y, Sagayama H, Ainslie PN, Andersen LF, et al.; IAEA DLW Database Consortium",
+2021,
+"Daily energy expenditure through the human life course",
+"Science 373(6556):808-812",
+"10.1126/science.abe5017"
+]
+],
+"q": [
+[
+"Between which ages is size-adjusted energy expenditure stable?",
+"From about 20 to 60."
+],
+[
+"What measurement method underlies the finding?",
+"Doubly labelled water, the gold standard for energy expenditure in daily life."
+]
+],
+"pr": {
+"q": "Adjusted for body size, when does human energy expenditure start to decline?",
+"o": [
+"Around 30",
+"Around 45",
+"After about 60"
+],
+"k": 2,
+"ord": true,
+"x": "After about 60; it is stable from 20 to 60."
+}
+},
+{
+"id": "bmi-mortality",
+"a": "body",
+"s": "Weight",
+"t": "Body weight and mortality: the overweight paradox",
+"c": "Whether mild overweight carries extra mortality risk depends on how studies handle smoking and pre-existing illness; the analysis that excludes both finds the lowest risk at a BMI of 20 to 25.",
+"f": "A 2013 meta-analysis of 97 studies (over 2.88 million people) found overweight associated with slightly lower mortality than normal weight (HR 0.94, 95% CI 0.91 to 0.96), no excess for grade 1 obesity (HR 0.95), and higher mortality for obesity grades 2 and 3 (HR 1.29). The Global BMI Mortality Collaboration then analysed individual data from 239 cohorts (10.6 million people), restricting to never-smokers without chronic disease and excluding the first five years of follow-up. Mortality was lowest at BMI 20 to 25 and higher both below it (HR 1.13 at 18.5 to 20) and above it: 1.07 at 25 to 27.5, 1.20 at 27.5 to 30, 1.45 for grade 1 obesity and 2.76 for grade 3. Each 5 units above 25 raised mortality by about 31%.",
+"g": "D",
+"gw": "Both are very large. The disagreement is methodological: excluding smokers and early deaths reduces reverse causation, but critics say it also restricts the sample in ways that may bias results.",
+"e": "From slightly protective (HR 0.94) to slightly harmful (HR 1.07 to 1.20) for overweight, depending on analysis. Clear excess risk at higher BMI in both.",
+"n": "Neither analysis shows what happens if a given person loses or gains weight, and BMI ignores body composition.",
+"m": [
+"\"Overweight is healthier.\" The apparent advantage largely disappears when smokers and the already ill are excluded.",
+"Treating BMI as a precise individual health score."
+],
+"u": "Treat both underweight and obesity as markers of risk. For mild overweight, fitness, strength and waist size tell you more than BMI alone.",
+"d": "Flegal and colleagues argue that standard categories and the full population give the relevant estimate and that restrictive analyses discard data. The Global BMI Mortality Collaboration, and critics such as Tobias and Hu, argue that smoking and illness-related weight loss make thin people look riskier, so only restricted analyses approach the causal effect.",
+"src": [
+[
+"Flegal KM, Kit BK, Orpana H, Graubard BI",
+2013,
+"Association of all-cause mortality with overweight and obesity using standard body mass index categories: a systematic review and meta-analysis",
+"JAMA 309(1):71-82",
+"10.1001/jama.2012.113905"
+],
+[
+"The Global BMI Mortality Collaboration",
+2016,
+"Body-mass index and all-cause mortality: individual-participant-data meta-analysis of 239 prospective studies in four continents",
+"The Lancet 388(10046):776-786",
+"10.1016/S0140-6736(16)30175-1"
+],
+[
+"Tobias DK, Hu FB",
+2013,
+"Does being overweight really reduce mortality?",
+"Obesity 21(9)",
+"10.1002/oby.20602"
+]
+],
+"q": [
+[
+"Why did the two meta-analyses reach different conclusions about overweight?",
+"The later one restricted to never-smokers without disease and dropped early deaths, reducing reverse causation; the earlier used all available data."
+],
+[
+"At what BMI range was mortality lowest among healthy never-smokers?",
+"20 to 25."
+]
+],
+"fp": {
+"k": "HR",
+"n": "versus BMI 20 to 25, never-smokers without chronic disease",
+"rows": [
+[
+"BMI 15 to 18.5",
+1.51,
+null,
+null
+],
+[
+"BMI 18.5 to 20",
+1.13,
+null,
+null
+],
+[
+"BMI 20 to 25",
+1.0,
+null,
+null
+],
+[
+"BMI 25 to 27.5",
+1.07,
+null,
+null
+],
+[
+"BMI 27.5 to 30",
+1.2,
+null,
+null
+],
+[
+"BMI 30 to 35",
+1.45,
+1.41,
+1.48
+],
+[
+"BMI 35 to 40",
+1.94,
+null,
+null
+],
+[
+"BMI 40 and above",
+2.76,
+null,
+null
+]
+]
+}
+},
+{
+"id": "cannabis-psychosis",
+"a": "body",
+"s": "Alcohol and substances",
+"t": "Daily high-potency cannabis and psychosis",
+"c": "Daily use of high-potency cannabis is associated with about five times the odds of a psychotic disorder, and cities with more of it have more new cases.",
+"f": "A case-control study compared 901 people with first-episode psychosis at 11 sites in Europe and Brazil with 1,237 population controls. Daily cannabis use was associated with higher odds of psychotic disorder than never using (adjusted OR 3.2, 95% CI 2.2 to 4.1), rising to 4.8 (2.5 to 6.3) for daily use of high-potency cannabis (THC 10% or more). Across sites, the incidence of psychotic disorder correlated with the local prevalence of daily use (r = 0.8) and of high-potency use (r = 0.7). Assuming causality, removing high-potency cannabis would cut new cases in Amsterdam from 37.9 to 18.8 per 100,000 a year, and in London from 45.7 to 31.9.",
+"g": "B",
+"gw": "Consistent with earlier cohort studies and shows a dose-response by frequency and potency. Still observational and retrospective, and the population estimates assume the association is causal.",
+"e": "Large relative effect for daily high-potency use (odds about five times higher). Psychosis remains uncommon, so most daily users do not develop it.",
+"n": "It does not show that occasional use causes psychosis, and it cannot fully exclude that people prone to psychosis are drawn to heavy use.",
+"m": [
+"\"Cannabis is harmless\" and \"cannabis causes schizophrenia\". Both overstate.",
+"Ignoring potency and frequency, which carried most of the risk."
+],
+"u": "If you use cannabis, frequency and potency are where the risk concentrates. Daily use of strong products is the pattern to avoid.",
+"p": "Unusual perceptions, paranoia or confused thinking, with or without cannabis, warrant prompt medical assessment.",
+"src": [
+[
+"Di Forti M, Quattrone D, Freeman TP, Tripoli G, Gayer-Anderson C, Quigley H, et al.; EU-GEI WP2 Group",
+2019,
+"The contribution of cannabis use to variation in the incidence of psychotic disorder across Europe (EU-GEI): a multicentre case-control study",
+"The Lancet Psychiatry 6(5)",
+"10.1016/S2215-0366(19)30048-3"
+]
+],
+"q": [
+[
+"What were the odds ratios for daily use and for daily high-potency use?",
+"3.2 for daily use; 4.8 for daily high-potency use, compared with never using."
+],
+[
+"What assumption do the city-level estimates depend on?",
+"That the association between cannabis and psychosis is causal."
+]
+],
+"pr": {
+"q": "Daily use of high-potency cannabis was linked to how much higher odds of a psychotic disorder?",
+"o": [
+"About 20% higher",
+"About twice",
+"About five times"
+],
+"k": 2,
+"ord": true,
+"x": "About five times (OR 4.8) compared with never using."
+},
+"fp": {
+"k": "OR",
+"n": "versus never used",
+"rows": [
+[
+"Daily use",
+3.2,
+2.2,
+4.1
+],
+[
+"Daily high-potency use",
+4.8,
+2.5,
+6.3
+]
+]
+}
+},
+{
+"id": "hearing-aids-cognition",
+"a": "body",
+"s": "Ageing",
+"t": "Hearing aids and cognitive decline",
+"c": "In a randomised trial, hearing aids did not slow cognitive decline in older adults overall; a benefit appeared only in a pre-specified higher-risk group.",
+"f": "The ACHIEVE trial randomised 977 adults aged 70 to 84 with untreated hearing loss to a hearing intervention (audiological counselling plus hearing aids) or to health education. Over three years, cognitive decline did not differ significantly between groups in the whole sample. In the pre-specified subgroup of 238 participants recruited from a cardiovascular cohort, who were older and at higher risk, the intervention slowed decline by 48% (P for interaction 0.010). Among 739 healthier community volunteers there was no benefit.",
+"g": "B",
+"gw": "A randomised trial, which is rare in dementia prevention. The positive result is a subgroup finding, though pre-specified, and the trial could not be blinded.",
+"e": "None overall. In the higher-risk subgroup, about half the rate of decline over three years.",
+"n": "It does not show that hearing aids prevent dementia, and the subgroup result needs confirmation.",
+"m": [
+"\"Hearing aids prevent dementia.\" The primary analysis was negative.",
+"Dismissing the subgroup entirely: it was planned in advance and the interaction was significant."
+],
+"u": "Treat hearing loss because hearing matters for daily life and connection. A cognitive benefit is possible for people at higher risk, not established.",
+"src": [
+[
+"Lin FR, Pike JR, Albert MS, Arnold M, Burgard S, Chisolm T, et al.; ACHIEVE Collaborative Research Group",
+2023,
+"Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial",
+"The Lancet 402(10404):786-797",
+"10.1016/S0140-6736(23)01406-X"
+]
+],
+"q": [
+[
+"What was the result of ACHIEVE in the full sample?",
+"No significant difference in three-year cognitive decline."
+],
+[
+"Why is the 48% subgroup result treated with caution?",
+"It is a subgroup finding (though pre-specified) in 238 people and needs replication."
+]
+],
+"pr": {
+"q": "In a randomised trial of 977 older adults with hearing loss, hearing aids slowed overall cognitive decline by how much?",
+"o": [
+"Not significantly",
+"About 25%",
+"About 50%"
+],
+"k": 0,
+"ord": true,
+"x": "Not significantly overall; about 48% slower only in a higher-risk subgroup."
+}
+}
+]

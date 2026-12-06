@@ -1,0 +1,74 @@
+name: Build Priors
+on:
+  push:
+    branches: [v2]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: priors-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and validate the content file
+        run: python3 tools/build_content.py
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.9' }
+      - name: Build signed APK
+        run: |
+          set -o pipefail
+          gradle assembleRelease --no-daemon --console=plain 2>&1 | tee build.log
+      - name: Show compiler errors
+        if: failure()
+        run: grep -E "^e: |error:|What went wrong|Could not|FAILED" -A4 build.log | head -200
+      - run: cp app/build/outputs/apk/release/app-release.apk priors.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: priors-apk, path: priors.apk }
+      - name: Publish release
+        if: contains(github.event.head_commit.message, '[release]')
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v2.0.${{ github.run_number }}
+          target_commitish: ${{ github.sha }}
+          name: Priors 2.0.${{ github.run_number }}
+          body: Install priors.apk on the phone. It installs next to Evidence Ledger and keeps its own progress; later builds install over it.
+          files: priors.apk
+  emulator:
+    needs: build
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: priors-apk }
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_7
+          disable-animations: true
+          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          script: bash ci/emulator.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: emulator-screenshots, path: shots }
+      - name: Store screenshots on the ci-screenshots-v2 branch
+        if: always()
+        run: |
+          mkdir /tmp/s && cp shots/* /tmp/s/ || true
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan ci-screenshots-v2
+          git rm -rf . >/dev/null
+          git clean -fdxq
+          cp -r /tmp/s/. . && git add -A && git commit -qm "Emulator screenshots for run ${{ github.run_number }}" && git push -qf origin ci-screenshots-v2

@@ -1,0 +1,439 @@
+[
+{
+"id": "sweeteners",
+"a": "body",
+"s": "Nutrition",
+"t": "Non-sugar sweeteners and weight",
+"c": "The World Health Organization advises against using non-sugar sweeteners for weight control, but only conditionally, because the evidence behind the advice is of low certainty.",
+"f": "WHO's 2023 guideline rests on a systematic review of more than 280 studies comparing higher with lower intake of non-sugar sweeteners, from synthetic ones such as aspartame to plant extracts such as stevia. Some short-term trials showed a weight benefit, but there was no evidence of a long-term reduction in body fat in adults or children. Long-term observational studies linked sweetener use to higher risk of type 2 diabetes, cardiovascular disease and death in adults. Because those associations may be confounded by who uses sweeteners and why, WHO made the recommendation conditional. It does not apply to people who already have diabetes.",
+"g": "C",
+"gw": "Low-certainty evidence by WHO's own rating: short trials on one side, observational studies open to confounding on the other.",
+"e": "Uncertain. Short trials suggest a small weight benefit; no lasting benefit was shown.",
+"n": "It does not show that sweeteners cause diabetes or heart disease. People who are gaining weight or already at risk may be the ones who switch to them, which would produce the same associations.",
+"m": [
+"\"WHO says sweeteners are dangerous.\" The guideline concerns weight control and is conditional.",
+"Assuming that swapping sugar for sweeteners is a reliable way to lose weight."
+],
+"u": "If you use sweeteners to cut sugar, do not count on them for lasting weight loss. WHO suggests reducing sweetness instead, for example with fruit or unsweetened drinks.",
+"d": "WHO's guideline group gave weight to the absence of lasting benefit and to long-term observational signals of harm, while acknowledging that those signals may be confounded. Critics such as the epidemiologist Nita Forouhi point out that trials do show lower calorie intake in the short term, so sweeteners can still be part of a weight-management programme.",
+"src": [
+[
+"World Health Organization",
+2023,
+"Use of non-sugar sweeteners: WHO guideline",
+"Geneva: World Health Organization",
+"https://www.ncbi.nlm.nih.gov/books/NBK592245/"
+]
+],
+"q": [
+[
+"What did WHO's 2023 guideline recommend about non-sugar sweeteners, and how strongly?",
+"Not to use them for weight control or to reduce disease risk; a conditional recommendation based on low-certainty evidence."
+],
+[
+"Why are observational links between sweeteners and diabetes hard to interpret?",
+"People at risk may be the ones who switch to sweeteners, so the association can reflect confounding or reverse causation."
+]
+],
+"pr": {
+"q": "What did WHO's 2023 guideline say about non-sugar sweeteners for weight control?",
+"o": [
+"Recommended them",
+"Advised against them, conditionally",
+"Took no position"
+],
+"k": 1,
+"ord": false,
+"x": "It advised against them, conditionally, citing low-certainty evidence."
+}
+},
+{
+"id": "mammography-screening",
+"a": "body",
+"s": "Medicine and prevention",
+"x": "evidence",
+"t": "Breast screening: lives saved against overdiagnosis",
+"c": "Mammography screening probably reduces breast cancer deaths modestly at the cost of overdiagnosis; how many deaths it prevents per overdiagnosed woman is disputed.",
+"f": "A Cochrane review analysed seven randomised trials with 600,000 women aged 39 to 74. Pooled, breast cancer mortality was 19% lower with screening (RR 0.81, 95% CI 0.74 to 0.87), but the trials with adequate randomisation showed no significant reduction, and no effect on total cancer mortality after 10 years (RR 1.02) or on all-cause mortality after 13 years (RR 0.99). Screened women had more lumpectomies and mastectomies (RR 1.31). Assuming a 15% reduction in mortality and 30% overdiagnosis, the authors estimated that for every 2,000 women invited over 10 years, one avoids dying of breast cancer and 10 are treated unnecessarily. An independent UK panel pooling 11 trials estimated a 20% reduction (RR 0.80, 0.73 to 0.89): for every 10,000 women invited from age 50 for 20 years, 43 breast cancer deaths prevented, with about three overdiagnosed cancers for each death prevented.",
+"g": "D",
+"gw": "Large randomised trials exist, but most are decades old, several had flawed randomisation and treatment has improved since. Experts disagree about which trials to trust and how to count overdiagnosis.",
+"e": "From one death avoided per 2,000 women invited for 10 years to one per 235 invited for 20 years, depending on whose estimate.",
+"n": "Neither estimate shows that screening is useless or that it is clearly worthwhile for every woman; the balance depends on how one weighs a death avoided against overtreatment.",
+"m": [
+"\"Screening finds cancer early, so it must save many lives.\" Overdiagnosed cancers are found early but would never have caused harm.",
+"Comparing survival times of screened and unscreened women: earlier diagnosis lengthens survival from diagnosis even when death is not delayed (lead-time bias)."
+],
+"u": "If you are invited, ask for absolute numbers: deaths avoided and overdiagnoses per 1,000 women over the programme. It is a legitimate personal trade-off, and a doctor can place it against your own risk.",
+"p": "A new breast lump or other symptom is not a screening question; it needs prompt medical assessment.",
+"d": "Gøtzsche and Jørgensen of the Nordic Cochrane Centre give most weight to the best-randomised trials, which show little or no mortality benefit, and estimate substantial overdiagnosis. The UK panel led by Michael Marmot pooled all trials, accepted a 20% relative reduction and judged that the evidence supported continuing the UK programme with clearer information for women. Both accept that overdiagnosis is real; they disagree on the size of the benefit.",
+"fp": {
+"k": "RR",
+"n": "screening versus no screening",
+"rows": [
+[
+"Breast cancer death, 7 trials (Cochrane)",
+0.81,
+0.74,
+0.87
+],
+[
+"Breast cancer death, 11 trials (UK panel)",
+0.8,
+0.73,
+0.89
+],
+[
+"Total cancer death, well-randomised trials",
+1.02,
+0.95,
+1.1
+],
+[
+"All-cause death, well-randomised trials",
+0.99,
+0.95,
+1.03
+],
+[
+"Lumpectomy or mastectomy",
+1.31,
+1.22,
+1.42
+]
+]
+},
+"src": [
+[
+"Gøtzsche PC, Jørgensen KJ",
+2013,
+"Screening for breast cancer with mammography",
+"Cochrane Database of Systematic Reviews, Issue 6, CD001877",
+"10.1002/14651858.CD001877.pub5"
+],
+[
+"Marmot MG, Altman DG, Cameron DA, Dewar JA, Thompson SG, Wilcox M; Independent UK Panel on Breast Cancer Screening",
+2012,
+"The benefits and harms of breast cancer screening: an independent review",
+"The Lancet",
+"10.1016/S0140-6736(12)61611-0"
+]
+],
+"q": [
+[
+"Why do the Cochrane review and the UK panel disagree about mammography?",
+"They weigh the trials differently: Cochrane relies mainly on the best-randomised trials (little benefit); the UK panel pooled all trials (20% relative reduction)."
+],
+[
+"What is overdiagnosis?",
+"Detecting a cancer that would never have caused symptoms or death in the person's lifetime, which leads to unnecessary treatment."
+]
+],
+"pr": {
+"q": "For every 10,000 UK women invited to breast screening from age 50 for 20 years, how many breast cancer deaths did the UK panel estimate are prevented?",
+"o": [
+"4",
+"43",
+"430"
+],
+"k": 1,
+"ord": true,
+"x": "About 43, alongside roughly three overdiagnosed cancers for each death prevented."
+}
+},
+{
+"id": "colonoscopy-screening",
+"a": "body",
+"s": "Medicine and prevention",
+"x": "evidence",
+"t": "An invitation to colonoscopy",
+"c": "Inviting healthy adults to a single screening colonoscopy lowered colorectal cancer risk over 10 years by about 18%, with no significant effect on cancer deaths; fewer than half of those invited attended.",
+"f": "The NordICC trial randomly assigned adults in Poland, Norway and Sweden in a 1:2 ratio to an invitation to one screening colonoscopy or to usual care without screening. Only 42% of those invited attended. In the intention-to-screen analysis, colorectal cancer risk at 10 years was 18% lower in the invited group; 455 people had to be invited to prevent one case (95% CI 270 to 1,429), and the reduction in colorectal cancer death was not significant. An adjusted analysis estimating the effect if everyone invited had attended put cancer risk at 0.84% instead of 1.22% (RR 0.69, 0.55 to 0.83) and roughly halved colorectal cancer death (RR 0.50, 0.27 to 0.77). Fifteen people had major bleeding after polyp removal; there were no perforations or screening-related deaths within 30 days.",
+"g": "B",
+"gw": "A large pragmatic randomised trial with 10-year follow-up. The intention-to-screen result is unbiased but diluted by low uptake; the per-protocol estimate relies on adjustment and may be flattered by healthier people choosing to attend.",
+"e": "Small in absolute terms: one cancer prevented per 455 people invited over 10 years.",
+"n": "It does not show that colonoscopy is ineffective; it shows what a population invitation achieves when fewer than half attend. Nor does the larger per-protocol estimate prove what attending does for you, because attenders differ from non-attenders.",
+"m": [
+"\"Colonoscopy does not work.\" Cancer incidence still fell among those invited.",
+"Quoting the per-protocol estimate as the trial's main result."
+],
+"u": "A screening test's value depends on attending. If you are offered bowel screening at the recommended age, the benefit accrues only if you go.",
+"p": "Bowel symptoms such as bleeding or a lasting change in habits are a reason to see a doctor, not to wait for screening.",
+"fp": {
+"k": "RR",
+"n": "invited versus usual care",
+"rows": [
+[
+"Cancer, everyone invited",
+0.82,
+null,
+null
+],
+[
+"Cancer, if all attended (adjusted)",
+0.69,
+0.55,
+0.83
+],
+[
+"Cancer death, if all attended (adjusted)",
+0.5,
+0.27,
+0.77
+]
+]
+},
+"src": [
+[
+"Bretthauer M, Løberg M, Wieszczy P, Kalager M, Emilsson L, Garborg K, et al.; NordICC Study Group",
+2022,
+"Effect of colonoscopy screening on risks of colorectal cancer and related death",
+"New England Journal of Medicine 387(17):1547-1556",
+"10.1056/NEJMoa2208375"
+]
+],
+"q": [
+[
+"In NordICC, what is the difference between the intention-to-screen and the per-protocol results?",
+"Intention-to-screen compares everyone invited with usual care (18% fewer cancers); per-protocol estimates the effect had everyone attended (about 31% fewer cancers, half the deaths) but relies on adjustment."
+],
+[
+"Why can a per-protocol screening estimate be biased?",
+"People who choose to attend screening tend to be healthier than those who do not."
+]
+],
+"pr": {
+"q": "In the NordICC trial, how many people had to be invited to colonoscopy to prevent one colorectal cancer over 10 years?",
+"o": [
+"45",
+"455",
+"4,550"
+],
+"k": 1,
+"ord": true,
+"x": "About 455, partly because only 42% of those invited attended."
+}
+},
+{
+"id": "mmr-autism",
+"a": "revised",
+"s": "Popular myths",
+"v": "Myth",
+"x": "body",
+"t": "The MMR vaccine does not cause autism",
+"c": "Among all children born in Denmark over 12 years, those given the MMR vaccine were no more likely to be diagnosed with autism than unvaccinated children, including children at higher risk.",
+"f": "The scare began with a 1998 Lancet case series of 12 children, in which the parents of eight linked the onset of symptoms to the MMR vaccine. The Lancet retracted it in 2010 after the UK General Medical Council found that the children had been selectively chosen and the research conducted unethically. Since then, Danish registries have linked vaccination, autism diagnoses and risk factors for 657,461 children born from 1999 to 2010, followed from age one until August 2013; 6,517 were diagnosed with autism. Comparing vaccinated with unvaccinated children gave a fully adjusted hazard ratio of 0.93 (95% CI 0.85 to 1.02). Risk was not increased in subgroups defined by a sibling with autism, other risk factors or other vaccines, and diagnoses did not cluster after vaccination. A meta-analysis of five cohort studies (1.26 million children) and five case-control studies likewise found no association between vaccination and autism (OR 0.99, 0.92 to 1.06).",
+"g": "A",
+"gw": "A complete national cohort with a tight confidence interval, consistent with a meta-analysis covering more than 1.2 million children. The original claim came from a retracted 12-child case series.",
+"e": "None detectable: the upper confidence limit excludes any increase in risk larger than about 2%.",
+"n": "It does not explain what causes autism, and no study can prove an effect of exactly zero; it rules out any meaningful increase.",
+"m": [
+"Taking the coincidence between the age of vaccination and the age at which autism is usually noticed as evidence of a link.",
+"Believing the risk is hidden in susceptible children; there was no increase in children with an affected sibling."
+],
+"u": "Fear of autism is not a reason to delay MMR vaccination. Questions about a particular child belong with the child's doctor.",
+"fp": {
+"k": "Ratio",
+"n": "hazard or odds ratio, vaccinated versus unvaccinated",
+"rows": [
+[
+"Autism, Danish cohort (HR)",
+0.93,
+0.85,
+1.02
+],
+[
+"Autism, any vaccine, 5 cohorts (OR)",
+0.99,
+0.92,
+1.06
+],
+[
+"Autism or ASD and MMR, pooled (OR)",
+0.84,
+0.7,
+1.01
+]
+]
+},
+"src": [
+[
+"Hviid A, Hansen JV, Frisch M, Melbye M",
+2019,
+"Measles, mumps, rubella vaccination and autism: a nationwide cohort study",
+"Annals of Internal Medicine 170(8):513-520",
+"10.7326/M18-2101"
+],
+[
+"Taylor LE, Swerdfeger AL, Eslick GD",
+2014,
+"Vaccines are not associated with autism: an evidence-based meta-analysis of case-control and cohort studies",
+"Vaccine 32(29):3623-3629",
+"10.1016/j.vaccine.2014.04.085"
+],
+[
+"Eggertson L",
+2010,
+"Lancet retracts 12-year-old article linking autism to MMR vaccines",
+"CMAJ 182(4):E199-E200",
+"10.1503/cmaj.109-3179"
+]
+],
+"q": [
+[
+"What was the adjusted hazard ratio for autism in MMR-vaccinated versus unvaccinated Danish children?",
+"0.93 (95% CI 0.85 to 1.02)."
+],
+[
+"Was risk increased in children with a sibling with autism?",
+"No; there was no increase in that or any other subgroup examined."
+]
+],
+"pr": {
+"q": "Among 657,461 Danish children, how did autism risk in MMR-vaccinated children compare with unvaccinated children?",
+"o": [
+"About 50% higher",
+"About the same",
+"About 50% lower"
+],
+"k": 1,
+"ord": true,
+"x": "About the same: HR 0.93 (95% CI 0.85 to 1.02)."
+}
+},
+{
+"id": "sugar-hyperactivity",
+"a": "revised",
+"s": "Popular myths",
+"v": "Myth",
+"x": "body",
+"t": "Sugar does not make children hyperactive",
+"c": "In double-blind trials, sugar did not measurably change children's behaviour or thinking, although a small effect, or an effect in a few children, cannot be ruled out.",
+"f": "A meta-analysis pooled 23 double-blind, placebo-controlled studies from 16 reports published between 1982 and 1994, in which children received sugar or a sweet placebo (often aspartame) without children, parents or researchers knowing which. Across 14 measures of behaviour and cognition, from parent and teacher ratings to direct observation, the weighted mean effect sizes were close to zero. The authors suggested that parents' strong belief may reflect expectancy and common association.",
+"g": "B",
+"gw": "A meta-analysis of blinded randomised studies, but the studies were small, short and are now old.",
+"e": "Near zero on all 14 outcomes.",
+"n": "It does not show that a high-sugar diet is harmless, and averaging could hide a reaction in a minority of children.",
+"m": [
+"\"You can see the sugar rush at every party.\" Parties are exciting with or without sugar, and expectation shapes what adults notice.",
+"Reading the null result as proof that no child is ever affected."
+],
+"u": "Judge sugar on its other effects, such as on teeth and calories. If a child's behaviour worries you, sugar is an unlikely explanation.",
+"src": [
+[
+"Wolraich ML, Wilson DB, White JW",
+1995,
+"The effect of sugar on behavior or cognition in children: a meta-analysis",
+"JAMA 274(20):1617-1621",
+"10.1001/jama.1995.03530200053037"
+]
+],
+"q": [
+[
+"What design did the studies in the sugar meta-analysis use, and why does it matter?",
+"Double-blind and placebo-controlled: nobody knew who had sugar, which removes expectancy effects."
+],
+[
+"What did the authors suggest explains parents' belief?",
+"Expectancy and common association."
+]
+],
+"pr": {
+"q": "In double-blind trials, how did sugar affect children's behaviour compared with a sweet placebo?",
+"o": [
+"Clearly more hyperactive",
+"No detectable difference",
+"Clearly calmer"
+],
+"k": 1,
+"ord": true,
+"x": "No detectable difference across 23 blinded studies."
+}
+},
+{
+"id": "homeopathy",
+"a": "revised",
+"s": "Popular myths",
+"v": "Myth",
+"x": "body",
+"t": "Homeopathy works no better than placebo",
+"c": "Australia's national health research council found no health condition for which there is reliable evidence that homeopathy works.",
+"f": "The National Health and Medical Research Council reviewed the evidence, including 225 controlled studies, across 68 health conditions. For some conditions, studies found homeopathy no more effective than placebo; for others, only poor-quality studies reported benefits; for the rest there was too little evidence to judge. It concluded that there are no health conditions for which there is reliable evidence that homeopathy is effective, and that it should not be used for conditions that are chronic, serious or could become serious. Homeopathy advocates criticised the review for counting as reliable only trials with at least 150 participants and top quality scores.",
+"g": "A",
+"gw": "A comprehensive government review of systematic reviews; no well-conducted placebo-controlled trial has shown homeopathy to be effective, and its proposed mechanism conflicts with basic chemistry.",
+"e": "No reliable effect beyond placebo for any of 68 conditions.",
+"n": "It does not mean people never feel better after homeopathy: placebo effects, natural recovery and the time spent with a practitioner are real.",
+"m": [
+"\"It worked for me.\" Most complaints treated this way improve on their own.",
+"Counting small positive trials while ignoring that larger, better trials are negative."
+],
+"u": "Do not use homeopathy in place of treatment for anything serious or persistent.",
+"p": "Anyone with a chronic or serious condition should see a doctor; delaying effective treatment is the main harm.",
+"src": [
+[
+"National Health and Medical Research Council",
+2015,
+"NHMRC information paper: evidence on the effectiveness of homeopathy for treating health conditions",
+"Canberra: National Health and Medical Research Council",
+"http://nla.gov.au/nla.obj-788185806"
+]
+],
+"q": [
+[
+"What did Australia's NHMRC conclude about homeopathy?",
+"There are no health conditions for which there is reliable evidence that homeopathy is effective."
+],
+[
+"Why might people improve after homeopathy even if it has no specific effect?",
+"Placebo effects, natural recovery and the consultation itself."
+]
+]
+},
+{
+"id": "oregon-medicaid",
+"a": "body",
+"s": "Medicine and prevention",
+"x": "evidence",
+"t": "What health insurance changed: the Oregon lottery",
+"c": "When Oregon allocated Medicaid by lottery, winning coverage reduced depression and financial strain within two years but produced no detectable change in blood pressure, cholesterol or blood sugar.",
+"f": "In 2008 Oregon drew names by lottery from a waiting list of low-income, uninsured adults, giving those selected the chance to apply for Medicaid. About two years later, researchers measured 6,387 adults who had been selected and 5,842 who had not, and used the random selection to estimate the effect of coverage. Coverage increased use of health care, the detection of diabetes and use of diabetes medication, reduced positive depression screens (about 21% against 30%) and reduced financial strain from medical costs. It had no significant effect on the prevalence or diagnosis of high blood pressure or high cholesterol, on their treatment, or on average glycated haemoglobin.",
+"g": "B",
+"gw": "A genuinely randomised design, which is rare for health insurance. But only about a third of those drawn ended up enrolled, follow-up lasted two years, and non-significant results on physical measures leave room for modest effects.",
+"e": "Clear effects on depression and finances; physical measures unchanged within the study's precision.",
+"n": "It does not show that insurance has no physical health benefit: a non-significant result over two years cannot exclude modest effects that take longer to appear.",
+"m": [
+"\"Medicaid does not improve health.\" Depression, diabetes detection and financial security improved.",
+"\"Coverage quickly fixes chronic disease.\" Blood pressure and cholesterol did not measurably change in two years."
+],
+"u": "When you read that a programme had no effect, ask which outcomes, over what period and with what precision.",
+"src": [
+[
+"Baicker K, Taubman SL, Allen HL, Bernstein M, Gruber J, Newhouse JP, Schneider EC, Wright BJ, Zaslavsky AM, Finkelstein A; Oregon Health Study Group",
+2013,
+"The Oregon experiment: effects of Medicaid on clinical outcomes",
+"New England Journal of Medicine 368(18):1713-1722",
+"10.1056/NEJMsa1212321"
+]
+],
+"q": [
+[
+"Why could the Oregon study estimate the causal effect of Medicaid?",
+"The chance to apply was allocated by lottery, so winners and losers were comparable except for access to coverage."
+],
+[
+"After two years, which outcomes changed and which did not?",
+"Depression, diabetes detection and financial strain improved; blood pressure, cholesterol and glycated haemoglobin did not change significantly."
+]
+],
+"pr": {
+"q": "Two years after Oregon's Medicaid lottery, which of these measurably improved for the winners?",
+"o": [
+"Blood pressure",
+"Depression and financial strain",
+"Blood sugar control"
+],
+"k": 1,
+"ord": false,
+"x": "Depression and financial strain improved; blood pressure and blood sugar did not change significantly."
+}
+}
+]

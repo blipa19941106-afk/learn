@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Priors</string>
+    <string name="widget_name">Principle of the day</string>
+    <string name="widget_desc">One evidence-graded principle, new each day</string>
+</resources>

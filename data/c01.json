@@ -1,0 +1,526 @@
+[
+{
+"id": "bp-lowering",
+"a": "body",
+"s": "Medicine and prevention",
+"t": "Lowering blood pressure",
+"c": "Each 10 mmHg fall in systolic blood pressure cuts major cardiovascular events by about a fifth, and the proportional benefit holds even when pressure starts below 130.",
+"f": "A meta-analysis of 123 trials of blood-pressure-lowering drugs (613,815 participants) expressed outcomes per 10 mmHg reduction in systolic pressure. Major cardiovascular events fell by 20% (RR 0.80, 95% CI 0.77 to 0.83), coronary heart disease by 17%, stroke by 27%, heart failure by 28% and death from any cause by 13%. Proportional effects were similar in trials whose participants started below 130 mmHg. The main drug classes performed similarly overall, with beta blockers less effective for some outcomes.",
+"g": "A",
+"gw": "Randomised trials with hard outcomes, a consistent dose-response and low-to-moderate heterogeneity (I² of 41% for major events). One of the most solid findings in medicine.",
+"e": "Large at population level. The relative reduction is roughly constant, so the absolute benefit depends on how high your baseline risk is.",
+"n": "It does not tell an individual whether treatment is worth it; that depends on absolute risk, side effects and preference.",
+"m": [
+"Thinking only people labelled hypertensive benefit. The relative effect was similar at lower starting pressures.",
+"Reading a 20% relative reduction as 20 fewer events per 100 people."
+],
+"u": "Know your blood pressure. If your cardiovascular risk is raised, treatment is among the best-supported preventive measures available.",
+"p": "Whether to start or change blood-pressure medication is a decision to make with a doctor, based on your overall risk.",
+"src": [
+[
+"Ettehad D, Emdin CA, Kiran A, Anderson SG, Callender T, Emberson J, Chalmers J, Rodgers A, Rahimi K",
+2016,
+"Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis",
+"The Lancet (2016), issue 10022",
+"https://pubmed.ncbi.nlm.nih.gov/26724178/"
+]
+],
+"q": [
+[
+"By how much did each 10 mmHg fall in systolic pressure cut major cardiovascular events?",
+"About 20% (RR 0.80)."
+],
+[
+"Did the proportional benefit depend on the starting blood pressure?",
+"No. It was similar in trials whose participants started below 130 mmHg."
+]
+],
+"pr": {
+"q": "Lowering systolic blood pressure by 10 mmHg with medication cuts major cardiovascular events by about how much?",
+"o": [
+"2%",
+"8%",
+"20%",
+"50%"
+],
+"k": 2,
+"ord": true,
+"x": "About 20%, in a meta-analysis of 123 trials with over 600,000 participants."
+},
+"fp": {
+"k": "RR",
+"n": "per 10 mmHg lower systolic pressure",
+"rows": [
+[
+"Major cardiovascular events",
+0.8,
+0.77,
+0.83
+],
+[
+"Coronary heart disease",
+0.83,
+null,
+null
+],
+[
+"Stroke",
+0.73,
+null,
+null
+],
+[
+"Heart failure",
+0.72,
+null,
+null
+],
+[
+"All-cause death",
+0.87,
+null,
+null
+]
+]
+}
+},
+{
+"id": "statins-ldl",
+"a": "body",
+"s": "Medicine and prevention",
+"t": "Statins and LDL cholesterol",
+"c": "Each 1 mmol/L reduction in LDL cholesterol with a statin lowers major vascular events by about 22% and all-cause mortality by about 10%, with no change in cancer.",
+"f": "The Cholesterol Treatment Trialists' Collaboration pooled individual data from 26 randomised trials (about 170,000 participants). Per 1.0 mmol/L reduction in LDL cholesterol, major vascular events fell by 22% (rate ratio 0.78, 95% CI 0.76 to 0.80) and all-cause mortality by 10% (RR 0.90, 0.87 to 0.93), mainly through fewer coronary deaths. More intensive regimens lowered LDL a further 0.51 mmol/L and cut major vascular events by a further 15%. Cancer incidence (RR 1.00) and non-vascular deaths (RR 0.97) did not change.",
+"g": "A",
+"gw": "Individual-participant meta-analysis of large randomised trials with hard outcomes; the effect per mmol/L was consistent across the patient types studied.",
+"e": "Moderate in relative terms and proportional to how far LDL falls. In the placebo-controlled trials, first major vascular events occurred in 2.8% versus 3.6% of participants a year.",
+"n": "It does not say that everyone should take a statin. The absolute benefit depends on baseline risk.",
+"m": [
+"\"Statins cause cancer.\" The trials show no change in cancer incidence.",
+"Comparing statins by percentage cuts without asking how far LDL fell."
+],
+"u": "Treat LDL cholesterol as a modifiable cause of heart disease. Whether a statin is right for you depends on your absolute risk.",
+"p": "Starting or stopping a statin is a medical decision; discuss your overall risk with a doctor.",
+"src": [
+[
+"Cholesterol Treatment Trialists' (CTT) Collaboration (Baigent C, Blackwell L, Emberson J, et al.)",
+2010,
+"Efficacy and safety of more intensive lowering of LDL cholesterol: a meta-analysis of data from 170,000 participants in 26 randomised trials",
+"The Lancet 376(9753):1670-1681",
+"10.1016/S0140-6736(10)61350-5"
+]
+],
+"q": [
+[
+"What reduction in major vascular events comes with each 1 mmol/L fall in LDL cholesterol?",
+"About 22% (rate ratio 0.78)."
+],
+[
+"Did statin treatment change cancer incidence in the pooled trials?",
+"No (RR 1.00)."
+]
+],
+"pr": {
+"q": "Statins lower major heart attacks and strokes by roughly how much for each 1 mmol/L fall in LDL cholesterol?",
+"o": [
+"2%",
+"10%",
+"22%",
+"60%"
+],
+"k": 2,
+"ord": true,
+"x": "About 22% per 1 mmol/L, across 26 trials and 170,000 people."
+},
+"fp": {
+"k": "RR",
+"n": "per 1 mmol/L lower LDL cholesterol",
+"rows": [
+[
+"Major vascular events",
+0.78,
+0.76,
+0.8
+],
+[
+"All-cause death",
+0.9,
+0.87,
+0.93
+],
+[
+"Non-vascular death",
+0.97,
+null,
+null
+],
+[
+"Cancer incidence",
+1.0,
+null,
+null
+]
+]
+}
+},
+{
+"id": "aspirin-elderly",
+"a": "body",
+"s": "Medicine and prevention",
+"t": "Daily aspirin in healthy older people",
+"c": "In healthy people aged 70 and over, daily low-dose aspirin did not reduce cardiovascular disease and increased serious bleeding.",
+"f": "The ASPREE trial randomised 19,114 people (median age 74, free of cardiovascular disease) to 100 mg aspirin or placebo for a median of 4.7 years. Cardiovascular disease occurred at 10.7 versus 11.3 events per 1,000 person-years (HR 0.95, not significant). Major haemorrhage occurred at 8.6 versus 6.2 per 1,000 person-years, mostly intracranial and upper gastrointestinal bleeding. Aspirin did not prolong disability-free survival. All-cause mortality, a secondary outcome, was higher on aspirin (HR 1.14, 95% CI 1.01 to 1.29), with cancer the main contributor.",
+"g": "A",
+"gw": "A large placebo-controlled trial with clear results on its main outcomes. The mortality signal is secondary and should not be over-read.",
+"e": "No benefit on cardiovascular events and about 2.4 extra major bleeds per 1,000 person-years.",
+"n": "It does not apply to people who already have heart disease or have had a stroke, for whom aspirin is established secondary prevention.",
+"m": [
+"\"An aspirin a day\" as a rule for everyone.",
+"Stopping aspirin prescribed after a heart attack or stroke because of this trial."
+],
+"u": "If you take aspirin without established cardiovascular disease, ask whether it is still advised. Never stop prescribed aspirin on your own.",
+"p": "Aspirin prescribed after a heart attack, stent or stroke should not be stopped without medical advice.",
+"src": [
+[
+"McNeil JJ, Wolfe R, Woods RL, Tonkin AM, Donnan GA, Nelson MR, et al.; ASPREE Investigator Group",
+2018,
+"Effect of aspirin on cardiovascular events and bleeding in the healthy elderly",
+"New England Journal of Medicine 379(16):1509-1518",
+"10.1056/NEJMoa1805819"
+]
+],
+"q": [
+[
+"In ASPREE, what happened to cardiovascular events and to major bleeding on aspirin?",
+"No significant change in cardiovascular events (HR 0.95); more major bleeding (8.6 vs 6.2 per 1,000 person-years)."
+],
+[
+"For whom does this result not apply?",
+"People with established cardiovascular disease, where aspirin is used for secondary prevention."
+]
+],
+"pr": {
+"q": "In healthy people over 70, daily low-dose aspirin changed the rate of cardiovascular events by how much?",
+"o": [
+"Cut it by half",
+"Cut it by a quarter",
+"No significant change",
+"Doubled it"
+],
+"k": 2,
+"ord": false,
+"x": "No significant change (HR 0.95), while major bleeding rose."
+},
+"fp": {
+"k": "HR",
+"n": "aspirin versus placebo",
+"rows": [
+[
+"Cardiovascular disease",
+0.95,
+null,
+null
+],
+[
+"All-cause death",
+1.14,
+1.01,
+1.29
+]
+]
+}
+},
+{
+"id": "omega-3",
+"a": "body",
+"s": "Supplements",
+"t": "Fish-oil capsules for the heart",
+"c": "Taking more long-chain omega-3, mostly as capsules, has little or no effect on death or cardiovascular events.",
+"f": "A Cochrane review of 86 randomised trials (162,796 people) compared higher with lower omega-3 intake for at least a year. More long-chain omega-3 (EPA and DHA) made little or no difference to all-cause mortality (RR 0.97) or cardiovascular events (RR 0.96, 95% CI 0.92 to 1.01). It may slightly reduce coronary heart disease deaths (RR 0.90): 334 people would need to increase intake to prevent one such death. Triglycerides fell by about 15%. Most trials used capsules; few used oily fish.",
+"g": "A",
+"gw": "A large Cochrane review with high-certainty evidence for the main outcomes.",
+"e": "None to very small. At best, hundreds of people must take omega-3 to prevent one coronary death.",
+"n": "It says little about eating oily fish as food, because most trials used capsules.",
+"m": [
+"Assuming that because fish eaters are healthier, fish-oil capsules make you healthier.",
+"Reading the fall in triglycerides as proof of fewer heart attacks."
+],
+"u": "Do not take fish-oil capsules to prevent heart disease. Blood pressure, LDL cholesterol, activity and not smoking are far better supported.",
+"src": [
+[
+"Abdelhamid AS, Brown TJ, Brainard JS, Biswas P, et al.",
+2020,
+"Omega-3 fatty acids for the primary and secondary prevention of cardiovascular disease",
+"Cochrane Database of Systematic Reviews, Issue 2, CD003177",
+"10.1002/14651858.CD003177.pub5"
+]
+],
+"q": [
+[
+"What did 86 trials find for omega-3 and all-cause mortality?",
+"Little or no effect (RR 0.97)."
+],
+[
+"Why does the fall in triglycerides not settle the question?",
+"A change in a blood marker is not the same as fewer heart attacks or deaths, which did not clearly change."
+]
+],
+"pr": {
+"q": "Across 86 randomised trials, how did extra omega-3 (mostly fish-oil capsules) change all-cause mortality?",
+"o": [
+"Cut it by about a third",
+"Cut it by about 10%",
+"Little or no change",
+"Increased it"
+],
+"k": 2,
+"ord": false,
+"x": "Little or no change (RR 0.97)."
+},
+"fp": {
+"k": "RR",
+"n": "more versus less omega-3",
+"rows": [
+[
+"All-cause death",
+0.97,
+null,
+null
+],
+[
+"Cardiovascular events",
+0.96,
+0.92,
+1.01
+],
+[
+"Coronary heart disease death",
+0.9,
+null,
+null
+]
+]
+}
+},
+{
+"id": "antioxidant-supplements",
+"a": "body",
+"s": "Supplements",
+"t": "Antioxidant supplements",
+"c": "Antioxidant supplements do not reduce mortality, and in the best-conducted trials beta-carotene and possibly vitamins E and A appear to increase it.",
+"f": "A Cochrane review pooled 78 randomised trials with 296,707 participants comparing beta-carotene, vitamin A, vitamin C, vitamin E or selenium with placebo or no intervention. Across all trials, supplements had no significant effect on mortality (RR 1.02). Restricted to the 56 trials at low risk of bias, they slightly but significantly increased mortality (about 1.03 times the risk). The excess was associated with beta-carotene and possibly vitamins E and A, not with vitamin C or selenium.",
+"g": "A",
+"gw": "A very large body of randomised trials. The harm signal appears when the analysis is limited to trials at low risk of bias; the overall estimate shows no effect.",
+"e": "No benefit. A small increase in risk of death in the strongest trials.",
+"n": "It concerns supplements, not antioxidant-rich foods, and it does not cover treatment of a diagnosed deficiency.",
+"m": [
+"\"Natural\" or \"antioxidant\" means harmless.",
+"Generalising from observational studies in which supplement users are healthier to begin with."
+],
+"u": "Do not take antioxidant supplements to live longer. Eat the foods.",
+"src": [
+[
+"Bjelakovic G, Nikolova D, Gluud LL, Simonetti RG, Gluud C",
+2012,
+"Antioxidant supplements for prevention of mortality in healthy participants and patients with various diseases",
+"Cochrane Database of Systematic Reviews, Issue 3, CD007176",
+"10.1002/14651858.CD007176.pub2"
+]
+],
+"q": [
+[
+"Which antioxidants were associated with increased mortality in the low-bias trials?",
+"Beta-carotene, and possibly vitamins E and A."
+],
+[
+"Why did the overall analysis and the low-bias analysis differ?",
+"Trials at higher risk of bias diluted a small harm that appeared in the best-conducted trials."
+]
+],
+"pr": {
+"q": "In the best-conducted trials, what did beta-carotene and vitamin E supplements do to mortality?",
+"o": [
+"Lowered it clearly",
+"No effect",
+"Slightly increased it"
+],
+"k": 2,
+"ord": false,
+"x": "Slightly increased it, in 56 trials at low risk of bias."
+},
+"fp": {
+"k": "RR",
+"n": "supplement versus placebo",
+"rows": [
+[
+"Death, all 78 trials",
+1.02,
+null,
+null
+],
+[
+"Death, 56 low-bias trials",
+1.03,
+null,
+null
+]
+]
+}
+},
+{
+"id": "dietary-fibre",
+"a": "body",
+"s": "Nutrition",
+"t": "Dietary fibre",
+"c": "People who eat the most fibre have 15 to 30% lower rates of death and several chronic diseases than those who eat the least, with benefits observed up to at least 25 to 29 g a day.",
+"f": "A WHO-commissioned series of meta-analyses covered 185 prospective studies (135 million person-years) and 58 clinical trials (more than 4,600 participants). Comparing the highest with the lowest fibre intakes, all-cause and cardiovascular mortality, coronary heart disease, stroke, type 2 diabetes and colorectal cancer were 15 to 30% lower; per 1,000 people this meant 13 fewer deaths and 6 fewer cases of coronary heart disease. Trials showed lower body weight and cholesterol with higher fibre intake. The authors recommend at least 25 to 29 g a day; most people eat under 20 g.",
+"g": "B",
+"gw": "Large and consistent, with supporting trials on weight and cholesterol. The disease outcomes come from observational studies relying on self-reported diets.",
+"e": "Moderate associations: 15 to 30% lower relative risk; 13 fewer deaths per 1,000 people between the highest and lowest intakes.",
+"n": "It does not prove that adding fibre causes the whole reduction, since high-fibre eaters differ in many ways, and it does not establish effects of fibre supplements.",
+"m": [
+"Treating the observational risk reductions as trial-proven.",
+"Assuming a fibre supplement equals whole foods."
+],
+"u": "Shift towards whole grains, pulses, vegetables and fruit. Going from under 20 g to 25 to 30 g a day is a realistic target.",
+"src": [
+[
+"Reynolds A, Mann J, Cummings J, Winter N, Mete E, Te Morenga L",
+2019,
+"Carbohydrate quality and human health: a series of systematic reviews and meta-analyses",
+"The Lancet 393(10170):434-445",
+"10.1016/S0140-6736(18)31809-9"
+]
+],
+"q": [
+[
+"What daily fibre intake do the authors recommend, and what do most people eat?",
+"At least 25 to 29 g; most eat under 20 g."
+],
+[
+"Which part of this evidence is randomised, and which is not?",
+"Trials support effects on body weight and cholesterol; the disease and mortality reductions come from observational studies."
+]
+],
+"pr": {
+"q": "Comparing people who eat the most and the least fibre, how much lower are their death rates?",
+"o": [
+"About 2%",
+"15 to 30%",
+"About 70%"
+],
+"k": 1,
+"ord": true,
+"x": "15 to 30% lower, across 185 prospective studies."
+}
+},
+{
+"id": "coffee",
+"a": "body",
+"s": "Nutrition",
+"t": "Coffee and health",
+"c": "Moderate coffee drinking is associated with lower mortality, with the largest relative reduction at 3 to 4 cups a day, but the evidence is almost all observational.",
+"f": "An umbrella review covered 201 meta-analyses of observational research (67 outcomes) and 17 meta-analyses of trials (9 outcomes). Compared with no coffee, 3 to 4 cups a day was associated with lower all-cause mortality (RR 0.83, 95% CI 0.79 to 0.88), cardiovascular mortality (RR 0.81) and cardiovascular disease (RR 0.85). Harms appeared mainly in pregnancy (for example low birth weight, OR 1.31) and for women at risk of fracture. Adjusting for smoking largely removed the harmful associations found elsewhere.",
+"g": "B",
+"gw": "Very large and consistent, but observational: coffee drinkers differ from abstainers, and people who feel unwell may stop drinking coffee.",
+"e": "About 17% lower relative mortality at 3 to 4 cups a day than none; small in absolute terms for one person.",
+"n": "It does not show that coffee extends life or that non-drinkers should start.",
+"m": [
+"\"Coffee is bad for the heart.\" The data point the other way.",
+"\"Coffee makes you live longer.\" Observational data cannot show that."
+],
+"u": "If you enjoy coffee, usual intakes give no reason to stop outside pregnancy. Watch the timing for sleep.",
+"src": [
+[
+"Poole R, Kennedy OJ, et al.",
+2017,
+"Coffee consumption and health: umbrella review of meta-analyses of multiple health outcomes",
+"BMJ 359:j5024",
+"10.1136/bmj.j5024"
+]
+],
+"q": [
+[
+"At what intake was the largest relative reduction in mortality observed?",
+"Three to four cups a day versus none (RR 0.83)."
+],
+[
+"In which group did harms appear?",
+"Pregnancy (for example low birth weight) and women at risk of fracture."
+]
+],
+"fp": {
+"k": "RR",
+"n": "3 to 4 cups a day versus none, observational",
+"rows": [
+[
+"All-cause death",
+0.83,
+0.79,
+0.88
+],
+[
+"Cardiovascular death",
+0.81,
+null,
+null
+],
+[
+"Cardiovascular disease",
+0.85,
+null,
+null
+]
+]
+}
+},
+{
+"id": "breakfast-weight",
+"a": "revised",
+"s": "Popular myths",
+"v": "Myth",
+"x": "body",
+"t": "Breakfast and weight loss",
+"c": "Eating breakfast does not help with weight loss; in trials, breakfast eaters took in more calories and weighed slightly more.",
+"f": "A meta-analysis of 13 randomised trials in high-income countries found that people assigned to eat breakfast had a higher total daily energy intake than those assigned to skip it (about 260 kcal a day, 95% CI 79 to 441) and weighed slightly more (0.44 kg, 0.07 to 0.82). Skipping breakfast did not lead to greater appetite later in the day. All trials were at high or unclear risk of bias, and follow-up was short: about seven weeks for weight and two weeks for energy intake.",
+"g": "B",
+"gw": "Randomised trials agree in direction, but they were few, short and at risk of bias. The earlier belief rested on observational studies in which breakfast eaters were healthier to begin with.",
+"e": "Small: about 0.4 kg and 260 kcal a day in favour of skipping, with wide uncertainty.",
+"n": "It does not show that skipping breakfast is a weight-loss method, or that breakfast is unhealthy.",
+"m": [
+"\"Breakfast kick-starts your metabolism.\"",
+"Using observational data in which breakfast eaters are healthier as evidence for breakfast."
+],
+"u": "Eat breakfast if you like it and it suits your day. Do not add it as a weight-loss strategy.",
+"src": [
+[
+"Sievert K, Hussain SM, Page MJ, Wang Y, Hughes HJ, Malek M, Cicuttini FM",
+2019,
+"Effect of breakfast on weight and energy intake: systematic review and meta-analysis of randomised controlled trials",
+"BMJ 364:l42",
+"10.1136/bmj.l42"
+]
+],
+"q": [
+[
+"In the trials, how did breakfast eaters compare with skippers on daily calories and weight?",
+"About 260 kcal a day more and about 0.44 kg heavier."
+],
+[
+"Why did the belief that breakfast prevents weight gain persist?",
+"It came from observational studies in which breakfast eaters differ from skippers in many other ways."
+]
+],
+"pr": {
+"q": "In randomised trials, people told to eat breakfast, compared with those told to skip it:",
+"o": [
+"Lost about 2 kg more",
+"Weighed about the same",
+"Ate about 260 kcal more a day and weighed slightly more"
+],
+"k": 2,
+"ord": false,
+"x": "They ate more and weighed slightly more, in 13 short trials."
+}
+}
+]
