@@ -1,85 +1,281 @@
 [
-{"id":"cbt-anxiety","a":"mind","s":"Anxiety","t":"CBT for anxiety disorders",
-"c":"Cognitive behavioural therapy reduces anxiety-disorder symptoms more than a psychological or pill placebo, by a moderate margin that recent trials suggest may be smaller.",
-"f":"A meta-analysis restricted to randomised placebo-controlled trials found moderate effects of CBT on symptoms of the target disorder (g = 0.56), smaller effects on other anxiety symptoms (g = 0.38), depression (g = 0.31) and quality of life (g = 0.30), and an odds ratio of 2.97 for response. Exposure-based treatments tended to do best. An update covering trials published since 2017 (10 studies, 1,250 participants, 7 of them on PTSD) found a smaller effect, g = 0.24.",
-"g":"A","gw":"Placebo-controlled RCTs, the strictest comparison available for psychotherapy. The recent smaller estimate is dominated by PTSD trials, so the size is less certain than the direction.",
-"e":"Moderate (g about 0.56): roughly 71% of treated patients end below the average placebo patient's symptom level. Possibly nearer g = 0.24 in recent trials.",
-"n":"It does not show that CBT works for everyone, and in PTSD trials dropout was higher with CBT (29%) than with placebo (17%).",
-"m":["Judging CBT from comparisons with waiting lists, which inflate effects.","\"Exposure makes anxiety worse.\" Exposure-based formats had the largest effects."],
-"u":"For a diagnosed anxiety disorder, structured CBT with an exposure component is a first-line option with a realistic chance of clear improvement.",
-"p":"Anxiety that restricts work, travel or relationships, or panic attacks, should be assessed by a clinician.",
-"es":{"k":"g","v":0.56},
-"src":[["Carpenter JK, Andrews LA, Witcraft SM, Powers MB, Smits JAJ, Hofmann SG",2018,"Cognitive behavioral therapy for anxiety and related disorders: a meta-analysis of randomized placebo-controlled trials","Depression and Anxiety 35(6):502-514","10.1002/da.22728"],["Bhattacharya S, Goicoechea C, Heshmati S, Carpenter JK, Hofmann SG",2023,"Efficacy of cognitive behavioral therapy for anxiety-related disorders: a meta-analysis of recent literature","Current Psychiatry Reports 25(1):19-30","10.1007/s11920-022-01402-8"]],
-"q":[["What was the placebo-controlled effect of CBT on target-disorder symptoms, and what did the update find?","g = 0.56 in the 2018 meta-analysis; g = 0.24 in trials published since 2017."],["Why are placebo-controlled trials a stricter test than waiting-list trials?","The control group also receives attention and expectation of benefit, so only the specific effect of CBT remains."]]},
-
-{"id":"screens-wellbeing","a":"mind","s":"Wellbeing","t":"Screens, social media and teenage wellbeing",
-"c":"Across very large surveys, digital technology use is associated with lower adolescent wellbeing, but the association is tiny: at most 0.4% of the variation.",
-"f":"Researchers analysed three large surveys (total n = 355,358) with specification curve analysis, running the whole range of defensible analyses instead of one. The association between technology use and wellbeing was negative but explained at most 0.4% of the variation. In the same data, regularly eating potatoes showed a similar association and wearing glasses a larger one; being bullied was about 4.3 times and smoking marijuana 2.7 times as strongly associated with lower wellbeing. Depending on analytic choices, the same data could yield positive, negative or null results.",
-"g":"D","gw":"Strong evidence that the average cross-sectional association is very small. Whether small averages hide serious harm to subgroups, and whether social media specifically is causal, is disputed.",
-"e":"Very small: r below about 0.07 in absolute value. Too small on average to justify policy by itself, in the authors' view.",
-"n":"Correlational and based on self-reported use. It cannot rule out harm for particular users or content, or effects on outcomes other than wellbeing scores.",
-"m":["\"Phones destroyed a generation\" stated as an established effect size.","\"Screens are harmless.\" A small average is compatible with harm to some."],
-"u":"Total screen hours is a poor target. What is displaced (sleep, activity, contact) and what is consumed matter more.",
-"d":"Haidt and Twenge argue that social media, especially for girls, shows larger associations than screen time overall and that timing of the rise in adolescent distress points to a causal role. Orben, Przybylski and others reply that associations are small and causal evidence weak. The disagreement turns on which exposures and outcomes to isolate and how to interpret small correlations.",
-"src":[["Orben A, Przybylski AK",2019,"The association between adolescent well-being and digital technology use","Nature Human Behaviour 3(2):173-182","10.1038/s41562-018-0506-1"]],
-"q":[["How much variation in adolescent wellbeing did technology use explain?","At most 0.4%."],["What does specification curve analysis do?","It runs all defensible analytic specifications and reports the distribution of results, instead of one chosen analysis."]]},
-
-{"id":"mindfulness-meditation","a":"mind","s":"Wellbeing","t":"Mindfulness meditation programmes",
-"c":"Mindfulness programmes produce small improvements in anxiety, depression and pain compared with non-specific active controls, and no demonstrated benefit for attention, sleep or positive mood.",
-"f":"A systematic review included 47 randomised trials with 3,515 participants and required active control conditions. Mindfulness programmes showed moderate-strength evidence of improved anxiety (effect size 0.38, 95% CI 0.12 to 0.64 at 8 weeks; 0.22 at 3 to 6 months), depression (0.30, CI 0.00 to 0.59 at 8 weeks; 0.23 later) and pain (0.33). Evidence was low or insufficient for positive mood, attention, substance use, eating, sleep and weight, and for mantra meditation on any outcome.",
-"g":"B","gw":"A rigorous review that excluded waiting-list comparisons. The effects are small, confidence intervals approach zero, and trials were short.",
-"e":"Small: 0.2 to 0.4 standard deviations on anxiety and depression. No evidence that meditation is better than other active treatments.",
-"n":"It does not support claims that meditation improves attention, sleep or general wellbeing, or that it is superior to exercise, therapy or medication.",
-"m":["Presenting mindfulness as a general cognitive enhancer.","Assuming more benefit than other structured activities provide."],
-"u":"A reasonable option for mild anxiety, low mood or chronic pain if it appeals to you. Expect modest effects.",
-"es":{"k":"d","v":0.38},
-"src":[["Goyal M, Singh S, Sibinga EMS, et al.",2014,"Meditation programs for psychological stress and well-being: a systematic review and meta-analysis","JAMA Internal Medicine 174(3):357-368","10.1001/jamainternmed.2013.13018"]],
-"q":[["For which outcomes did mindfulness show moderate-strength evidence of benefit?","Anxiety, depression and pain, with small effect sizes."],["Why does requiring active control groups matter?","It removes the effects of attention and expectation, which inflate comparisons with waiting lists."]]},
-
-{"id":"income-happiness","a":"mind","s":"Wellbeing","t":"Money and happiness",
-"c":"For most people day-to-day happiness keeps rising with income, on a logarithmic scale; it levels off only among the least happy fifth or so.",
-"f":"A 2010 study found emotional wellbeing flattening at an income of about 60,000 to 90,000 US dollars. A 2021 study using real-time phone sampling found no plateau. The authors then ran an adversarial collaboration with a neutral arbiter. Re-analysis showed that in the unhappiest group happiness rises with income up to about 100,000 dollars and then stops; in the middle of the distribution it rises linearly with log income; among the happiest it accelerates above 100,000 dollars.",
-"g":"B","gw":"Large samples and an adversarial collaboration that reconciled two conflicting findings. Correlational, US data, and the location of the threshold depends on modelling choices.",
-"e":"Small per dollar and logarithmic: each doubling of income goes with about the same increase, so a given sum matters much less at high incomes.",
-"n":"It does not show that money causes happiness, and it says little outside the United States.",
-"m":["\"Happiness stops rising at 75,000 dollars.\" True only for an unhappy minority.","\"More money always makes you happier.\" The relation is logarithmic and correlational."],
-"u":"Extra income is associated with more wellbeing but with steeply diminishing returns. If you are miserable despite a good income, more income is unlikely to be the remedy.",
-"d":"A later re-analysis argues that the 100,000-dollar threshold was assumed, not estimated, and that fitting it from the data gives a plateau near 200,000 dollars for everyone.",
-"src":[["Killingsworth MA, Kahneman D, Mellers B",2023,"Income and emotional well-being: a conflict resolved","PNAS 120(10):e2208661120","10.1073/pnas.2208661120"],["Bennedsen M",2023,"Income and emotional well-being: evidence for well-being plateauing around $200,000 per year","arXiv preprint 2401.05347 (not peer reviewed)","https://arxiv.org/abs/2401.05347v1"]],
-"q":[["For whom does happiness plateau with income, and at roughly what level?","For the least happy group, at about 100,000 dollars a year."],["What does a logarithmic relation between income and happiness imply?","Each doubling of income adds about the same amount, so absolute gains matter less as income rises."]]},
-
-{"id":"loss-aversion","a":"think","s":"Judgement and decisions","t":"Loss aversion",
-"c":"On average, people weigh a loss about twice as heavily as an equal gain.",
-"f":"A meta-analysis collected 607 empirical estimates of the loss-aversion coefficient from 150 articles in economics, psychology, neuroscience and other fields. The mean coefficient was 1.955, with a 95% probability that the true value lies between 1.820 and 2.102. Few features of study design were strongly related to the size of the estimate.",
-"g":"B","gw":"A large interdisciplinary meta-analysis with a tight average. But estimates vary widely between studies, and critics argue the effect depends on stakes and framing.",
-"e":"A loss counts roughly 1.8 to 2.1 times as much as an equal gain: many people refuse a coin flip to win 100 or lose 100, and accept when the win is about 200.",
-"n":"It does not show that everyone is loss averse in every situation; evidence for small stakes is weaker.",
-"m":["Treating the 2:1 ratio as a constant of human nature.","Using loss aversion to explain any reluctance to change."],
-"u":"When refusing a risk, check whether you are overweighting the possible loss. For repeated small gambles with positive expected value, accepting is usually the better policy.",
-"d":"Gal and Rucker argue that loss aversion is weaker and more context-dependent than usually presented, and that inertia or status-quo preference explains many classic demonstrations. The meta-analysis supports a robust average without resolving when the effect disappears.",
-"src":[["Brown AL, Imai T, Vieider FM, Camerer CF",2024,"Meta-analysis of empirical estimates of loss aversion","Journal of Economic Literature 62(2):485-516","10.1257/jel.20221698"]],
-"q":[["What is the mean loss-aversion coefficient across 607 estimates?","About 1.955 (interval 1.82 to 2.10)."],["What would a coefficient of 2 predict about a 50-50 gamble?","People need a potential gain about twice the potential loss before accepting."]]},
-
-{"id":"false-memories","a":"think","s":"Memory","t":"False memories of whole events",
-"c":"With repeated suggestion, about three in ten people come to remember a childhood event that never happened.",
-"f":"In memory-implantation studies, adults are told about a fabricated event from their childhood, alongside true ones, and asked to try to recall it over several sessions. A mega-analysis re-coded the transcripts of eight published studies (N = 423) with one consistent scheme. 30.4% of cases were classified as false memories, and another 23% as accepting the event to some degree. When the suggestion was accompanied by a photograph, the rate rose to 46.1%.",
-"g":"B","gw":"Pooled raw transcripts scored with uniform criteria, which is better than averaging published rates. Eight laboratory studies with volunteers and fairly mundane events.",
-"e":"About 30% full false memories and about 53% some degree of acceptance, after deliberate, repeated suggestion.",
-"n":"It does not show that most memories are false, or how often false memories arise in therapy or police interviews.",
-"m":["\"Memory works like a video recording.\"","Taking confidence and vivid detail as proof of accuracy.","\"Anyone can be made to remember anything.\" Most participants did not form a full false memory."],
-"u":"Treat vivid, confident recollections, your own included, as reconstructions. Where accuracy matters, write things down at the time and avoid leading questions.",
-"src":[["Scoboria A, Wade KA, Lindsay DS, Azad T, Strange D, Ost J, Hyman IE",2017,"A mega-analysis of memory reports from eight peer-reviewed false memory implantation studies","Memory 25(2):146-163","10.1080/09658211.2016.1260747"]],
-"q":[["What proportion of participants were classified as having a false memory?","30.4%, with a further 23% accepting the event to some degree."],["What raised the rate to 46.1%?","Presenting a photograph with the suggestion."]]},
-
-{"id":"hiring-validity","a":"people","s":"Personality and intelligence","t":"What predicts job performance",
-"c":"Selection methods predict job performance less well than the classic figures claimed, and structured interviews now rank above cognitive ability tests.",
-"f":"For decades the standard summary held that cognitive ability tests were among the best predictors, explaining over 25% of the variance in job performance. A re-examination found that earlier meta-analyses had systematically over-corrected for restriction of range. With defensible corrections, mean validity estimates fell by about .10 to .20 correlation points. Most procedures kept their approximate rank, but structured interviews emerged at the top and cognitive ability was no longer among the very best.",
-"g":"D","gw":"A careful methodological correction published in the field's leading journal. Other specialists dispute the new corrections, so the exact validities remain contested.",
-"e":"Validity coefficients for most methods fall by .10 to .20. Prediction of individual job performance is modest at best.",
-"n":"It does not show that ability is irrelevant to performance, and it concerns average validities that vary across jobs.",
-"m":["\"IQ is the best predictor of job success\" stated as settled.","Trusting unstructured interviews. Structure is what gives interviews their validity."],
-"u":"When hiring, use structured interviews and work-relevant tasks, and be modest about how well anyone can predict performance.",
-"d":"Sackett and colleagues argue the classic corrections were unjustified for most studies. Critics reply that range restriction is real in nearly all validation studies and that refusing to correct understates validity. The dispute is statistical: which correction fits the way the samples were selected.",
-"src":[["Sackett PR, Zhang C, Berry CM, Lievens F",2022,"Revisiting meta-analytic estimates of validity in personnel selection: addressing systematic overcorrection for restriction of range","Journal of Applied Psychology 107(11):2040-2068","10.1037/apl0000994"]],
-"q":[["Why did earlier meta-analyses overestimate the validity of selection methods?","They over-corrected for range restriction, inflating the corrected correlations."],["Which method came out on top after the revision?","Structured interviews."]]}
+{
+"id": "cbt-anxiety",
+"a": "mind",
+"s": "Anxiety",
+"t": "CBT for anxiety disorders",
+"c": "Cognitive behavioural therapy reduces anxiety-disorder symptoms more than a psychological or pill placebo, by a moderate margin that recent trials suggest may be smaller.",
+"f": "A meta-analysis restricted to randomised placebo-controlled trials found moderate effects of CBT on symptoms of the target disorder (g = 0.56), smaller effects on other anxiety symptoms (g = 0.38), depression (g = 0.31) and quality of life (g = 0.30), and an odds ratio of 2.97 for response. Exposure-based treatments tended to do best. An update covering trials published since 2017 (10 studies, 1,250 participants, 7 of them on PTSD) found a smaller effect, g = 0.24.",
+"g": "A",
+"gw": "Placebo-controlled RCTs, the strictest comparison available for psychotherapy. The recent smaller estimate is dominated by PTSD trials, so the size is less certain than the direction.",
+"e": "Moderate (g about 0.56): roughly 71% of treated patients end below the average placebo patient's symptom level. Possibly nearer g = 0.24 in recent trials.",
+"n": "It does not show that CBT works for everyone, and in PTSD trials dropout was higher with CBT (29%) than with placebo (17%).",
+"m": [
+"Judging CBT from comparisons with waiting lists, which inflate effects.",
+"\"Exposure makes anxiety worse.\" Exposure-based formats had the largest effects."
+],
+"u": "For a diagnosed anxiety disorder, structured CBT with an exposure component is a first-line option with a realistic chance of clear improvement.",
+"p": "Anxiety that restricts work, travel or relationships, or panic attacks, should be assessed by a clinician.",
+"es": {
+"k": "g",
+"v": 0.56
+},
+"src": [
+[
+"Carpenter JK, Andrews LA, Witcraft SM, Powers MB, Smits JAJ, Hofmann SG",
+2018,
+"Cognitive behavioral therapy for anxiety and related disorders: a meta-analysis of randomized placebo-controlled trials",
+"Depression and Anxiety 35(6):502-514",
+"10.1002/da.22728"
+],
+[
+"Bhattacharya S, Goicoechea C, Heshmati S, Carpenter JK, Hofmann SG",
+2023,
+"Efficacy of cognitive behavioral therapy for anxiety-related disorders: a meta-analysis of recent literature",
+"Current Psychiatry Reports 25(1):19-30",
+"10.1007/s11920-022-01402-8"
+]
+],
+"q": [
+[
+"What was the placebo-controlled effect of CBT on target-disorder symptoms, and what did the update find?",
+"g = 0.56 in the 2018 meta-analysis; g = 0.24 in trials published since 2017."
+],
+[
+"Why are placebo-controlled trials a stricter test than waiting-list trials?",
+"The control group also receives attention and expectation of benefit, so only the specific effect of CBT remains."
+]
+]
+},
+{
+"id": "screens-wellbeing",
+"a": "mind",
+"s": "Wellbeing",
+"t": "Screens, social media and teenage wellbeing",
+"c": "Across very large surveys, digital technology use is associated with lower adolescent wellbeing, but the association is tiny: at most 0.4% of the variation.",
+"f": "Researchers analysed three large surveys (total n = 355,358) with specification curve analysis, running the whole range of defensible analyses instead of one. The association between technology use and wellbeing was negative but explained at most 0.4% of the variation. In the same data, regularly eating potatoes showed a similar association and wearing glasses a larger one; being bullied was about 4.3 times and smoking marijuana 2.7 times as strongly associated with lower wellbeing. Depending on analytic choices, the same data could yield positive, negative or null results.",
+"g": "D",
+"gw": "Strong evidence that the average cross-sectional association is very small. Whether small averages hide serious harm to subgroups, and whether social media specifically is causal, is disputed.",
+"e": "Very small: r below about 0.07 in absolute value. Too small on average to justify policy by itself, in the authors' view.",
+"n": "Correlational and based on self-reported use. It cannot rule out harm for particular users or content, or effects on outcomes other than wellbeing scores.",
+"m": [
+"\"Phones destroyed a generation\" stated as an established effect size.",
+"\"Screens are harmless.\" A small average is compatible with harm to some."
+],
+"u": "Total screen hours is a poor target. What is displaced (sleep, activity, contact) and what is consumed matter more.",
+"d": "The authors show that the same data sets can yield negative, positive or null associations depending on analytic choices, which is why published studies conflict. Whether a small average association conceals larger harm from particular kinds of use is not settled by this study.",
+"src": [
+[
+"Orben A, Przybylski AK",
+2019,
+"The association between adolescent well-being and digital technology use",
+"Nature Human Behaviour 3(2):173-182",
+"10.1038/s41562-018-0506-1"
+]
+],
+"q": [
+[
+"How much variation in adolescent wellbeing did technology use explain?",
+"At most 0.4%."
+],
+[
+"What does specification curve analysis do?",
+"It runs all defensible analytic specifications and reports the distribution of results, instead of one chosen analysis."
+]
+]
+},
+{
+"id": "mindfulness-meditation",
+"a": "mind",
+"s": "Wellbeing",
+"t": "Mindfulness meditation programmes",
+"c": "Mindfulness programmes produce small improvements in anxiety, depression and pain compared with non-specific active controls, and no demonstrated benefit for attention, sleep or positive mood.",
+"f": "A systematic review included 47 randomised trials with 3,515 participants and required active control conditions. Mindfulness programmes showed moderate-strength evidence of improved anxiety (effect size 0.38, 95% CI 0.12 to 0.64 at 8 weeks; 0.22 at 3 to 6 months), depression (0.30, CI 0.00 to 0.59 at 8 weeks; 0.23 later) and pain (0.33). Evidence was low or insufficient for positive mood, attention, substance use, eating, sleep and weight, and for mantra meditation on any outcome.",
+"g": "B",
+"gw": "A rigorous review that excluded waiting-list comparisons. The effects are small, confidence intervals approach zero, and trials were short.",
+"e": "Small: 0.2 to 0.4 standard deviations on anxiety and depression. No evidence that meditation is better than other active treatments.",
+"n": "It does not support claims that meditation improves attention, sleep or general wellbeing, or that it is superior to exercise, therapy or medication.",
+"m": [
+"Presenting mindfulness as a general cognitive enhancer.",
+"Assuming more benefit than other structured activities provide."
+],
+"u": "A reasonable option for mild anxiety, low mood or chronic pain if it appeals to you. Expect modest effects.",
+"es": {
+"k": "d",
+"v": 0.38
+},
+"src": [
+[
+"Goyal M, Singh S, Sibinga EMS, et al.",
+2014,
+"Meditation programs for psychological stress and well-being: a systematic review and meta-analysis",
+"JAMA Internal Medicine 174(3):357-368",
+"10.1001/jamainternmed.2013.13018"
+]
+],
+"q": [
+[
+"For which outcomes did mindfulness show moderate-strength evidence of benefit?",
+"Anxiety, depression and pain, with small effect sizes."
+],
+[
+"Why does requiring active control groups matter?",
+"It removes the effects of attention and expectation, which inflate comparisons with waiting lists."
+]
+]
+},
+{
+"id": "income-happiness",
+"a": "mind",
+"s": "Wellbeing",
+"t": "Money and happiness",
+"c": "For most people day-to-day happiness keeps rising with income, on a logarithmic scale; it levels off only among the least happy fifth or so.",
+"f": "A 2010 study found emotional wellbeing flattening at an income of about 60,000 to 90,000 US dollars. A 2021 study using real-time phone sampling found no plateau. The authors then ran an adversarial collaboration with a neutral arbiter. Re-analysis showed that in the unhappiest group happiness rises with income up to about 100,000 dollars and then stops; in the middle of the distribution it rises linearly with log income; among the happiest it accelerates above 100,000 dollars.",
+"g": "B",
+"gw": "Large samples and an adversarial collaboration that reconciled two conflicting findings. Correlational, US data, and the location of the threshold depends on modelling choices.",
+"e": "Small per dollar and logarithmic: each doubling of income goes with about the same increase, so a given sum matters much less at high incomes.",
+"n": "It does not show that money causes happiness, and it says little outside the United States.",
+"m": [
+"\"Happiness stops rising at 75,000 dollars.\" True only for an unhappy minority.",
+"\"More money always makes you happier.\" The relation is logarithmic and correlational."
+],
+"u": "Extra income is associated with more wellbeing but with steeply diminishing returns. If you are miserable despite a good income, more income is unlikely to be the remedy.",
+"d": "A later re-analysis argues that the 100,000-dollar threshold was assumed, not estimated, and that fitting it from the data gives a plateau near 200,000 dollars for everyone.",
+"src": [
+[
+"Killingsworth MA, Kahneman D, Mellers B",
+2023,
+"Income and emotional well-being: a conflict resolved",
+"PNAS 120(10):e2208661120",
+"10.1073/pnas.2208661120"
+],
+[
+"Bennedsen M",
+2023,
+"Income and emotional well-being: evidence for well-being plateauing around $200,000 per year",
+"arXiv preprint 2401.05347 (not peer reviewed)",
+"https://arxiv.org/abs/2401.05347v1"
+]
+],
+"q": [
+[
+"For whom does happiness plateau with income, and at roughly what level?",
+"For the least happy group, at about 100,000 dollars a year."
+],
+[
+"What does a logarithmic relation between income and happiness imply?",
+"Each doubling of income adds about the same amount, so absolute gains matter less as income rises."
+]
+]
+},
+{
+"id": "loss-aversion",
+"a": "think",
+"s": "Judgement and decisions",
+"t": "Loss aversion",
+"c": "On average, people weigh a loss about twice as heavily as an equal gain.",
+"f": "A meta-analysis collected 607 empirical estimates of the loss-aversion coefficient from 150 articles in economics, psychology, neuroscience and other fields. The mean coefficient was 1.955, with a 95% probability that the true value lies between 1.820 and 2.102. Few features of study design were strongly related to the size of the estimate.",
+"g": "B",
+"gw": "A large interdisciplinary meta-analysis with a tight average. Individual estimates vary between studies, and the figure averages over very different tasks.",
+"e": "A loss counts roughly 1.8 to 2.1 times as much as an equal gain: many people refuse a coin flip to win 100 or lose 100, and accept when the win is about 200.",
+"n": "It does not show that everyone is loss averse in every situation. The figure is an average across many kinds of task and population.",
+"m": [
+"Treating the 2:1 ratio as a constant of human nature.",
+"Using loss aversion to explain any reluctance to change."
+],
+"u": "When refusing a risk, check whether you are overweighting the possible loss. For repeated small gambles with positive expected value, accepting is usually the better policy.",
+"src": [
+[
+"Brown AL, Imai T, Vieider FM, Camerer CF",
+2024,
+"Meta-analysis of empirical estimates of loss aversion",
+"Journal of Economic Literature 62(2):485-516",
+"10.1257/jel.20221698"
+]
+],
+"q": [
+[
+"What is the mean loss-aversion coefficient across 607 estimates?",
+"About 1.955 (interval 1.82 to 2.10)."
+],
+[
+"What would a coefficient of 2 predict about a 50-50 gamble?",
+"People need a potential gain about twice the potential loss before accepting."
+]
+]
+},
+{
+"id": "false-memories",
+"a": "think",
+"s": "Memory",
+"t": "False memories of whole events",
+"c": "With repeated suggestion, about three in ten people come to remember a childhood event that never happened.",
+"f": "In memory-implantation studies, adults are told about a fabricated event from their childhood, alongside true ones, and asked to try to recall it over several sessions. A mega-analysis re-coded the transcripts of eight published studies (N = 423) with one consistent scheme. 30.4% of cases were classified as false memories, and another 23% as accepting the event to some degree. When the suggestion was accompanied by a photograph, the rate rose to 46.1%.",
+"g": "B",
+"gw": "Pooled raw transcripts scored with uniform criteria, which is better than averaging published rates. Eight laboratory studies with volunteers and fairly mundane events.",
+"e": "About 30% full false memories and about 53% some degree of acceptance, after deliberate, repeated suggestion.",
+"n": "It does not show that most memories are false, or how often false memories arise in therapy or police interviews.",
+"m": [
+"\"Memory works like a video recording.\"",
+"Taking confidence and vivid detail as proof of accuracy.",
+"\"Anyone can be made to remember anything.\" Most participants did not form a full false memory."
+],
+"u": "Treat vivid, confident recollections, your own included, as reconstructions. Where accuracy matters, write things down at the time and avoid leading questions.",
+"src": [
+[
+"Scoboria A, Wade KA, Lindsay DS, Azad T, Strange D, Ost J, Hyman IE",
+2017,
+"A mega-analysis of memory reports from eight peer-reviewed false memory implantation studies",
+"Memory 25(2):146-163",
+"10.1080/09658211.2016.1260747"
+]
+],
+"q": [
+[
+"What proportion of participants were classified as having a false memory?",
+"30.4%, with a further 23% accepting the event to some degree."
+],
+[
+"What raised the rate to 46.1%?",
+"Presenting a photograph with the suggestion."
+]
+]
+},
+{
+"id": "hiring-validity",
+"a": "people",
+"s": "Personality and intelligence",
+"t": "What predicts job performance",
+"c": "Selection methods predict job performance less well than the classic figures claimed, and structured interviews now rank above cognitive ability tests.",
+"f": "For decades the standard summary held that cognitive ability tests were among the best predictors, explaining over 25% of the variance in job performance. A re-examination found that earlier meta-analyses had systematically over-corrected for restriction of range. With defensible corrections, mean validity estimates fell by about .10 to .20 correlation points. Most procedures kept their approximate rank, but structured interviews emerged at the top and cognitive ability was no longer among the very best.",
+"g": "D",
+"gw": "A careful methodological correction published in the field's leading journal. Other specialists dispute the new corrections, so the exact validities remain contested.",
+"e": "Validity coefficients for most methods fall by .10 to .20. Prediction of individual job performance is modest at best.",
+"n": "It does not show that ability is irrelevant to performance, and it concerns average validities that vary across jobs.",
+"m": [
+"\"IQ is the best predictor of job success\" stated as settled.",
+"Trusting unstructured interviews. Structure is what gives interviews their validity."
+],
+"u": "When hiring, use structured interviews and work-relevant tasks, and be modest about how well anyone can predict performance.",
+"d": "Sackett and colleagues argue the classic corrections were unjustified for most studies. Critics reply that range restriction is real in nearly all validation studies and that refusing to correct understates validity. The dispute is statistical: which correction fits the way the samples were selected.",
+"src": [
+[
+"Sackett PR, Zhang C, Berry CM, Lievens F",
+2022,
+"Revisiting meta-analytic estimates of validity in personnel selection: addressing systematic overcorrection for restriction of range",
+"Journal of Applied Psychology 107(11):2040-2068",
+"10.1037/apl0000994"
+]
+],
+"q": [
+[
+"Why did earlier meta-analyses overestimate the validity of selection methods?",
+"They over-corrected for range restriction, inflating the corrected correlations."
+],
+[
+"Which method came out on top after the revision?",
+"Structured interviews."
+]
+]
+}
 ]

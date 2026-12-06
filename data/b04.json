@@ -1,50 +1,166 @@
 [
-{"id":"job-strain-heart","a":"body","s":"Stress","t":"Work stress and heart disease",
-"c":"High-demand, low-control work is associated with a modestly higher risk of coronary heart disease, far smaller than the effect of smoking or blood pressure.",
-"f":"Individual-participant data from 13 European cohorts (197,473 employed adults free of heart disease; 15% reported job strain). Over a mean of 7.5 years there were 2,358 coronary events. Adjusted for age and sex, the hazard ratio for job strain was 1.23 (95% CI 1.10 to 1.37), robust to adjustment for socioeconomic status and lifestyle. Earlier published studies had suggested a doubling of risk; pooling published and unpublished data cut that estimate sharply.",
-"g":"B","gw":"Large, harmonised, includes unpublished cohorts to counter publication bias. Observational, with job strain self-reported once.",
-"e":"Small: 23% higher relative risk. The authors conclude that preventing job strain would avert far less disease than tackling standard risk factors.",
-"n":"It does not show that stress in general causes heart attacks, or that stress management reduces cardiac events.",
-"m":["\"Stress is the main cause of heart disease.\" The estimate is modest.","Trusting the earlier published literature, which overestimated the association roughly fourfold in excess risk."],
-"u":"Work stress deserves attention for wellbeing. For the heart, blood pressure, lipids, smoking and activity matter more.",
-"src":[["Kivimaki M, Nyberg ST, Batty GD, et al.; IPD-Work Consortium",2012,"Job strain as a risk factor for coronary heart disease: a collaborative meta-analysis of individual participant data","The Lancet 380(9852):1491-1497","https://pmc.ncbi.nlm.nih.gov/articles/PMC3486012"]],
-"q":[["What hazard ratio did the pooled individual-participant analysis find for job strain and coronary disease?","1.23 (95% CI 1.10 to 1.37)."],["Why was this lower than earlier estimates?","It included unpublished cohorts and harmonised measures, removing much publication bias."]]},
-
-{"id":"antidepressants-efficacy","a":"mind","s":"Depression","t":"Antidepressants: how well they work",
-"c":"Antidepressants outperform placebo for acute major depression in adults, but the average advantage is modest and seems to be concentrated in a minority of patients.",
-"f":"A network meta-analysis of 522 double-blind trials (116,477 participants) found all 21 drugs more effective than placebo over about 8 weeks, with odds ratios for response from 2.13 (amitriptyline) to 1.37 (reboxetine). An individual-participant analysis of 232 FDA-submitted trials (73,388 participants) found that responses fell into three groups: a large response occurred in 24.5% on drug against 9.6% on placebo, and a minimal response in 12.2% against 21.5%. The authors estimate that about 15% of participants have a substantial drug effect beyond placebo.",
-"g":"A","gw":"Among the largest evidence bases in medicine, including unpublished regulatory data. What is debated is the clinical meaning of the average difference, not its existence.",
-"e":"Small to moderate on average. Roughly 15 in 100 treated people obtain a large benefit they would not have had on placebo; many improve on either.",
-"n":"Trials last about 8 weeks, exclude many real-world patients, and cannot say who will respond. They do not test long-term outcomes.",
-"m":["\"Antidepressants are just placebos.\" They consistently beat placebo.","\"They work for most people.\" Most improvement in trials also occurs on placebo.","Judging one's own response from the average."],
-"u":"A reasonable option for moderate to severe depression, with an honest expectation: a real chance of marked benefit, no guarantee, and a need for review after some weeks.",
-"d":"Cipriani and colleagues read the data as clear evidence of efficacy. Kirsch and others argue the average difference of about two points on the Hamilton scale is below what patients notice. The three-group analysis suggests both can be true: a small mean produced by a subset with large effects.",
-"p":"Starting, changing or stopping an antidepressant should be done with a prescriber. Stopping abruptly can cause withdrawal symptoms.",
-"src":[["Cipriani A, Furukawa TA, Salanti G, et al.",2018,"Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis","The Lancet 391(10128):1357-1366","10.1016/S0140-6736(17)32802-7"],["Stone MB, Yaseen ZS, Miller BJ, Richardville K, Kalaria SN, Kirsch I",2022,"Response to acute monotherapy for major depressive disorder in randomized, placebo controlled trials submitted to the US Food and Drug Administration: individual participant data analysis","BMJ 378:e067606","10.1136/bmj-2021-067606"]],
-"q":[["In the FDA individual-participant analysis, what share had a large response on drug versus placebo?","24.5% versus 9.6%; about 15% were estimated to benefit substantially beyond placebo."],["Why can a small average effect coexist with large effects in some patients?","The mean averages over a minority with large drug-specific responses and a majority whose response is not drug-specific."]]},
-
-{"id":"psychotherapy-depression","a":"mind","s":"Depression","t":"Psychotherapy for depression",
-"c":"The main psychotherapies for adult depression all work better than usual care or waiting, and differ little from each other.",
-"f":"A network meta-analysis of 331 randomised trials (34,285 patients) compared cognitive behavioural, interpersonal, psychodynamic, problem-solving, behavioural activation, life-review and third-wave therapies and supportive counselling. All beat care-as-usual and waiting list. Odds ratios for response against care-as-usual ranged from 1.37 (non-directive supportive counselling) to 3.44 (life-review therapy). All except supportive counselling and psychodynamic therapy also beat pill placebo.",
-"g":"A","gw":"Hundreds of RCTs. Caveats: waiting-list controls inflate effects, blinding is impossible, and many trials are small with risk of bias.",
-"e":"Moderate. Response is roughly 1.5 to 3 times more likely than with usual care, depending on therapy and comparison.",
-"n":"It does not show which therapy suits which person, and effects against waiting lists overstate what therapy adds to ordinary support.",
-"m":["\"CBT is the only evidence-based therapy.\" Several structured therapies perform similarly.","Comparing a therapy effect measured against a waiting list with a drug effect measured against placebo."],
-"u":"Choose a structured therapy you can access and will attend, with a therapist you can work with. The brand matters less than completing it.",
-"p":"For persistent or severe depression, a clinician can help decide between therapy, medication or both.",
-"src":[["Cuijpers P, Quero S, Noma H, et al.",2021,"Psychotherapies for depression: a network meta-analysis covering efficacy, acceptability and long-term outcomes of all main treatment types","World Psychiatry 20(2):283-293","10.1002/wps.20860"]],
-"q":[["How did the different psychotherapies compare with each other?","Mostly similar; all beat care-as-usual and waiting list."],["Why do waiting-list comparisons inflate apparent effects?","People on a waiting list tend to improve less than untreated people would, so the control group underperforms."]]},
-
-{"id":"serotonin-theory","a":"mind","s":"Depression","t":"Is depression caused by low serotonin?",
-"c":"There is no consistent evidence that depression is caused by low serotonin, although the serotonin system may still be involved in more complex ways.",
-"f":"An umbrella review in Molecular Psychiatry (2022) examined the main lines of research on serotonin and depression (serotonin and its metabolite, receptors, the transporter, tryptophan depletion, the transporter gene) and concluded there was no convincing evidence that depression is associated with, or caused by, lower serotonin concentrations or activity. Thirty-six researchers replied that this overstates the case, citing tryptophan-depletion and molecular-imaging studies and criticising the review's methods.",
-"g":"D","gw":"The narrow chemical-imbalance claim lacks support and most researchers had already abandoned it. Whether serotonin is involved at all remains disputed.",
-"e":"Not applicable: this concerns a causal theory, not a treatment effect.",
-"n":"It does not show that antidepressants do not work. Efficacy is established by trials, whatever the mechanism.",
-"m":["\"No serotonin deficit, therefore antidepressants are useless.\" A treatment can work without correcting a deficiency.","\"Depression is purely social, biology is irrelevant.\" The review tested one hypothesis only."],
-"u":"Drop the \"chemical imbalance\" explanation. Judge treatments by trial outcomes, not by a mechanism story.",
-"d":"Moncrieff and colleagues hold that the low-serotonin hypothesis has no support and that the public has been misinformed. Jauhar and colleagues hold that evidence still implicates the serotonin system and that the review was methodologically weak. Both sides agree the simple deficiency model is inadequate.",
-"p":"Nothing here is a reason to stop medication on your own. Discuss any change with your prescriber.",
-"src":[["Moncrieff J, Cooper RE, Stockmann T, Amendola S, Hengartner MP, Horowitz MA",2022,"The serotonin theory of depression: a systematic umbrella review of the evidence","Molecular Psychiatry (2022); authors' summary and reply at link","10.1038/s41380-023-02094-z"],["Jauhar S, Arnone D, Baldwin DS, et al.",2023,"A leaky umbrella has little value: evidence clearly indicates the serotonin system is implicated in depression","Molecular Psychiatry 28:3149-3152","10.1038/s41380-023-02095-y"]],
-"q":[["What exactly did the umbrella review conclude?","No convincing evidence that depression is associated with or caused by lower serotonin concentrations or activity."],["Why does this not settle whether antidepressants work?","Efficacy is shown by placebo-controlled trials and does not depend on the deficiency theory being true."]]}
+{
+"id": "job-strain-heart",
+"a": "body",
+"s": "Stress",
+"t": "Work stress and heart disease",
+"c": "High-demand, low-control work is associated with a modestly higher risk of coronary heart disease, far smaller than the effect of smoking or blood pressure.",
+"f": "Individual-participant data from 13 European cohorts (197,473 employed adults free of heart disease; 15% reported job strain). Over a mean of 7.5 years there were 2,358 coronary events. Adjusted for age and sex, the hazard ratio for job strain was 1.23 (95% CI 1.10 to 1.37), robust to adjustment for socioeconomic status and lifestyle. Earlier published studies had suggested a doubling of risk; pooling published and unpublished data cut that estimate sharply.",
+"g": "B",
+"gw": "Large, harmonised, includes unpublished cohorts to counter publication bias. Observational, with job strain self-reported once.",
+"e": "Small: 23% higher relative risk. The authors conclude that preventing job strain would avert far less disease than tackling standard risk factors.",
+"n": "It does not show that stress in general causes heart attacks, or that stress management reduces cardiac events.",
+"m": [
+"\"Stress is the main cause of heart disease.\" The estimate is modest.",
+"Trusting the earlier published literature, which overestimated the association roughly fourfold in excess risk."
+],
+"u": "Work stress deserves attention for wellbeing. For the heart, blood pressure, lipids, smoking and activity matter more.",
+"src": [
+[
+"Kivimaki M, Nyberg ST, Batty GD, et al.; IPD-Work Consortium",
+2012,
+"Job strain as a risk factor for coronary heart disease: a collaborative meta-analysis of individual participant data",
+"The Lancet 380(9852):1491-1497",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC3486012"
+]
+],
+"q": [
+[
+"What hazard ratio did the pooled individual-participant analysis find for job strain and coronary disease?",
+"1.23 (95% CI 1.10 to 1.37)."
+],
+[
+"Why was this lower than earlier estimates?",
+"It included unpublished cohorts and harmonised measures, removing much publication bias."
+]
+]
+},
+{
+"id": "antidepressants-efficacy",
+"a": "mind",
+"s": "Depression",
+"t": "Antidepressants: how well they work",
+"c": "Antidepressants outperform placebo for acute major depression in adults, but the average advantage is modest and seems to be concentrated in a minority of patients.",
+"f": "A network meta-analysis of 522 double-blind trials (116,477 participants) found all 21 drugs more effective than placebo over about 8 weeks, with odds ratios for response from 2.13 (amitriptyline) to 1.37 (reboxetine). An individual-participant analysis of 232 FDA-submitted trials (73,388 participants) found that responses fell into three groups: a large response occurred in 24.5% on drug against 9.6% on placebo, and a minimal response in 12.2% against 21.5%. The authors estimate that about 15% of participants have a substantial drug effect beyond placebo.",
+"g": "A",
+"gw": "Among the largest evidence bases in medicine, including unpublished regulatory data. What is debated is the clinical meaning of the average difference, not its existence.",
+"e": "Small to moderate on average. Roughly 15 in 100 treated people obtain a large benefit they would not have had on placebo; many improve on either.",
+"n": "Trials last about 8 weeks, exclude many real-world patients, and cannot say who will respond. They do not test long-term outcomes.",
+"m": [
+"\"Antidepressants are just placebos.\" They consistently beat placebo.",
+"\"They work for most people.\" Most improvement in trials also occurs on placebo.",
+"Judging one's own response from the average."
+],
+"u": "A reasonable option for moderate to severe depression, with an honest expectation: a real chance of marked benefit, no guarantee, and a need for review after some weeks.",
+"d": "Cipriani and colleagues read the trial data as clear evidence of efficacy for all 21 drugs. Stone and colleagues, analysing individual participants, conclude that a substantial drug-specific benefit is confined to about 15% of them. Both can hold: a modest mean produced by a subset with large effects.",
+"p": "Starting, changing or stopping an antidepressant should be done with a prescriber. Stopping abruptly can cause withdrawal symptoms.",
+"src": [
+[
+"Cipriani A, Furukawa TA, Salanti G, et al.",
+2018,
+"Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis",
+"The Lancet 391(10128):1357-1366",
+"10.1016/S0140-6736(17)32802-7"
+],
+[
+"Stone MB, Yaseen ZS, Miller BJ, Richardville K, Kalaria SN, Kirsch I",
+2022,
+"Response to acute monotherapy for major depressive disorder in randomized, placebo controlled trials submitted to the US Food and Drug Administration: individual participant data analysis",
+"BMJ 378:e067606",
+"10.1136/bmj-2021-067606"
+]
+],
+"q": [
+[
+"In the FDA individual-participant analysis, what share had a large response on drug versus placebo?",
+"24.5% versus 9.6%; about 15% were estimated to benefit substantially beyond placebo."
+],
+[
+"Why can a small average effect coexist with large effects in some patients?",
+"The mean averages over a minority with large drug-specific responses and a majority whose response is not drug-specific."
+]
+]
+},
+{
+"id": "psychotherapy-depression",
+"a": "mind",
+"s": "Depression",
+"t": "Psychotherapy for depression",
+"c": "The main psychotherapies for adult depression all work better than usual care or waiting, and differ little from each other.",
+"f": "A network meta-analysis of 331 randomised trials (34,285 patients) compared cognitive behavioural, interpersonal, psychodynamic, problem-solving, behavioural activation, life-review and third-wave therapies and supportive counselling. All beat care-as-usual and waiting list. Odds ratios for response against care-as-usual ranged from 1.37 (non-directive supportive counselling) to 3.44 (life-review therapy). All except supportive counselling and psychodynamic therapy also beat pill placebo.",
+"g": "A",
+"gw": "Hundreds of RCTs. Caveats: waiting-list controls inflate effects, blinding is impossible, and many trials are small with risk of bias.",
+"e": "Moderate. Response is roughly 1.5 to 3 times more likely than with usual care, depending on therapy and comparison.",
+"n": "It does not show which therapy suits which person, and effects against waiting lists overstate what therapy adds to ordinary support.",
+"m": [
+"\"CBT is the only evidence-based therapy.\" Several structured therapies perform similarly.",
+"Comparing a therapy effect measured against a waiting list with a drug effect measured against placebo."
+],
+"u": "Choose a structured therapy you can access and will attend, with a therapist you can work with. The brand matters less than completing it.",
+"p": "For persistent or severe depression, a clinician can help decide between therapy, medication or both.",
+"src": [
+[
+"Cuijpers P, Quero S, Noma H, et al.",
+2021,
+"Psychotherapies for depression: a network meta-analysis covering efficacy, acceptability and long-term outcomes of all main treatment types",
+"World Psychiatry 20(2):283-293",
+"10.1002/wps.20860"
+]
+],
+"q": [
+[
+"How did the different psychotherapies compare with each other?",
+"Mostly similar; all beat care-as-usual and waiting list."
+],
+[
+"Why do waiting-list comparisons inflate apparent effects?",
+"People on a waiting list tend to improve less than untreated people would, so the control group underperforms."
+]
+]
+},
+{
+"id": "serotonin-theory",
+"a": "mind",
+"s": "Depression",
+"t": "Is depression caused by low serotonin?",
+"c": "There is no consistent evidence that depression is caused by low serotonin, although the serotonin system may still be involved in more complex ways.",
+"f": "An umbrella review in Molecular Psychiatry (2022) examined the main lines of research on serotonin and depression (serotonin and its metabolite, receptors, the transporter, tryptophan depletion, the transporter gene) and concluded there was no convincing evidence that depression is associated with, or caused by, lower serotonin concentrations or activity. Thirty-six researchers replied that this overstates the case, citing tryptophan-depletion and molecular-imaging studies and criticising the review's methods.",
+"g": "D",
+"gw": "The narrow chemical-imbalance claim lacks support and most researchers had already abandoned it. Whether serotonin is involved at all remains disputed.",
+"e": "Not applicable: this concerns a causal theory, not a treatment effect.",
+"n": "It does not show that antidepressants do not work. Efficacy is established by trials, whatever the mechanism.",
+"m": [
+"\"No serotonin deficit, therefore antidepressants are useless.\" A treatment can work without correcting a deficiency.",
+"\"Depression is purely social, biology is irrelevant.\" The review tested one hypothesis only."
+],
+"u": "Drop the \"chemical imbalance\" explanation. Judge treatments by trial outcomes, not by a mechanism story.",
+"d": "Moncrieff and colleagues hold that the low-serotonin hypothesis has no support and that the public has been misinformed. Jauhar and colleagues hold that evidence still implicates the serotonin system and that the review was methodologically weak. Both sides agree the simple deficiency model is inadequate.",
+"p": "Nothing here is a reason to stop medication on your own. Discuss any change with your prescriber.",
+"src": [
+[
+"Moncrieff J, Cooper RE, Stockmann T, Amendola S, Hengartner MP, Horowitz MA",
+2022,
+"The serotonin theory of depression: a systematic umbrella review of the evidence",
+"Molecular Psychiatry (2022); authors' summary and reply at link",
+"10.1038/s41380-023-02094-z"
+],
+[
+"Jauhar S, Arnone D, Baldwin DS, et al.",
+2023,
+"A leaky umbrella has little value: evidence clearly indicates the serotonin system is implicated in depression",
+"Molecular Psychiatry 28:3149-3152",
+"10.1038/s41380-023-02095-y"
+]
+],
+"q": [
+[
+"What exactly did the umbrella review conclude?",
+"No convincing evidence that depression is associated with or caused by lower serotonin concentrations or activity."
+],
+[
+"Why does this not settle whether antidepressants work?",
+"Efficacy is shown by placebo-controlled trials and does not depend on the deficiency theory being true."
+]
+]
+}
 ]

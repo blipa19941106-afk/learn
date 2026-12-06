@@ -1,80 +1,263 @@
 [
-{"id":"replication-crisis","a":"evidence","s":"How science goes wrong","t":"The reproducibility project in psychology",
-"c":"When 100 published psychology experiments were repeated, only about a third produced a significant result again, and effects were on average half the original size.",
-"f":"The Open Science Collaboration replicated 100 studies from three leading psychology journals using the original materials and high-powered designs. 97% of the originals had reported significant results; 36% of the replications did. The mean effect size fell from r = 0.403 to r = 0.197. In 47% of cases the original effect lay within the replication's 95% confidence interval, and 39% were subjectively judged to have replicated. Replication success was predicted by the strength of the original evidence, not by the teams' characteristics.",
-"g":"A","gw":"A large, preregistered, coordinated effort; later multi-lab projects in psychology, economics and social science reached similar conclusions with rates between about one third and two thirds.",
-"e":"Published effects shrink by about half on replication, on average. Roughly one to two in three findings do not reappear at conventional significance.",
-"n":"A failed replication does not prove the original false, and the 36% figure is not a precise false-positive rate. Cognitive studies replicated more often than social ones.",
-"m":["\"Most psychology is wrong.\" Many findings hold; the rate depends on field and on the strength of the original evidence.","Treating a single replication, successful or not, as decisive."],
-"u":"Discount a single surprising study with p just under .05 heavily. Give more weight to large samples, preregistration and independent replication.",
-"src":[["Open Science Collaboration",2015,"Estimating the reproducibility of psychological science","Science 349(6251):aac4716","10.1126/science.aac4716"]],
-"q":[["What share of replications reached significance, against what share of originals?","36% of replications; 97% of originals."],["What predicted whether a study replicated?","The strength of the original evidence (for example a smaller p-value or larger effect), not who ran it."]]},
-
-{"id":"p-hacking","a":"evidence","s":"How science goes wrong","t":"Researcher degrees of freedom (p-hacking)",
-"c":"Ordinary flexibility in collecting and analysing data can push the real false-positive rate from the nominal 5% to over 60%.",
-"f":"Simulations combined four common choices: picking among two outcome measures, adding participants after peeking at results, optionally controlling for a covariate, and dropping a condition. Together these raised the chance of a significant result for a non-existent effect to about 61%. The authors also ran real experiments and, using such flexibility, 'showed' that listening to a song made people younger. They proposed six disclosure requirements for authors.",
-"g":"A","gw":"A mathematical and simulation result that is not in dispute, widely confirmed, and the basis of preregistration and reporting standards.",
-"e":"Up to a twelvefold inflation of the false-positive rate (5% to 61%) from practices that were once routine and unreported.",
-"n":"It does not show how often researchers do this, or that any given significant result is false.",
-"m":["Equating p-hacking with fraud. Most of it is unintentional and feels like sensible data cleaning.","Believing p < .05 means a 5% chance the finding is false."],
-"u":"When reading a study, ask whether the outcome, sample size and analysis were fixed in advance. Preregistration is the direct remedy.",
-"src":[["Simmons JP, Nelson LD, Simonsohn U",2011,"False-positive psychology: undisclosed flexibility in data collection and analysis allows presenting anything as significant","Psychological Science 22(11):1359-1366","10.1177/0956797611417632"]],
-"q":[["How high did the false-positive rate climb when four flexible practices were combined?","About 61%, against a nominal 5%."],["Name three researcher degrees of freedom.","Choosing among outcomes, stopping data collection based on results, adding covariates, dropping conditions or participants."]]},
-
-{"id":"preregistration-effect","a":"evidence","s":"How science goes wrong","t":"What trial registration did to positive results",
-"c":"After large clinical trials had to declare their outcomes in advance, the share reporting a benefit fell from 57% to 8%.",
-"f":"An analysis of all 55 large trials of drugs or supplements for cardiovascular disease funded by the US National Heart, Lung, and Blood Institute between 1970 and 2012. Of 30 trials published before 2000, 17 (57%) showed a significant benefit on the primary outcome. Of 25 published after 2000, when prospective registration on ClinicalTrials.gov began, 2 (8%) did. The share of placebo-controlled trials did not change.",
-"g":"B","gw":"A complete sample from one funder with a striking difference, but a before-and-after comparison: better background care and other time trends may also have reduced effects.",
-"e":"A drop of 49 percentage points in positive results. The authors regard registration as the main driver.",
-"n":"It does not prove that the earlier positive trials were wrong, and it covers one disease area.",
-"m":["Assuming modern treatments are simply worse.","Trusting unregistered trials as much as registered ones."],
-"u":"For any trial, check whether the primary outcome was registered before the data were collected and whether the paper reports that outcome.",
-"src":[["Kaplan RM, Irvin VL",2015,"Likelihood of null effects of large NHLBI clinical trials has increased over time","PLoS ONE 10(8):e0132382","10.1371/journal.pone.0132382"]],
-"q":[["What share of large NHLBI trials showed benefit before and after 2000?","57% (17 of 30) before; 8% (2 of 25) after."],["Why is this not proof that registration caused the change?","It is a before-after comparison; other trends such as improved standard care could also lower effects."]]},
-
-{"id":"publication-bias-antidepressants","a":"evidence","s":"How science goes wrong","t":"Publication bias, measured",
-"c":"Because negative trials went unpublished or were written up as positive, the journal literature made antidepressants look about a third more effective than the full data show.",
-"f":"Researchers compared FDA reviews of 74 registered trials of 12 antidepressants (12,564 patients) with the published literature. The FDA judged 38 trials positive; 37 were published. Of 36 negative or questionable trials, 3 were published as negative, 11 were published in a way that conveyed a positive outcome, and 22 were not published. The literature therefore showed 94% positive trials against 51% in the FDA data, and the apparent effect size was inflated by 32% overall.",
-"g":"A","gw":"A rare case where the full set of conducted trials is known from a regulator, so the bias is measured directly and not inferred.",
-"e":"Positive trials: 94% in journals, 51% in reality. Effect size inflated by about a third. The drugs still beat placebo in the complete data.",
-"n":"It does not show that antidepressants are ineffective, and the figures predate mandatory registration.",
-"m":["\"The published literature is the evidence.\" It is a filtered sample.","Reading this as proof the drugs do not work."],
-"u":"Prefer meta-analyses that include unpublished and regulatory data. A literature of uniformly positive small studies is a warning sign.",
-"src":[["Turner EH, Matthews AM, Linardatos E, Tell RA, Rosenthal R",2008,"Selective publication of antidepressant trials and its influence on apparent efficacy","New England Journal of Medicine 358(3):252-260","10.1056/NEJMsa065779"]],
-"q":[["What happened to the 36 negative or questionable trials?","3 were published as negative, 11 were published with a positive spin, 22 were never published."],["By how much did selective publication inflate the apparent effect size?","About 32%."]]},
-
-{"id":"low-power","a":"evidence","s":"How science goes wrong","t":"Low statistical power",
-"c":"Small studies do not just miss true effects; they also make the significant results they do report less likely to be true and exaggerated in size.",
-"f":"An analysis of 49 meta-analyses in neuroscience (730 studies) estimated median statistical power at about 21%, with a range of roughly 8% to 31% across approaches. With low power, a significant result is more likely to be a false positive, and a true effect that reaches significance must have been overestimated (the winner's curse). A later re-analysis found power varied widely between subfields and was lowest in candidate-gene studies.",
-"g":"B","gw":"The statistical argument is mathematical and uncontested. The empirical 21% figure depends on the sample of meta-analyses and hides large differences between subfields.",
-"e":"At 21% power, a real effect is detected about one time in five, and published estimates of it are inflated.",
-"n":"It does not show that all small studies are wrong, or that power is uniformly low across neuroscience.",
-"m":["\"A significant result from a small study is especially impressive.\" The reverse holds.","Ignoring sample size when the p-value is small."],
-"u":"Look at sample size before the p-value. Treat an effect size from a small first study as an upper bound.",
-"src":[["Button KS, Ioannidis JPA, Mokrysz C, Nosek BA, Flint J, Robinson ESJ, Munafo MR",2013,"Power failure: why small sample size undermines the reliability of neuroscience","Nature Reviews Neuroscience 14(5):365-376","10.1038/nrn3475"],["Nord CL, Valton V, Wood J, Roiser JP",2017,"Power-up: a reanalysis of 'power failure' in neuroscience using mixture modeling","Journal of Neuroscience 37(34):8051-8061","10.1523/JNEUROSCI.3592-16.2017"]],
-"q":[["Why does low power inflate published effect sizes?","Only studies that happen to overestimate the effect reach significance, so significant estimates are biased upward (winner's curse)."],["What median power did the analysis estimate for neuroscience studies?","About 21%."]]},
-
-{"id":"many-analysts","a":"evidence","s":"How science goes wrong","t":"Many analysts, one data set",
-"c":"Competent teams given the same data and the same question reach materially different answers, because defensible analytic choices differ.",
-"f":"Twenty-nine teams (61 analysts) analysed one data set to answer whether football referees give more red cards to dark-skinned players. Estimated effects ranged from an odds ratio of 0.89 to 2.93, median 1.31. Twenty teams (69%) found a significant positive effect; nine did not. Neither the analysts' prior beliefs, nor their expertise, nor peer ratings of analysis quality explained the variation.",
-"g":"A","gw":"A direct demonstration, since repeated with other data sets and questions in several fields.",
-"e":"From a slight negative association to nearly threefold odds, from identical data.",
-"n":"It does not show that data analysis is arbitrary. Most teams agreed on direction, and the spread reflects real uncertainty that single papers hide.",
-"m":["Treating one paper's estimate as the answer the data give.","Assuming disagreement implies incompetence or bias."],
-"u":"Value robustness checks and multiverse analyses. A result that holds only under one specification deserves little confidence.",
-"src":[["Silberzahn R, Uhlmann EL, Martin DP, et al.",2018,"Many analysts, one data set: making transparent how variations in analytic choices affect results","Advances in Methods and Practices in Psychological Science 1(3):337-356","10.1177/2515245917747646"]],
-"q":[["What range of odds ratios did the 29 teams report?","0.89 to 2.93, median 1.31."],["Did analysts' prior beliefs or expertise explain the differences?","No; neither did peer-rated quality of the analyses."]]},
-
-{"id":"hrt-observational-vs-trial","a":"evidence","s":"Correlation and causation","t":"Hormone therapy: when cohorts and a trial disagreed",
-"c":"Observational studies suggested hormone therapy cut women's heart disease risk by 40 to 50%; the randomised trial found a 29% increase with combined therapy.",
-"f":"The Women's Health Initiative randomised 16,608 postmenopausal women aged 50 to 79 to oestrogen plus progestin or placebo. It was stopped early after 5.2 years because risks exceeded benefits. Hazard ratios: coronary heart disease 1.29 (95% CI 1.02 to 1.63), breast cancer 1.26, stroke 1.41, pulmonary embolism 2.13. The observational literature had suggested a 40 to 50% reduction in coronary risk among users, who tended to be healthier and wealthier than non-users.",
-"g":"A","gw":"A very large randomised trial contradicting a large and consistent observational literature. The standard teaching case for healthy-user bias.",
-"e":"From an apparent halving of risk to a 29% relative increase. In absolute terms, a few extra events per 1,000 women per year.",
-"n":"It does not show hormone therapy is harmful for every woman. Participants averaged 63 years; later analyses suggest a more favourable balance when started near menopause.",
-"m":["\"The cohorts all agreed, so it must be true.\" Shared bias produces agreement.","Extending the trial result unchanged to women in their early fifties with symptoms."],
-"u":"Be wary of health claims that rest on comparing people who chose a behaviour with people who did not. Ask what else differs between them.",
-"d":"Whether the discrepancy is mostly confounding or mostly timing is debated. Later WHI analyses report that results for women aged 50 to 59 agree more closely with the observational literature, supporting a timing hypothesis.",
-"p":"Decisions about hormone therapy depend on age, symptoms and personal risk and belong with a physician.",
-"src":[["Writing Group for the Women's Health Initiative Investigators (Rossouw JE, et al.)",2002,"Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results from the Women's Health Initiative randomized controlled trial","JAMA 288(3):321-333","10.1001/jama.288.3.321"]],
-"q":[["What did the trial find for coronary heart disease, and what had cohorts suggested?","HR 1.29 (an increase) in the trial; a 40 to 50% reduction in observational studies."],["What is healthy-user bias?","People who choose a preventive treatment differ from those who do not (health, wealth, habits), so their better outcomes are wrongly credited to the treatment."]]}
+{
+"id": "replication-crisis",
+"a": "evidence",
+"s": "How science goes wrong",
+"t": "The reproducibility project in psychology",
+"c": "When 100 published psychology experiments were repeated, only about a third produced a significant result again, and effects were on average half the original size.",
+"f": "The Open Science Collaboration replicated 100 studies from three leading psychology journals using the original materials and high-powered designs. 97% of the originals had reported significant results; 36% of the replications did. The mean effect size fell from r = 0.403 to r = 0.197. In 47% of cases the original effect lay within the replication's 95% confidence interval, and 39% were subjectively judged to have replicated. Replication success was predicted by the strength of the original evidence, not by the teams' characteristics.",
+"g": "A",
+"gw": "A large, coordinated effort using original materials and high-powered designs. One sample of 100 studies from three journals in one year.",
+"e": "Effects shrank by about half on replication, on average, and about two in three did not reach conventional significance again in this sample.",
+"n": "A failed replication does not prove the original false, and the 36% figure is not a precise false-positive rate.",
+"m": [
+"\"Most psychology is wrong.\" Many findings hold; the rate depends on field and on the strength of the original evidence.",
+"Treating a single replication, successful or not, as decisive."
+],
+"u": "Discount a single surprising study with p just under .05 heavily. Give more weight to large samples, preregistration and independent replication.",
+"src": [
+[
+"Open Science Collaboration",
+2015,
+"Estimating the reproducibility of psychological science",
+"Science 349(6251):aac4716",
+"10.1126/science.aac4716"
+]
+],
+"q": [
+[
+"What share of replications reached significance, against what share of originals?",
+"36% of replications; 97% of originals."
+],
+[
+"What predicted whether a study replicated?",
+"The strength of the original evidence (for example a smaller p-value or larger effect), not who ran it."
+]
+]
+},
+{
+"id": "p-hacking",
+"a": "evidence",
+"s": "How science goes wrong",
+"t": "Researcher degrees of freedom (p-hacking)",
+"c": "Ordinary flexibility in collecting and analysing data can push the real false-positive rate from the nominal 5% to over 60%.",
+"f": "Simulations combined common choices, such as picking among outcome measures and deciding the sample size while looking at the results. Together these raised the chance of a significant result for a non-existent effect to about 61%. The authors also ran real experiments and, using such flexibility, 'showed' that listening to a song made people younger. They proposed six disclosure requirements for authors.",
+"g": "A",
+"gw": "A mathematical and simulation result that is not in dispute, widely confirmed, and the basis of preregistration and reporting standards.",
+"e": "Up to a twelvefold inflation of the false-positive rate (5% to 61%) from practices that were once routine and unreported.",
+"n": "It does not show how often researchers do this, or that any given significant result is false.",
+"m": [
+"Equating p-hacking with fraud. Most of it is unintentional and feels like sensible data cleaning.",
+"Believing p < .05 means a 5% chance the finding is false."
+],
+"u": "When reading a study, ask whether the outcome, sample size and analysis were fixed in advance. Preregistration is the direct remedy.",
+"src": [
+[
+"Simmons JP, Nelson LD, Simonsohn U",
+2011,
+"False-positive psychology: undisclosed flexibility in data collection and analysis allows presenting anything as significant",
+"Psychological Science 22(11):1359-1366",
+"10.1177/0956797611417632"
+]
+],
+"q": [
+[
+"How high did the false-positive rate climb when flexible practices were combined?",
+"About 61%, against a nominal 5%."
+],
+[
+"Name two researcher degrees of freedom.",
+"Choosing among outcome measures; deciding sample size while looking at the results. Others include adding covariates or dropping observations."
+]
+]
+},
+{
+"id": "preregistration-effect",
+"a": "evidence",
+"s": "How science goes wrong",
+"t": "What trial registration did to positive results",
+"c": "After large clinical trials had to declare their outcomes in advance, the share reporting a benefit fell from 57% to 8%.",
+"f": "An analysis of all 55 large trials of drugs or supplements for cardiovascular disease funded by the US National Heart, Lung, and Blood Institute between 1970 and 2012. Of 30 trials published before 2000, 17 (57%) showed a significant benefit on the primary outcome. Of 25 published after 2000, when prospective registration on ClinicalTrials.gov began, 2 (8%) did. The share of placebo-controlled trials did not change.",
+"g": "B",
+"gw": "A complete sample from one funder with a striking difference, but a before-and-after comparison: better background care and other time trends may also have reduced effects.",
+"e": "A drop of 49 percentage points in positive results. The authors regard registration as the main driver.",
+"n": "It does not prove that the earlier positive trials were wrong, and it covers one disease area.",
+"m": [
+"Assuming modern treatments are simply worse.",
+"Trusting unregistered trials as much as registered ones."
+],
+"u": "For any trial, check whether the primary outcome was registered before the data were collected and whether the paper reports that outcome.",
+"src": [
+[
+"Kaplan RM, Irvin VL",
+2015,
+"Likelihood of null effects of large NHLBI clinical trials has increased over time",
+"PLoS ONE 10(8):e0132382",
+"10.1371/journal.pone.0132382"
+]
+],
+"q": [
+[
+"What share of large NHLBI trials showed benefit before and after 2000?",
+"57% (17 of 30) before; 8% (2 of 25) after."
+],
+[
+"Why is this not proof that registration caused the change?",
+"It is a before-after comparison; other trends such as improved standard care could also lower effects."
+]
+]
+},
+{
+"id": "publication-bias-antidepressants",
+"a": "evidence",
+"s": "How science goes wrong",
+"t": "Publication bias, measured",
+"c": "Because negative trials went unpublished or were written up as positive, the journal literature made antidepressants look about a third more effective than the full data show.",
+"f": "Researchers compared FDA reviews of 74 registered trials of 12 antidepressants (12,564 patients) with the published literature. The FDA judged 38 trials positive; 37 were published. Of 36 negative or questionable trials, 3 were published as negative, 11 were published in a way that conveyed a positive outcome, and 22 were not published. The literature therefore showed 94% positive trials against 51% in the FDA data, and the apparent effect size was inflated by 32% overall.",
+"g": "A",
+"gw": "A rare case where the full set of conducted trials is known from a regulator, so the bias is measured directly and not inferred.",
+"e": "Positive trials: 94% in journals, 51% in reality. Effect size inflated by about a third. The drugs still beat placebo in the complete data.",
+"n": "It does not show that antidepressants are ineffective, and the figures predate mandatory registration.",
+"m": [
+"\"The published literature is the evidence.\" It is a filtered sample.",
+"Reading this as proof the drugs do not work."
+],
+"u": "Prefer meta-analyses that include unpublished and regulatory data. A literature of uniformly positive small studies is a warning sign.",
+"src": [
+[
+"Turner EH, Matthews AM, Linardatos E, Tell RA, Rosenthal R",
+2008,
+"Selective publication of antidepressant trials and its influence on apparent efficacy",
+"New England Journal of Medicine 358(3):252-260",
+"10.1056/NEJMsa065779"
+]
+],
+"q": [
+[
+"What happened to the 36 negative or questionable trials?",
+"3 were published as negative, 11 were published with a positive spin, 22 were never published."
+],
+[
+"By how much did selective publication inflate the apparent effect size?",
+"About 32%."
+]
+]
+},
+{
+"id": "low-power",
+"a": "evidence",
+"s": "How science goes wrong",
+"t": "Low statistical power",
+"c": "Small studies do not just miss true effects; they also make the significant results they do report less likely to be true and exaggerated in size.",
+"f": "An analysis of 49 meta-analyses in neuroscience (730 studies) estimated median statistical power at about 21%, with a range of roughly 8% to 31% across approaches. With low power, a significant result is more likely to be a false positive, and a true effect that reaches significance must have been overestimated (the winner's curse). A later re-analysis found power varied widely between subfields and was lowest in candidate-gene studies.",
+"g": "B",
+"gw": "The statistical argument is mathematical and uncontested. The empirical 21% figure depends on the sample of meta-analyses and hides large differences between subfields.",
+"e": "At 21% power, a real effect is detected about one time in five, and published estimates of it are inflated.",
+"n": "It does not show that all small studies are wrong, or that power is uniformly low across neuroscience.",
+"m": [
+"\"A significant result from a small study is especially impressive.\" The reverse holds.",
+"Ignoring sample size when the p-value is small."
+],
+"u": "Look at sample size before the p-value. Treat an effect size from a small first study as an upper bound.",
+"src": [
+[
+"Button KS, Ioannidis JPA, Mokrysz C, Nosek BA, Flint J, Robinson ESJ, Munafo MR",
+2013,
+"Power failure: why small sample size undermines the reliability of neuroscience",
+"Nature Reviews Neuroscience 14(5):365-376",
+"10.1038/nrn3475"
+],
+[
+"Nord CL, Valton V, Wood J, Roiser JP",
+2017,
+"Power-up: a reanalysis of 'power failure' in neuroscience using mixture modeling",
+"Journal of Neuroscience 37(34):8051-8061",
+"10.1523/JNEUROSCI.3592-16.2017"
+]
+],
+"q": [
+[
+"Why does low power inflate published effect sizes?",
+"Only studies that happen to overestimate the effect reach significance, so significant estimates are biased upward (winner's curse)."
+],
+[
+"What median power did the analysis estimate for neuroscience studies?",
+"About 21%."
+]
+]
+},
+{
+"id": "many-analysts",
+"a": "evidence",
+"s": "How science goes wrong",
+"t": "Many analysts, one data set",
+"c": "Competent teams given the same data and the same question reach materially different answers, because defensible analytic choices differ.",
+"f": "Twenty-nine teams (61 analysts) analysed one data set to answer whether football referees give more red cards to dark-skinned players. Estimated effects ranged from an odds ratio of 0.89 to 2.93, median 1.31. Twenty teams (69%) found a significant positive effect; nine did not. Neither the analysts' prior beliefs, nor their expertise, nor peer ratings of analysis quality explained the variation.",
+"g": "A",
+"gw": "A direct demonstration, since repeated with other data sets and questions in several fields.",
+"e": "From a slight negative association to nearly threefold odds, from identical data.",
+"n": "It does not show that data analysis is arbitrary. Most teams agreed on direction, and the spread reflects real uncertainty that single papers hide.",
+"m": [
+"Treating one paper's estimate as the answer the data give.",
+"Assuming disagreement implies incompetence or bias."
+],
+"u": "Value robustness checks and multiverse analyses. A result that holds only under one specification deserves little confidence.",
+"src": [
+[
+"Silberzahn R, Uhlmann EL, Martin DP, et al.",
+2018,
+"Many analysts, one data set: making transparent how variations in analytic choices affect results",
+"Advances in Methods and Practices in Psychological Science 1(3):337-356",
+"10.1177/2515245917747646"
+]
+],
+"q": [
+[
+"What range of odds ratios did the 29 teams report?",
+"0.89 to 2.93, median 1.31."
+],
+[
+"Did analysts' prior beliefs or expertise explain the differences?",
+"No; neither did peer-rated quality of the analyses."
+]
+]
+},
+{
+"id": "hrt-observational-vs-trial",
+"a": "evidence",
+"s": "Correlation and causation",
+"t": "Hormone therapy: when cohorts and a trial disagreed",
+"c": "Observational studies suggested hormone therapy cut women's heart disease risk by 40 to 50%; the randomised trial found a 29% increase with combined therapy.",
+"f": "The Women's Health Initiative randomised 16,608 postmenopausal women aged 50 to 79 to oestrogen plus progestin or placebo. It was stopped early after 5.2 years because risks exceeded benefits. Hazard ratios: coronary heart disease 1.29 (95% CI 1.02 to 1.63), breast cancer 1.26, stroke 1.41, pulmonary embolism 2.13. The observational literature had suggested a 40 to 50% reduction in coronary risk among users, who tended to be healthier and wealthier than non-users.",
+"g": "A",
+"gw": "A very large randomised trial contradicting a large and consistent observational literature. The standard teaching case for healthy-user bias.",
+"e": "From an apparent halving of risk to a 29% relative increase. In absolute terms, a few extra events per 1,000 women per year.",
+"n": "It does not show hormone therapy is harmful for every woman. Participants averaged 63 years; later analyses suggest a more favourable balance when started near menopause.",
+"m": [
+"\"The cohorts all agreed, so it must be true.\" Shared bias produces agreement.",
+"Extending the trial result unchanged to women in their early fifties with symptoms."
+],
+"u": "Be wary of health claims that rest on comparing people who chose a behaviour with people who did not. Ask what else differs between them.",
+"d": "Whether the discrepancy is mostly confounding or mostly timing is debated. Later WHI analyses report that results for women aged 50 to 59 agree more closely with the observational literature, supporting a timing hypothesis.",
+"p": "Decisions about hormone therapy depend on age, symptoms and personal risk and belong with a physician.",
+"src": [
+[
+"Writing Group for the Women's Health Initiative Investigators (Rossouw JE, et al.)",
+2002,
+"Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results from the Women's Health Initiative randomized controlled trial",
+"JAMA 288(3):321-333",
+"10.1001/jama.288.3.321"
+]
+],
+"q": [
+[
+"What did the trial find for coronary heart disease, and what had cohorts suggested?",
+"HR 1.29 (an increase) in the trial; a 40 to 50% reduction in observational studies."
+],
+[
+"What is healthy-user bias?",
+"People who choose a preventive treatment differ from those who do not (health, wealth, habits), so their better outcomes are wrongly credited to the treatment."
+]
+]
+}
 ]

@@ -1,82 +1,279 @@
 [
-{"id":"social-relationships-mortality","a":"people","s":"Relationships","t":"Social relationships and survival",
-"c":"People with stronger social relationships are about 50% more likely to be alive at follow-up than those with weaker ones, an association comparable in size to well-known risk factors.",
-"f":"A meta-analysis of 148 prospective studies (308,849 participants) found an average odds ratio of 1.50 (95% CI 1.42 to 1.59) for survival with stronger social relationships, consistent across age, sex, initial health and cause of death. The association was strongest for complex measures of social integration (OR 1.91) and weakest for the simple indicator of living alone versus with others (OR 1.19, CI 0.99 to 1.44).",
-"g":"B","gw":"Large and consistent across many prospective cohorts. Observational: illness reduces social contact, and personality or resources may drive both. The causal share is unknown.",
-"e":"OR 1.50. In the authors' illustration: by the time half of a sample of 100 has died, about five more people with stronger relationships are still alive.",
-"n":"It does not show that adding social contact extends life, and it does not show that living alone is harmful in itself.",
-"m":["\"Loneliness is as deadly as 15 cigarettes a day.\" A comparison of effect sizes across different study types, not a tested equivalence.","Equating solitude with isolation. Integration mattered, household size barely did."],
-"u":"Social integration is a plausible contributor to health and worth maintaining for its own sake. Quality and embeddedness matter more than headcount.",
-"src":[["Holt-Lunstad J, Smith TB, Layton JB",2010,"Social relationships and mortality risk: a meta-analytic review","PLoS Medicine 7(7):e1000316","10.1371/journal.pmed.1000316"]],
-"q":[["Which measure of social relationships showed the strongest association with survival, and which the weakest?","Complex measures of social integration (OR 1.91) the strongest; living alone versus with others (OR 1.19, not significant) the weakest."],["Give one non-causal explanation for the association.","Reverse causation: declining health reduces social participation before death."]]},
-
-{"id":"milgram-obedience","a":"people","s":"Influence and groups","t":"Obedience to authority: Milgram and its replications",
-"c":"Most people will follow an experimenter's instructions to give what they believe are painful electric shocks to a stranger, and this held in a replication half a century later.",
-"f":"In Milgram's 1960s experiments a majority of participants continued to the highest shock level when instructed. A partial replication in Poland in 2015 used a shortened, ethically acceptable procedure with lower maximum shock levels, and controlled for the sex of participant and learner. 90% of participants were willing to go to the highest level available, a rate similar to the original studies.",
-"g":"B","gw":"Replicated across decades and countries, but modern versions must stop early for ethical reasons, so full obedience to the original maximum cannot be retested. Interpretation is disputed.",
-"e":"Large: a clear majority comply in the standard condition. Milgram's own variations showed compliance dropping sharply when the authority was distant or peers refused.",
-"n":"It does not show blind obedience. Archival work suggests many participants believed they were contributing to worthwhile science, and that some doubted the shocks were real.",
-"m":["\"People will do anything they are told.\" Compliance depended heavily on the situation.","Using Milgram as a complete explanation of atrocities."],
-"u":"Expect yourself to comply with legitimate-seeming authority more than you predict. Dissent by one other person makes refusal much easier.",
-"d":"Whether participants obeyed orders or actively identified with the scientific goal ('engaged followership') is debated; the behavioural result is not.",
-"src":[["Dolinski D, Grzyb T, Folwarczny M, Grzybala P, Krzyszycha K, Martynowska K, Trojanowski J",2017,"Would you deliver an electric shock in 2015? Obedience in the experimental paradigm developed by Stanley Milgram in the 50 years following the original studies","Social Psychological and Personality Science 8(8)","https://www.spsp.org/news-center/press-releases/milgram-poland-obey"]],
-"q":[["What did the 2015 Polish replication find?","90% of participants went to the highest shock level available in the shortened procedure."],["Why can modern studies only partially replicate Milgram?","Ethical rules require stopping at a lower shock level, so the original maximum cannot be tested."]]},
-
-{"id":"heritability-traits","a":"people","s":"Personality and intelligence","t":"Heritability of human traits",
-"c":"Across virtually every human trait studied in twins, about half of the variation between people is attributable to genetic differences.",
-"f":"A meta-analysis of fifty years of twin research covered 17,804 traits from 2,748 publications and 14,558,903 partly overlapping twin pairs. Across all traits the reported heritability was 49%. For 69% of traits, twin correlations were consistent with a simple model of additive genetic effects. Heritability estimates clustered by functional domain, and no trait had a heritability of zero.",
-"g":"A","gw":"Essentially the entire twin literature. Twin designs carry assumptions (equal environments), but adoption and genomic methods agree on substantial, if somewhat lower, heritability.",
-"e":"About half of the variance on average, with wide variation by trait.",
-"n":"Heritability describes variation in a population in a given environment. It says nothing about how changeable a trait is, about any individual, or about differences between groups.",
-"m":["\"50% heritable means half of my trait comes from genes.\" It is a population statistic.","\"Heritable means fixed.\" Short-sightedness is heritable and corrected by glasses.","Reading the other half as parenting. Much of it is non-shared environment and noise."],
-"u":"Expect family resemblance in most traits to be partly genetic, and be sceptical of studies that attribute children's outcomes to parenting without a genetically informed design.",
-"src":[["Polderman TJC, Benyamin B, de Leeuw CA, Sullivan PF, van Bochoven A, Visscher PM, Posthuma D",2015,"Meta-analysis of the heritability of human traits based on fifty years of twin studies","Nature Genetics 47(7):702-709","10.1038/ng.3285"]],
-"q":[["What was the average heritability across all traits?","49%."],["State two things heritability does not tell you.","How modifiable a trait is; how much of one individual's trait is genetic; why groups differ."]]},
-
-{"id":"campaign-persuasion","a":"people","s":"Influence and groups","t":"Political persuasion by campaigns",
-"c":"In US general elections, the average effect of campaign contact and advertising on which candidate people choose is about zero.",
-"f":"A meta-analysis of 40 field experiments estimated an average persuasive effect of zero in general elections. Nine new field experiments, which increased the evidence on personal contact tenfold, also averaged zero. Persuasion appeared in two unusual situations: when a candidate held an unusually unpopular position and the campaign invested heavily in finding persuadable voters, and when contact came long before election day, with effects that then decayed. Effects were larger in primaries and ballot measures.",
-"g":"A","gw":"Randomised field experiments with real voters and real campaigns, pooled. Limited to the United States and to candidate choice.",
-"e":"About zero on vote choice in general elections. Getting existing supporters to turn out is a separate effect and does work.",
-"n":"It does not show that campaigns or media never matter, that turnout cannot be moved, or that opinions on unfamiliar issues are immovable.",
-"m":["\"Advertising and micro-targeting decide elections.\"","\"Nobody can ever be persuaded.\" The finding concerns partisan choices close to an election."],
-"u":"Be sceptical of claims that a clever message or a targeting technique swung an election. Strong partisan cues swamp late persuasion.",
-"src":[["Kalla JL, Broockman DE",2018,"The minimal persuasive effects of campaign contact in general elections: evidence from 49 field experiments","American Political Science Review 112(1):148-166","https://www.cambridge.org/core/product/753665A313C4AB433DBF7110299B7433"]],
-"q":[["What was the average persuasive effect of campaign contact in general elections?","Zero, in both the 40 earlier experiments and 9 new ones."],["Under which conditions did persuasion appear?","Unusually unpopular candidate positions combined with heavy targeting, or contact long before the election (which decayed); also primaries and ballot measures."]]},
-
-{"id":"habit-formation","a":"act","s":"Habits","t":"How long a habit takes to form",
-"c":"A new daily behaviour takes a median of about 66 days to become automatic, with enormous variation between people and behaviours; the 21-day figure has no empirical basis.",
-"f":"96 volunteers chose an eating, drinking or activity behaviour to perform daily in a consistent context for 12 weeks and rated its automaticity each day. Automaticity rose along a curve that flattened over time, with the largest gains from early repetitions. For those whose data fitted the model, the time to reach 95% of their plateau had a median of 66 days and ranged from 18 to 254 days. Missing a single opportunity did not materially affect the process.",
-"g":"C","gw":"One study, 96 self-selected volunteers, self-reported automaticity, and the longest times are extrapolated beyond the 84 days observed. The best data available, but thin.",
-"e":"Median about 10 weeks; a 14-fold range between the fastest and slowest. Simple behaviours became automatic faster than exercise.",
-"n":"It does not give a number that applies to you or to a given behaviour, and it concerns adding simple daily actions, not breaking old habits.",
-"m":["\"It takes 21 days.\" That figure comes from a surgeon's anecdote, not from data.","Quoting 66 days as a rule. It is a median with a huge spread.","Thinking one missed day ruins the habit."],
-"u":"Tie the behaviour to a stable daily cue, expect two to three months, and do not treat an occasional lapse as failure.",
-"src":[["Lally P, van Jaarsveld CHM, Potts HWW, Wardle J",2010,"How are habits formed: modelling habit formation in the real world","European Journal of Social Psychology 40(6):998-1009","10.1002/ejsp.674"]],
-"q":[["What were the median and range of time to automaticity?","Median 66 days; range 18 to 254 days."],["Why is the evidence graded as limited?","A single study of 96 volunteers with self-reported automaticity and extrapolated upper estimates."]]},
-
-{"id":"implementation-intentions","a":"act","s":"Motivation and planning","t":"If-then plans (implementation intentions)",
-"c":"Deciding in advance when, where and how you will act (\"if situation X, then I will do Y\") increases the chance of doing it, beyond merely intending to.",
-"f":"A meta-analysis of 94 independent tests (more than 8,000 participants) found that forming implementation intentions had a medium-to-large effect on goal attainment, d = 0.65, over and above a goal intention alone. The benefit depends on already having the goal: plans help people act on intentions they hold and do little when commitment is weak. By comparison, experiments that strengthened intentions themselves produced only small-to-medium changes in behaviour.",
-"g":"B","gw":"Many experiments across domains, by multiple groups. But much of it predates the replication reforms, many studies are small, and bias-corrected estimates are likely lower.",
-"e":"d = 0.65 as published: about 74% of planners do better than the average non-planner. Treat this as an upper estimate.",
-"n":"It does not create motivation, and evidence is weaker for complex, long-term behaviour change than for single actions.",
-"m":["Confusing a goal (\"exercise more\") with a plan (\"after breakfast on Monday I put on my shoes and walk\").","Expecting plans to work for goals you do not care about."],
-"u":"For anything you intend to do, write one concrete if-then sentence that names the cue. It costs a minute.",
-"es":{"k":"d","v":0.65},
-"src":[["Gollwitzer PM, Sheeran P",2006,"Implementation intentions and goal achievement: a meta-analysis of effects and processes","Advances in Experimental Social Psychology 38:69-119","10.1016/S0065-2601(06)38002-1"]],
-"q":[["What is the structure of an implementation intention, and what effect size did the meta-analysis report?","\"If situation X arises, then I will do Y\"; d = 0.65 across 94 tests."],["When do if-then plans not help?","When the underlying goal intention is weak."]]},
-
-{"id":"nudges","a":"act","s":"Behaviour change","t":"Do nudges work?",
-"c":"Nudges change behaviour in published studies, but after correcting for publication bias the average effect shrinks toward zero and varies enormously by case.",
-"f":"A meta-analysis of more than 200 studies and 450 effect sizes (n = 2,149,683) reported an average effect of choice-architecture interventions of d = 0.43 and concluded they are effective and widely applicable. It also found moderate publication bias; the authors' own sensitivity analysis gave d = 0.31 under moderate and d = 0.08 under severe bias. Re-analyses with bias-correcting methods found averages between about -0.01 and 0.08, and one concluded that no evidence for an average effect remains.",
-"g":"D","gw":"A large literature with clear publication bias and extreme heterogeneity. Some nudges, such as defaults, clearly work; the average is close to meaningless.",
-"e":"Published average d = 0.43; bias-corrected average roughly 0 to 0.1. Individual nudges range from sizeable to nil.",
-"n":"It does not show that no nudge works. Defaults in particular have strong independent support.",
-"m":["\"Nudging works\" or \"nudging is debunked\" as blanket statements.","Assuming a nudge that worked in one setting will transfer."],
-"u":"Judge a specific nudge by its own trials, ideally large field experiments. Make the desired option the default where you can.",
-"d":"Mertens and colleagues defend the uncorrected estimate as consistent with other reviews. Maier and colleagues, and Szaszi and colleagues, argue the bias-corrected evidence does not support a general effect and that the heterogeneity makes any single average uninformative.",
-"es":{"k":"d","v":0.43},
-"src":[["Mertens S, Herberz M, Hahnel UJJ, Brosch T",2022,"The effectiveness of nudging: a meta-analysis of choice architecture interventions across behavioral domains","PNAS 119(1):e2107346118","10.1073/pnas.2107346118"],["Maier M, Bartos F, Stanley TD, Shanks DR, Harris AJL, Wagenmakers E-J",2022,"No evidence for nudging after adjusting for publication bias","PNAS 119(31):e2200300119","10.1073/pnas.2200300119"],["Szaszi B, et al.",2022,"No reason to expect large and consistent effects of nudge interventions","PNAS 119(31); full text on PubMed Central","https://pmc.ncbi.nlm.nih.gov/articles/PMC9351519"]],
-"q":[["What happens to the average nudge effect after correcting for publication bias?","It falls from d = 0.43 to roughly 0 to 0.1."],["Why is the average effect of 'nudges' a poor summary?","Nudges are heterogeneous interventions; effects differ hugely between types and settings."]]}
+{
+"id": "social-relationships-mortality",
+"a": "people",
+"s": "Relationships",
+"t": "Social relationships and survival",
+"c": "People with stronger social relationships are about 50% more likely to be alive at follow-up than those with weaker ones, an association comparable in size to well-known risk factors.",
+"f": "A meta-analysis of 148 prospective studies (308,849 participants) found an average odds ratio of 1.50 (95% CI 1.42 to 1.59) for survival with stronger social relationships, consistent across age, sex, initial health and cause of death. The association was strongest for complex measures of social integration (OR 1.91) and weakest for the simple indicator of living alone versus with others (OR 1.19, CI 0.99 to 1.44).",
+"g": "B",
+"gw": "Large and consistent across many prospective cohorts. Observational: illness reduces social contact, and personality or resources may drive both. The causal share is unknown.",
+"e": "OR 1.50. In the authors' illustration: by the time half of a sample of 100 has died, about five more people with stronger relationships are still alive.",
+"n": "It does not show that adding social contact extends life, and it does not show that living alone is harmful in itself.",
+"m": [
+"Reading \"comparable to smoking\" as a tested equivalence. It is a comparison of effect sizes across different kinds of study.",
+"Equating solitude with isolation. Integration mattered, household size barely did."
+],
+"u": "Social integration is a plausible contributor to health and worth maintaining for its own sake. Quality and embeddedness matter more than headcount.",
+"src": [
+[
+"Holt-Lunstad J, Smith TB, Layton JB",
+2010,
+"Social relationships and mortality risk: a meta-analytic review",
+"PLoS Medicine 7(7):e1000316",
+"10.1371/journal.pmed.1000316"
+]
+],
+"q": [
+[
+"Which measure of social relationships showed the strongest association with survival, and which the weakest?",
+"Complex measures of social integration (OR 1.91) the strongest; living alone versus with others (OR 1.19, not significant) the weakest."
+],
+[
+"Give one non-causal explanation for the association.",
+"Reverse causation: declining health reduces social participation before death."
+]
+]
+},
+{
+"id": "milgram-obedience",
+"a": "people",
+"s": "Influence and groups",
+"t": "Obedience to authority: Milgram and its replications",
+"c": "Most people will follow an experimenter's instructions to give what they believe are painful electric shocks to a stranger, and this held in a replication half a century later.",
+"f": "In one version of Milgram's original experiment, 26 of 40 participants continued to the highest shock level when instructed. A partial replication in Poland in 2015 used a shortened, ethically acceptable procedure with lower maximum shock levels, and controlled for the sex of participant and learner. 90% of participants were willing to go to the highest level available, a rate similar to the original studies.",
+"g": "B",
+"gw": "Replicated half a century later in another country, but modern versions must stop early for ethical reasons, so the full original procedure cannot be retested.",
+"e": "Large: a clear majority complied, in the 1960s and in 2015.",
+"n": "It does not show obedience to any order whatever, and the shortened modern procedure cannot test the original maximum shock.",
+"m": [
+"\"People will do anything they are told.\" Compliance depended heavily on the situation.",
+"Using Milgram as a complete explanation of atrocities."
+],
+"u": "Expect yourself to comply with legitimate-seeming authority more readily than you would predict. Most people who hear about the experiment are sure they would refuse.",
+"src": [
+[
+"Dolinski D, Grzyb T, Folwarczny M, Grzybala P, Krzyszycha K, Martynowska K, Trojanowski J",
+2017,
+"Would you deliver an electric shock in 2015? Obedience in the experimental paradigm developed by Stanley Milgram in the 50 years following the original studies",
+"Social Psychological and Personality Science 8(8)",
+"https://www.spsp.org/news-center/press-releases/milgram-poland-obey"
+]
+],
+"q": [
+[
+"What did the 2015 Polish replication find?",
+"90% of participants went to the highest shock level available in the shortened procedure."
+],
+[
+"Why can modern studies only partially replicate Milgram?",
+"Ethical rules require stopping at a lower shock level, so the original maximum cannot be tested."
+]
+]
+},
+{
+"id": "heritability-traits",
+"a": "people",
+"s": "Personality and intelligence",
+"t": "Heritability of human traits",
+"c": "Across virtually every human trait studied in twins, about half of the variation between people is attributable to genetic differences.",
+"f": "A meta-analysis of fifty years of twin research covered 17,804 traits from 2,748 publications and 14,558,903 partly overlapping twin pairs. Across all traits the reported heritability was 49%. For 69% of traits, twin correlations were consistent with a simple model of additive genetic effects. Heritability estimates clustered by functional domain, and no trait had a heritability of zero.",
+"g": "A",
+"gw": "Essentially the entire published twin literature. The estimate inherits the assumptions of the twin design.",
+"e": "About half of the variance on average, with wide variation by trait.",
+"n": "Heritability describes variation in a population in a given environment. It says nothing about how changeable a trait is, about any individual, or about differences between groups.",
+"m": [
+"\"50% heritable means half of my trait comes from genes.\" It is a population statistic.",
+"\"Heritable means fixed.\" Short-sightedness is heritable and corrected by glasses.",
+"Reading the other half as parenting. Much of it is non-shared environment and noise."
+],
+"u": "Expect family resemblance in most traits to be partly genetic, and be sceptical of studies that attribute children's outcomes to parenting without a genetically informed design.",
+"src": [
+[
+"Polderman TJC, Benyamin B, de Leeuw CA, Sullivan PF, van Bochoven A, Visscher PM, Posthuma D",
+2015,
+"Meta-analysis of the heritability of human traits based on fifty years of twin studies",
+"Nature Genetics 47(7):702-709",
+"10.1038/ng.3285"
+]
+],
+"q": [
+[
+"What was the average heritability across all traits?",
+"49%."
+],
+[
+"State two things heritability does not tell you.",
+"How modifiable a trait is; how much of one individual's trait is genetic; why groups differ."
+]
+]
+},
+{
+"id": "campaign-persuasion",
+"a": "people",
+"s": "Influence and groups",
+"t": "Political persuasion by campaigns",
+"c": "In US general elections, the average effect of campaign contact and advertising on which candidate people choose is about zero.",
+"f": "A meta-analysis of 40 field experiments estimated an average persuasive effect of zero in general elections. Nine new field experiments, which increased the evidence on personal contact tenfold, also averaged zero. Persuasion appeared in two unusual situations: when a candidate held an unusually unpopular position and the campaign invested heavily in finding persuadable voters, and when contact came long before election day, with effects that then decayed. Effects were larger in primaries and ballot measures.",
+"g": "A",
+"gw": "Randomised field experiments with real voters and real campaigns, pooled. Limited to the United States and to candidate choice.",
+"e": "About zero on vote choice in general elections.",
+"n": "It does not show that campaigns or media never matter, that turnout cannot be moved, or that opinions on unfamiliar issues are immovable.",
+"m": [
+"\"Advertising and micro-targeting decide elections.\"",
+"\"Nobody can ever be persuaded.\" The finding concerns partisan choices close to an election."
+],
+"u": "Be sceptical of claims that a clever message or a targeting technique swung an election. Strong partisan cues swamp late persuasion.",
+"src": [
+[
+"Kalla JL, Broockman DE",
+2018,
+"The minimal persuasive effects of campaign contact in general elections: evidence from 49 field experiments",
+"American Political Science Review 112(1):148-166",
+"https://www.cambridge.org/core/product/753665A313C4AB433DBF7110299B7433"
+]
+],
+"q": [
+[
+"What was the average persuasive effect of campaign contact in general elections?",
+"Zero, in both the 40 earlier experiments and 9 new ones."
+],
+[
+"Under which conditions did persuasion appear?",
+"Unusually unpopular candidate positions combined with heavy targeting, or contact long before the election (which decayed); also primaries and ballot measures."
+]
+]
+},
+{
+"id": "habit-formation",
+"a": "act",
+"s": "Habits",
+"t": "How long a habit takes to form",
+"c": "A new daily behaviour takes a median of about 66 days to become automatic, with enormous variation between people and behaviours; the 21-day figure has no empirical basis.",
+"f": "96 volunteers chose an eating, drinking or activity behaviour to perform daily in a consistent context for 12 weeks and rated its automaticity each day. Automaticity rose along a curve that flattened over time, with the largest gains from early repetitions. For those whose data fitted the model, the time to reach 95% of their plateau had a median of 66 days and ranged from 18 to 254 days. Missing a single opportunity did not materially affect the process.",
+"g": "C",
+"gw": "One study, 96 self-selected volunteers, self-reported automaticity, and the longest times are extrapolated beyond the 84 days observed. The best data available, but thin.",
+"e": "Median about 10 weeks; a 14-fold range between the fastest and slowest.",
+"n": "It does not give a number that applies to you or to a given behaviour, and it concerns adding simple daily actions, not breaking old habits.",
+"m": [
+"\"It takes 21 days.\" That figure comes from a surgeon's anecdote, not from data.",
+"Quoting 66 days as a rule. It is a median with a huge spread.",
+"Thinking one missed day ruins the habit."
+],
+"u": "Tie the behaviour to a stable daily cue, expect two to three months, and do not treat an occasional lapse as failure.",
+"src": [
+[
+"Lally P, van Jaarsveld CHM, Potts HWW, Wardle J",
+2010,
+"How are habits formed: modelling habit formation in the real world",
+"European Journal of Social Psychology 40(6):998-1009",
+"10.1002/ejsp.674"
+]
+],
+"q": [
+[
+"What were the median and range of time to automaticity?",
+"Median 66 days; range 18 to 254 days."
+],
+[
+"Why is the evidence graded as limited?",
+"A single study of 96 volunteers with self-reported automaticity and extrapolated upper estimates."
+]
+]
+},
+{
+"id": "implementation-intentions",
+"a": "act",
+"s": "Motivation and planning",
+"t": "If-then plans (implementation intentions)",
+"c": "Deciding in advance when, where and how you will act (\"if situation X, then I will do Y\") increases the chance of doing it, beyond merely intending to.",
+"f": "A meta-analysis of 94 independent tests (more than 8,000 participants) found that forming implementation intentions had a medium-to-large effect on goal attainment, d = 0.65, over and above a goal intention alone. The benefit depends on already having the goal: plans help people act on intentions they hold and do little when commitment is weak. By comparison, experiments that strengthened intentions themselves produced only small-to-medium changes in behaviour.",
+"g": "B",
+"gw": "Many experiments across domains, by multiple groups. But much of it predates the replication reforms, many studies are small, and bias-corrected estimates are likely lower.",
+"e": "d = 0.65 as published: about 74% of planners do better than the average non-planner. Treat this as an upper estimate.",
+"n": "It does not create motivation, and evidence is weaker for complex, long-term behaviour change than for single actions.",
+"m": [
+"Confusing a goal (\"exercise more\") with a plan (\"after breakfast on Monday I put on my shoes and walk\").",
+"Expecting plans to work for goals you do not care about."
+],
+"u": "For anything you intend to do, write one concrete if-then sentence that names the cue. It costs a minute.",
+"es": {
+"k": "d",
+"v": 0.65
+},
+"src": [
+[
+"Gollwitzer PM, Sheeran P",
+2006,
+"Implementation intentions and goal achievement: a meta-analysis of effects and processes",
+"Advances in Experimental Social Psychology 38:69-119",
+"10.1016/S0065-2601(06)38002-1"
+]
+],
+"q": [
+[
+"What is the structure of an implementation intention, and what effect size did the meta-analysis report?",
+"\"If situation X arises, then I will do Y\"; d = 0.65 across 94 tests."
+],
+[
+"When do if-then plans not help?",
+"When the underlying goal intention is weak."
+]
+]
+},
+{
+"id": "nudges",
+"a": "act",
+"s": "Behaviour change",
+"t": "Do nudges work?",
+"c": "Nudges change behaviour in published studies, but after correcting for publication bias the average effect shrinks toward zero and varies enormously by case.",
+"f": "A meta-analysis of more than 200 studies and 450 effect sizes (n = 2,149,683) reported an average effect of choice-architecture interventions of d = 0.43 and concluded they are effective and widely applicable. It also found moderate publication bias; the authors' own sensitivity analysis gave d = 0.31 under moderate and d = 0.08 under severe bias. Re-analyses with bias-correcting methods found averages between about -0.01 and 0.08, and one concluded that no evidence for an average effect remains.",
+"g": "D",
+"gw": "A large literature with clear publication bias and effects that vary considerably across studies. A single average says little.",
+"e": "Published average d = 0.43; bias-corrected average roughly 0 to 0.1. Individual nudges range from sizeable to nil.",
+"n": "It does not show that no nudge works. Even after correction, effects differ widely from one intervention to another.",
+"m": [
+"\"Nudging works\" or \"nudging is debunked\" as blanket statements.",
+"Assuming a nudge that worked in one setting will transfer."
+],
+"u": "Judge a specific nudge by its own trials, ideally large field experiments, and not by the reputation of nudging.",
+"d": "Mertens and colleagues defend the uncorrected estimate as consistent with other reviews. Maier and colleagues, and Szaszi and colleagues, argue the bias-corrected evidence does not support a general effect and that the heterogeneity makes any single average uninformative.",
+"es": {
+"k": "d",
+"v": 0.43
+},
+"src": [
+[
+"Mertens S, Herberz M, Hahnel UJJ, Brosch T",
+2022,
+"The effectiveness of nudging: a meta-analysis of choice architecture interventions across behavioral domains",
+"PNAS 119(1):e2107346118",
+"10.1073/pnas.2107346118"
+],
+[
+"Maier M, Bartos F, Stanley TD, Shanks DR, Harris AJL, Wagenmakers E-J",
+2022,
+"No evidence for nudging after adjusting for publication bias",
+"PNAS 119(31):e2200300119",
+"10.1073/pnas.2200300119"
+],
+[
+"Szaszi B, et al.",
+2022,
+"No reason to expect large and consistent effects of nudge interventions",
+"PNAS 119(31); full text on PubMed Central",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC9351519"
+]
+],
+"q": [
+[
+"What happens to the average nudge effect after correcting for publication bias?",
+"It falls from d = 0.43 to roughly 0 to 0.1."
+],
+[
+"Why is the average effect of 'nudges' a poor summary?",
+"Nudges are heterogeneous interventions; effects differ hugely between types and settings."
+]
+]
+}
 ]
