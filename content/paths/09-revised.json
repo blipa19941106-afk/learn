@@ -1,0 +1,49 @@
+[
+{"id": "revised", "t": "Famous findings that fell", "s": "What replication changed, and what it teaches", "area": "revised",
+ "lessons": [
+  {"id": "rv-1", "t": "Big claims, small studies",
+   "body": [
+    ["p", "Two of the best-known ideas in popular psychology did not survive large, preregistered tests."],
+    ["f", "ego-depletion"],
+    ["p", "Ego depletion held that self-control runs down like fuel after use. In unbiased tests the effect is between d = 0.04 and 0.10, against the medium-sized effect reported by the early meta-analysis."],
+    ["f", "power-posing"],
+    ["p", "Power posing claimed that a minute or two in an expansive stance changes hormones and risk-taking. It does not; at most, people report feeling a little more powerful."],
+    ["c", "statistical-power"],
+    ["key", "Small samples and flexible analysis can produce confident findings about effects that are close to zero."]
+   ],
+   "check": {"q": "What did large replications find for ego depletion?", "o": ["A medium effect, as first reported", "An effect between d = 0.04 and 0.10", "A large reversed effect", "Effects only in children"], "k": 1, "x": "Close to zero: too small to matter in daily life."}},
+  {"id": "rv-2", "t": "Shrunk, not gone",
+   "body": [
+    ["p", "Some findings did not vanish; they shrank to a size that changes their meaning."],
+    ["p", "A preschooler's ability to wait for a second treat predicts later achievement only weakly, and most of that link reflects family background and early cognitive ability. Teaching students that intelligence can grow has, at best, a very small average effect on achievement. Deliberately posing a smile produces a small increase in felt happiness."],
+    ["f", "marshmallow-test"],
+    ["f", "growth-mindset"],
+    ["f", "facial-feedback"],
+    ["p", "Grit was presented as a distinct trait that predicts success. A meta-analysis of 88 samples found it very strongly correlated with conscientiousness and only moderately with performance."],
+    ["f", "grit"],
+    ["key", "A true but small effect can deserve a very different place in your life from the large one first claimed."]
+   ],
+   "check": {"q": "What happened to the marshmallow test's link with later achievement once family background and early ability were taken into account?", "o": ["It grew", "It stayed the same", "It became small", "It reversed"], "k": 2, "x": "Most of the link reflected family background and early cognitive ability."}},
+  {"id": "rv-3", "t": "Stories that outran their data",
+   "body": [
+    ["p", "Some findings became famous as stories before anyone looked closely at the data."],
+    ["f", "stanford-prison-experiment"],
+    ["p", "The Stanford prison experiment had a single group and no comparison condition, and its guards were coached. The Mozart effect was a brief effect on spatial tasks, never a rise in intelligence, and a meta-analysis found no effect specific to Mozart. The hungry judges may reflect the order of cases rather than the timing of meals."],
+    ["f", "mozart-effect"],
+    ["f", "hungry-judges"],
+    ["key", "A memorable story is not evidence. Ask what the comparison was, and what else differed."]
+   ],
+   "check": {"q": "What did the original Mozart-effect finding concern?", "o": ["A lasting rise in IQ", "A brief effect on spatial tasks", "Better school grades", "Better memory in babies"], "k": 1, "x": "A brief effect on spatial tasks, never a rise in intelligence; a meta-analysis found no effect specific to Mozart."}},
+  {"id": "rv-4", "t": "Myths that refuse to die",
+   "body": [
+    ["p", "Some beliefs persist however often they are tested."],
+    ["list", ["Sugar makes children hyperactive: in double-blind trials it did not measurably change behaviour or thinking.", "Birth order shapes personality: in more than 20,000 adults it had no effect on the main traits.", "Metabolism slows in middle age: adjusted for body size, energy expenditure is stable from about 20 to 60.", "Breakfast helps weight loss: in trials, breakfast eaters took in more calories."]],
+    ["f", "sugar-hyperactivity"],
+    ["f", "birth-order"],
+    ["f", "metabolism-age"],
+    ["p", "Each of these sounds plausible, which is why it spreads, and why it is worth checking."],
+    ["key", "Plausibility is not evidence; the most intuitive claims are often the ones most worth testing."]
+   ],
+   "check": {"q": "What did a study of more than 20,000 adults find about birth order and conscientiousness?", "o": ["Firstborns are much more conscientious", "Last-borns are more conscientious", "No effect", "Middle children are least conscientious"], "k": 2, "x": "No birth-order effects on conscientiousness, extraversion, emotional stability, agreeableness or imagination."}}
+ ]}
+]

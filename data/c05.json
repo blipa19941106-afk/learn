@@ -1,261 +1,283 @@
 [
-{
-"id": "antidepressant-discontinuation",
-"a": "mind",
-"s": "Depression",
-"t": "How common is antidepressant withdrawal?",
-"c": "Estimates of how often stopping an antidepressant causes withdrawal symptoms range from about one person in six to more than half, depending on which studies are counted and how symptoms are measured.",
-"f": "A 2024 meta-analysis pooled 16,532 patients who stopped an antidepressant and 4,470 who stopped a placebo. At least one discontinuation symptom occurred in 31% after antidepressants (95% CI 27% to 35%) and 17% after placebo; allowing for such non-specific effects, the authors put the incidence attributable to the drug at about 15%, with severe symptoms in about 3%. A 2025 reanalysis by critics argued that most of these data came from industry-sponsored efficacy trials that relied on spontaneously reported adverse events; restricted to the five studies that assessed withdrawal systematically (601 people, all but one after 12 weeks of treatment or less), the pooled incidence was 55% (95% CI 31% to 81%) before subtracting nocebo effects. A third meta-analysis of 49 randomised trials found that people stopping antidepressants reported on average about one more symptom on a standard checklist in the first week than people stopping placebo or continuing treatment (SMD 0.31), most often dizziness, nausea, vertigo and nervousness, which is below the usual threshold for a clinically important syndrome.",
-"g": "D",
-"gw": "Large pooled datasets exist, but most come from short trials not designed to measure withdrawal; the few studies that measured it systematically are small and heterogeneous.",
-"e": "Drug-attributable incidence from about 15% to over 50% depending on the analysis; severe symptoms are uncommon in trial data, which mostly involve short treatment.",
-"n": "None of these analyses settles how common withdrawal is after years of use, which is where most concern lies.",
-"m": [
-"\"Withdrawal is rare and trivial.\" Short trials that rely on spontaneous reports may undercount it.",
-"\"Most people get severe withdrawal.\" The highest estimates come from small, heterogeneous studies and include nocebo symptoms."
-],
-"u": "If you want to stop an antidepressant, plan it with your prescriber, who can reduce the dose in stages. Symptoms such as dizziness point to withdrawal; returning low mood is more likely relapse.",
-"p": "Do not stop prescribed antidepressants without discussing it with your doctor.",
-"d": "Henssler and colleagues, and later Kalfas and colleagues, conclude that withdrawal symptoms are real but usually mild and affect a minority beyond what stopping a placebo produces. Moncrieff, Horowitz and colleagues argue that trial data undercount withdrawal because the trials were short, relied on spontaneous reports and may misclassify withdrawal as relapse; an earlier review by Davies and Read (2019) had put the incidence at 56%, with nearly half of those affected describing their symptoms as severe.",
-"src": [
-[
-"Henssler J, Schmidt Y, Schmidt U, Schwarzer G, Bschor T, Baethge C",
-2024,
-"Incidence of antidepressant discontinuation symptoms: a systematic review and meta-analysis",
-"The Lancet Psychiatry 11(7):526-535",
-"10.1016/S2215-0366(24)00133-0"
-],
-[
-"Moncrieff J, Hobday H, Sørensen A, Read J, Plöderl M, Hengartner M, Kamp C, Jakobsen J, Juul S, Davies J, Horowitz M",
-2025,
-"Evidence on antidepressant withdrawal: an appraisal and reanalysis of a recent systematic review",
-"Psychological Medicine 55:e191",
-"10.1017/S0033291725100652"
-],
-[
-"Kalfas M, Tsapekos D, Butler M, McCutcheon RA, et al.",
-2025,
-"Incidence and nature of antidepressant discontinuation symptoms: a systematic review and meta-analysis",
-"JAMA Psychiatry 82(9):896-904",
-"10.1001/jamapsychiatry.2025.1362"
-]
-],
-"q": [
-[
-"Why do estimates of antidepressant withdrawal differ so much?",
-"They depend on which studies are included (short industry trials or systematic assessments), how symptoms are measured, and whether symptoms after stopping placebo are subtracted."
-],
-[
-"Which symptoms were most common after stopping antidepressants in placebo-controlled trials?",
-"Dizziness, nausea, vertigo and nervousness."
-]
-],
-"pr": {
-"q": "In a 2024 meta-analysis, what share of people reported at least one discontinuation symptom after stopping a placebo?",
-"o": [
-"2%",
-"17%",
-"45%"
-],
-"k": 1,
-"ord": false,
-"x": "17%, against 31% after stopping an antidepressant: expectation alone produces symptoms."
-}
-},
-{
-"id": "emotion-regulation",
-"a": "mind",
-"s": "Emotion",
-"t": "Which emotion regulation strategies work?",
-"c": "Across 306 experiments, changing how a situation is interpreted worked better than suppressing the expression of feelings, and redirecting attention had no effect on average.",
-"f": "A meta-analysis organised 306 experimental comparisons by the process model of emotion regulation, with emotional outcomes measured through experience, behaviour and physiology. Attentional deployment strategies, such as distraction or concentrating on the feeling, had no overall effect (d+ = 0.00). Response modulation, such as suppressing facial expression, had a small effect (d+ = 0.16). Cognitive change, such as reappraising what a situation means, had a small-to-medium effect, the largest of the three families.",
-"g": "B",
-"gw": "A large meta-analysis of experiments, but most use brief laboratory inductions with films or pictures, far from real emotional problems.",
-"e": "Small to medium for reappraisal, small for suppression, zero on average for redirecting attention.",
-"n": "It does not show that reappraisal works for every problem or that suppression is always harmful; it summarises short-term effects in experiments.",
-"m": [
-"\"Just think positive.\" Reappraisal means re-evaluating what a situation means, not denying it.",
-"Treating effects lasting minutes in the lab as proof of long-term benefit."
-],
-"u": "When something upsets you, ask what else the situation could mean, or how you will see it in a year. That family of strategies has the best experimental record.",
-"src": [
-[
-"Webb TL, Miles E, Sheeran P",
-2012,
-"Dealing with feeling: a meta-analysis of the effectiveness of strategies derived from the process model of emotion regulation",
-"Psychological Bulletin 138(4):775-808",
-"https://sussex.figshare.com/articles/journal_contribution/Dealing_with_feeling_a_meta-analysis_of_the_effectiveness_of_strategies_derived_from_the_process_model_of_emotion_regulation/23396432"
-]
-],
-"q": [
-[
-"Which family of emotion regulation strategies had the largest effect across 306 experiments?",
-"Cognitive change, such as reappraisal (small to medium)."
-],
-[
-"What was the average effect of attentional deployment strategies?",
-"Zero overall (d+ = 0.00)."
-]
-]
-},
-{
-"id": "expressive-writing",
-"a": "mind",
-"s": "Emotion",
-"t": "Writing about difficult experiences",
-"c": "Writing about emotionally important experiences has a positive but very small average effect on psychological and physical health.",
-"f": "Since Pennebaker and Beall's 1986 study, more than 400 studies have tested expressive writing. A random-effects meta-analysis of experimental disclosure found a positive and significant average effect of r = 0.075 across psychological health, physical health and general functioning, and identified several moderators. A later randomised trial suggested that writing about a stressful event may not suit people who do not usually express their emotions.",
-"g": "B",
-"gw": "A meta-analysis of many randomised experiments, but the average effect is tiny and varies with how, and for whom, the writing is done.",
-"e": "Very small: r = 0.075, roughly d = 0.15.",
-"es": {
-"k": "r",
-"v": 0.075
-},
-"n": "It does not show that writing helps everyone, or that it can replace treatment for trauma or depression.",
-"m": [
-"\"Journaling heals.\" The average effect is real but very small.",
-"Assuming more writing about pain is always better."
-],
-"u": "If writing about a difficult experience feels useful, it is a cheap thing to try. If it leaves you feeling worse after several sessions, stop.",
-"src": [
-[
-"Frattaroli J",
-2006,
-"Experimental disclosure and its moderators: a meta-analysis",
-"Psychological Bulletin 132(6):823-865",
-"10.1037/0033-2909.132.6.823"
-],
-[
-"Niles AN, Haltom KE, Mulvenna CM, Lieberman MD, Stanton AL",
-2013,
-"Effects of expressive writing on psychological and physical health: the moderating role of emotional expressivity",
-"Anxiety, Stress and Coping",
-"https://pubmed.ncbi.nlm.nih.gov/23742666/"
-]
-],
-"q": [
-[
-"What was the average effect of experimental disclosure in Frattaroli's meta-analysis?",
-"r = 0.075: positive and significant but very small."
-],
-[
-"What is 'experimental disclosure'?",
-"Asking people in an experiment to write or talk about personally meaningful, often stressful experiences."
-]
-]
-},
-{
-"id": "lottery-wealth",
-"a": "mind",
-"s": "Wellbeing",
-"t": "Money and lasting satisfaction: lottery winners",
-"c": "Swedish lottery winners reported higher life satisfaction for more than a decade after a large win, with no sign of fading; effects on everyday happiness and mental health were smaller.",
-"f": "Researchers surveyed a large sample of Swedish lottery players 5 to 22 years after a major lottery event and analysed the data following pre-registered procedures. Because prizes fall by chance among players, large winners can be compared with matched players who won less. Large-prize winners showed sustained increases in overall life satisfaction that persisted for over a decade with no evidence of dissipating. Estimated effects on happiness and mental health were significantly smaller, and satisfaction with personal finances appeared to be an important channel for the rise in overall life satisfaction.",
-"g": "B",
-"gw": "Prizes are assigned by chance, the analysis was pre-registered and follow-up is long, but the evidence comes from one country's lottery players.",
-"e": "A lasting rise in life satisfaction, larger for evaluative than for emotional measures of well-being.",
-"n": "It does not show how much satisfaction a given sum buys for people in general, and lottery players may differ from the population.",
-"m": [
-"\"People adapt completely to wealth.\" Life satisfaction stayed higher for over a decade.",
-"\"Money makes you happier day to day.\" Effects on momentary happiness were smaller."
-],
-"u": "Distinguish judging your life from how you feel moment to moment: money seems to move the first more than the second.",
-"src": [
-[
-"Lindqvist E, Östling R, Cesarini D",
-2020,
-"Long-run effects of lottery wealth on psychological well-being",
-"Review of Economic Studies 87(6):2703-2726",
-"10.1093/restud/rdaa006"
-]
-],
-"q": [
-[
-"What happened to large lottery winners' life satisfaction over time?",
-"It rose and stayed higher for more than a decade, with no sign of fading."
-],
-[
-"Which aspects of well-being responded less to lottery wealth?",
-"Momentary happiness and mental health."
-]
-],
-"pr": {
-"q": "Among Swedish lottery players, how did large winners' life satisfaction develop over the following decade?",
-"o": [
-"Rose, then faded within two years",
-"Stayed higher for over a decade",
-"Did not change"
-],
-"k": 1,
-"ord": false,
-"x": "It stayed higher for over a decade, with no sign of fading."
-}
-},
-{
-"id": "nature-two-hours",
-"a": "mind",
-"s": "Wellbeing",
-"x": "body",
-"t": "Two hours a week in nature",
-"c": "In a survey of nearly 20,000 adults in England, people who spent at least 120 minutes a week in nature were more likely to report good health and high well-being; less time showed no association.",
-"f": "Researchers used a nationally representative survey of 19,806 adults in England that asked about recreational visits to natural settings such as parks, woodlands and beaches (not private gardens) in the previous seven days. Compared with no contact, the likelihood of reporting good health or high well-being was significantly higher only from 120 minutes a week (for 120 to 179 minutes: health OR 1.59, 95% CI 1.31 to 1.92; well-being OR 1.23, 1.08 to 1.40). Up to 59 minutes was no better than none, longer durations brought no further gain, and it did not matter whether the time came in one visit or several.",
-"g": "C",
-"gw": "A large representative survey, but cross-sectional and self-reported: healthier, happier people may simply go out more. The 120-minute threshold is an estimate from one dataset.",
-"e": "Odds about 1.6 times higher for good health and 1.2 times for high well-being at two to three hours a week.",
-"n": "It does not show that nature causes better health, or that 120 minutes is a biological threshold.",
-"m": [
-"\"Science says you need exactly two hours of nature.\" The threshold comes from one cross-sectional survey.",
-"Ignoring reverse causation: poor health keeps people indoors."
-],
-"u": "Time in green or blue spaces is a cheap thing to try for mood. Treat two hours a week as a rough guide, not a prescription.",
-"fp": {
-"k": "OR",
-"n": "120 to 179 minutes a week versus none",
-"rows": [
-[
-"Good health",
-1.59,
-1.31,
-1.92
-],
-[
-"High well-being",
-1.23,
-1.08,
-1.4
-]
-]
-},
-"src": [
-[
-"White MP, Alcock I, Grellier J, Wheeler BW, Hartig T, Warber SL, Bone A, Depledge MH, Fleming LE",
-2019,
-"Spending at least 120 minutes a week in nature is associated with good health and wellbeing",
-"Scientific Reports 9:7730",
-"10.1038/s41598-019-44097-3"
-]
-],
-"q": [
-[
-"From how many minutes a week was nature contact associated with better health and well-being?",
-"120 minutes; less showed no association and more added nothing."
-],
-[
-"Why can't this survey show that nature improves health?",
-"It is cross-sectional: healthier people may visit nature more (reverse causation)."
-]
-],
-"pr": {
-"q": "In a survey of 19,806 adults in England, from how many minutes of nature a week did better health and well-being first appear?",
-"o": [
-"30",
-"120",
-"300"
-],
-"k": 1,
-"ord": false,
-"x": "From 120 minutes; less showed no association and more added nothing."
-}
-}
+ {
+  "id": "antidepressant-discontinuation",
+  "a": "mind",
+  "s": "Depression",
+  "t": "How common is antidepressant withdrawal?",
+  "c": "Estimates of how often stopping an antidepressant causes withdrawal symptoms range from about one person in six to more than half, depending on which studies are counted and how symptoms are measured.",
+  "f": "A 2024 meta-analysis pooled 16,532 patients who stopped an antidepressant and 4,470 who stopped a placebo. At least one discontinuation symptom occurred in 31% after antidepressants (95% CI 27% to 35%) and 17% after placebo; allowing for such non-specific effects, the authors put the incidence attributable to the drug at about 15%, with severe symptoms in about 3%. A 2025 reanalysis by critics argued that most of these data came from industry-sponsored efficacy trials that relied on spontaneously reported adverse events; restricted to the five studies that assessed withdrawal systematically (601 people, all but one after 12 weeks of treatment or less), the pooled incidence was 55% (95% CI 31% to 81%) before subtracting nocebo effects. A third meta-analysis of 49 randomised trials found that people stopping antidepressants reported on average about one more symptom on a standard checklist in the first week than people stopping placebo or continuing treatment (SMD 0.31), most often dizziness, nausea, vertigo and nervousness, which is below the usual threshold for a clinically important syndrome.",
+  "g": "D",
+  "gw": "Large pooled datasets exist, but most come from short trials not designed to measure withdrawal; the few studies that measured it systematically are small and heterogeneous.",
+  "e": "Drug-attributable incidence from about 15% to over 50% depending on the analysis; severe symptoms are uncommon in trial data, which mostly involve short treatment.",
+  "n": "None of these analyses settles how common withdrawal is after years of use, which is where most concern lies.",
+  "m": [
+   "\"Withdrawal is rare and trivial.\" Short trials that rely on spontaneous reports may undercount it.",
+   "\"Most people get severe withdrawal.\" The highest estimates come from small, heterogeneous studies and include nocebo symptoms."
+  ],
+  "u": "If you want to stop an antidepressant, plan it with your prescriber, who can reduce the dose in stages. Symptoms such as dizziness point to withdrawal; returning low mood is more likely relapse.",
+  "p": "Do not stop prescribed antidepressants without discussing it with your doctor.",
+  "d": "Henssler and colleagues, and later Kalfas and colleagues, conclude that withdrawal symptoms are real but usually mild and affect a minority beyond what stopping a placebo produces. Moncrieff, Horowitz and colleagues argue that trial data undercount withdrawal because the trials were short, relied on spontaneous reports and may misclassify withdrawal as relapse; an earlier review by Davies and Read (2019) had put the incidence at 56%, with nearly half of those affected describing their symptoms as severe.",
+  "src": [
+   [
+    "Henssler J, Schmidt Y, Schmidt U, Schwarzer G, Bschor T, Baethge C",
+    2024,
+    "Incidence of antidepressant discontinuation symptoms: a systematic review and meta-analysis",
+    "The Lancet Psychiatry 11(7):526-535",
+    "10.1016/S2215-0366(24)00133-0"
+   ],
+   [
+    "Moncrieff J, Hobday H, Sørensen A, Read J, Plöderl M, Hengartner M, Kamp C, Jakobsen J, Juul S, Davies J, Horowitz M",
+    2025,
+    "Evidence on antidepressant withdrawal: an appraisal and reanalysis of a recent systematic review",
+    "Psychological Medicine 55:e191",
+    "10.1017/S0033291725100652"
+   ],
+   [
+    "Kalfas M, Tsapekos D, Butler M, McCutcheon RA, et al.",
+    2025,
+    "Incidence and nature of antidepressant discontinuation symptoms: a systematic review and meta-analysis",
+    "JAMA Psychiatry 82(9):896-904",
+    "10.1001/jamapsychiatry.2025.1362"
+   ]
+  ],
+  "q": [
+   [
+    "Why do estimates of antidepressant withdrawal differ so much?",
+    "They depend on which studies are included (short industry trials or systematic assessments), how symptoms are measured, and whether symptoms after stopping placebo are subtracted."
+   ],
+   [
+    "Which symptoms were most common after stopping antidepressants in placebo-controlled trials?",
+    "Dizziness, nausea, vertigo and nervousness."
+   ]
+  ],
+  "pr": {
+   "q": "In a 2024 meta-analysis, what share of people reported at least one discontinuation symptom after stopping a placebo?",
+   "o": [
+    "2%",
+    "17%",
+    "45%"
+   ],
+   "k": 1,
+   "ord": false,
+   "x": "17%, against 31% after stopping an antidepressant: expectation alone produces symptoms."
+  }
+ },
+ {
+  "id": "emotion-regulation",
+  "a": "mind",
+  "s": "Emotion",
+  "t": "Which emotion regulation strategies work?",
+  "c": "Across 306 experiments, changing how a situation is interpreted worked better than suppressing the expression of feelings, and redirecting attention had no effect on average.",
+  "f": "A meta-analysis organised 306 experimental comparisons by the process model of emotion regulation, with emotional outcomes measured through experience, behaviour and physiology. Attentional deployment strategies, such as distraction or concentrating on the feeling, had no overall effect (d+ = 0.00). Response modulation, such as suppressing facial expression, had a small effect (d+ = 0.16). Cognitive change, such as reappraising what a situation means, had a small-to-medium effect, the largest of the three families.",
+  "g": "B",
+  "gw": "A large meta-analysis of experiments, but most use brief laboratory inductions with films or pictures, far from real emotional problems.",
+  "e": "Small to medium for reappraisal, small for suppression, zero on average for redirecting attention.",
+  "n": "It does not show that reappraisal works for every problem or that suppression is always harmful; it summarises short-term effects in experiments.",
+  "m": [
+   "\"Just think positive.\" Reappraisal means re-evaluating what a situation means, not denying it.",
+   "Treating effects lasting minutes in the lab as proof of long-term benefit."
+  ],
+  "u": "When something upsets you, ask what else the situation could mean, or how you will see it in a year. That family of strategies has the best experimental record.",
+  "src": [
+   [
+    "Webb TL, Miles E, Sheeran P",
+    2012,
+    "Dealing with feeling: a meta-analysis of the effectiveness of strategies derived from the process model of emotion regulation",
+    "Psychological Bulletin 138(4):775-808",
+    "https://sussex.figshare.com/articles/journal_contribution/Dealing_with_feeling_a_meta-analysis_of_the_effectiveness_of_strategies_derived_from_the_process_model_of_emotion_regulation/23396432"
+   ]
+  ],
+  "q": [
+   [
+    "Which family of emotion regulation strategies had the largest effect across 306 experiments?",
+    "Cognitive change, such as reappraisal (small to medium)."
+   ],
+   [
+    "What was the average effect of attentional deployment strategies?",
+    "Zero overall (d+ = 0.00)."
+   ]
+  ],
+  "pr": {
+   "q": "Across 306 experiments, which strategy changed emotions least on average?",
+   "o": [
+    "Reappraising the situation",
+    "Suppressing expression",
+    "Redirecting attention"
+   ],
+   "k": 2,
+   "ord": false,
+   "x": "Redirecting attention had no effect on average; reappraisal did best."
+  }
+ },
+ {
+  "id": "expressive-writing",
+  "a": "mind",
+  "s": "Emotion",
+  "t": "Writing about difficult experiences",
+  "c": "Writing about emotionally important experiences has a positive but very small average effect on psychological and physical health.",
+  "f": "Since Pennebaker and Beall's 1986 study, more than 400 studies have tested expressive writing. A random-effects meta-analysis of experimental disclosure found a positive and significant average effect of r = 0.075 across psychological health, physical health and general functioning, and identified several moderators. A later randomised trial suggested that writing about a stressful event may not suit people who do not usually express their emotions.",
+  "g": "B",
+  "gw": "A meta-analysis of many randomised experiments, but the average effect is tiny and varies with how, and for whom, the writing is done.",
+  "e": "Very small: r = 0.075, roughly d = 0.15.",
+  "es": {
+   "k": "r",
+   "v": 0.075
+  },
+  "n": "It does not show that writing helps everyone, or that it can replace treatment for trauma or depression.",
+  "m": [
+   "\"Journaling heals.\" The average effect is real but very small.",
+   "Assuming more writing about pain is always better."
+  ],
+  "u": "If writing about a difficult experience feels useful, it is a cheap thing to try. If it leaves you feeling worse after several sessions, stop.",
+  "src": [
+   [
+    "Frattaroli J",
+    2006,
+    "Experimental disclosure and its moderators: a meta-analysis",
+    "Psychological Bulletin 132(6):823-865",
+    "10.1037/0033-2909.132.6.823"
+   ],
+   [
+    "Niles AN, Haltom KE, Mulvenna CM, Lieberman MD, Stanton AL",
+    2013,
+    "Effects of expressive writing on psychological and physical health: the moderating role of emotional expressivity",
+    "Anxiety, Stress and Coping",
+    "https://pubmed.ncbi.nlm.nih.gov/23742666/"
+   ]
+  ],
+  "q": [
+   [
+    "What was the average effect of experimental disclosure in Frattaroli's meta-analysis?",
+    "r = 0.075: positive and significant but very small."
+   ],
+   [
+    "What is 'experimental disclosure'?",
+    "Asking people in an experiment to write or talk about personally meaningful, often stressful experiences."
+   ]
+  ],
+  "pr": {
+   "q": "How large is the average effect of writing about emotionally important experiences on health?",
+   "o": [
+    "Very small (d about 0.15)",
+    "Moderate (d about 0.5)",
+    "Large (d about 1)"
+   ],
+   "k": 0,
+   "ord": true,
+   "x": "r = 0.075, roughly d = 0.15."
+  }
+ },
+ {
+  "id": "lottery-wealth",
+  "a": "mind",
+  "s": "Wellbeing",
+  "t": "Money and lasting satisfaction: lottery winners",
+  "c": "Swedish lottery winners reported higher life satisfaction for more than a decade after a large win, with no sign of fading; effects on everyday happiness and mental health were smaller.",
+  "f": "Researchers surveyed a large sample of Swedish lottery players 5 to 22 years after a major lottery event and analysed the data following pre-registered procedures. Because prizes fall by chance among players, large winners can be compared with matched players who won less. Large-prize winners showed sustained increases in overall life satisfaction that persisted for over a decade with no evidence of dissipating. Estimated effects on happiness and mental health were significantly smaller, and satisfaction with personal finances appeared to be an important channel for the rise in overall life satisfaction.",
+  "g": "B",
+  "gw": "Prizes are assigned by chance, the analysis was pre-registered and follow-up is long, but the evidence comes from one country's lottery players.",
+  "e": "A lasting rise in life satisfaction, larger for evaluative than for emotional measures of well-being.",
+  "n": "It does not show how much satisfaction a given sum buys for people in general, and lottery players may differ from the population.",
+  "m": [
+   "\"People adapt completely to wealth.\" Life satisfaction stayed higher for over a decade.",
+   "\"Money makes you happier day to day.\" Effects on momentary happiness were smaller."
+  ],
+  "u": "Distinguish judging your life from how you feel moment to moment: money seems to move the first more than the second.",
+  "src": [
+   [
+    "Lindqvist E, Östling R, Cesarini D",
+    2020,
+    "Long-run effects of lottery wealth on psychological well-being",
+    "Review of Economic Studies 87(6):2703-2726",
+    "10.1093/restud/rdaa006"
+   ]
+  ],
+  "q": [
+   [
+    "What happened to large lottery winners' life satisfaction over time?",
+    "It rose and stayed higher for more than a decade, with no sign of fading."
+   ],
+   [
+    "Which aspects of well-being responded less to lottery wealth?",
+    "Momentary happiness and mental health."
+   ]
+  ],
+  "pr": {
+   "q": "Among Swedish lottery players, how did large winners' life satisfaction develop over the following decade?",
+   "o": [
+    "Rose, then faded within two years",
+    "Stayed higher for over a decade",
+    "Did not change"
+   ],
+   "k": 1,
+   "ord": false,
+   "x": "It stayed higher for over a decade, with no sign of fading."
+  }
+ },
+ {
+  "id": "nature-two-hours",
+  "a": "mind",
+  "s": "Wellbeing",
+  "x": "body",
+  "t": "Two hours a week in nature",
+  "c": "In a survey of nearly 20,000 adults in England, people who spent at least 120 minutes a week in nature were more likely to report good health and high well-being; less time showed no association.",
+  "f": "Researchers used a nationally representative survey of 19,806 adults in England that asked about recreational visits to natural settings such as parks, woodlands and beaches (not private gardens) in the previous seven days. Compared with no contact, the likelihood of reporting good health or high well-being was significantly higher only from 120 minutes a week (for 120 to 179 minutes: health OR 1.59, 95% CI 1.31 to 1.92; well-being OR 1.23, 1.08 to 1.40). Up to 59 minutes was no better than none, longer durations brought no further gain, and it did not matter whether the time came in one visit or several.",
+  "g": "C",
+  "gw": "A large representative survey, but cross-sectional and self-reported: healthier, happier people may simply go out more. The 120-minute threshold is an estimate from one dataset.",
+  "e": "Odds about 1.6 times higher for good health and 1.2 times for high well-being at two to three hours a week.",
+  "n": "It does not show that nature causes better health, or that 120 minutes is a biological threshold.",
+  "m": [
+   "\"Science says you need exactly two hours of nature.\" The threshold comes from one cross-sectional survey.",
+   "Ignoring reverse causation: poor health keeps people indoors."
+  ],
+  "u": "Time in green or blue spaces is a cheap thing to try for mood. Treat two hours a week as a rough guide, not a prescription.",
+  "fp": {
+   "k": "OR",
+   "n": "120 to 179 minutes a week versus none",
+   "rows": [
+    [
+     "Good health",
+     1.59,
+     1.31,
+     1.92
+    ],
+    [
+     "High well-being",
+     1.23,
+     1.08,
+     1.4
+    ]
+   ]
+  },
+  "src": [
+   [
+    "White MP, Alcock I, Grellier J, Wheeler BW, Hartig T, Warber SL, Bone A, Depledge MH, Fleming LE",
+    2019,
+    "Spending at least 120 minutes a week in nature is associated with good health and wellbeing",
+    "Scientific Reports 9:7730",
+    "10.1038/s41598-019-44097-3"
+   ]
+  ],
+  "q": [
+   [
+    "From how many minutes a week was nature contact associated with better health and well-being?",
+    "120 minutes; less showed no association and more added nothing."
+   ],
+   [
+    "Why can't this survey show that nature improves health?",
+    "It is cross-sectional: healthier people may visit nature more (reverse causation)."
+   ]
+  ],
+  "pr": {
+   "q": "In a survey of 19,806 adults in England, from how many minutes of nature a week did better health and well-being first appear?",
+   "o": [
+    "30",
+    "120",
+    "300"
+   ],
+   "k": 1,
+   "ord": false,
+   "x": "From 120 minutes; less showed no association and more added nothing."
+  }
+ }
 ]

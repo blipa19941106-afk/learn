@@ -1,0 +1,51 @@
+[
+{"id": "medicine", "t": "Medicine, risk and expectation", "s": "Weighing treatments, tests and the power of belief", "area": "body",
+ "lessons": [
+  {"id": "md-1", "t": "Relative and absolute benefit",
+   "body": [
+    ["p", "Many effective treatments work by shifting risk a little for a great many people. Lowering systolic blood pressure by 10 mmHg cuts major cardiovascular events by about a fifth, and the proportional benefit holds even when pressure starts below 130."],
+    ["f", "bp-lowering"],
+    ["p", "Statins lower major vascular events by about 22% for each 1 mmol/L reduction in LDL cholesterol. In absolute terms, first major vascular events occurred in 2.8% of participants a year on statins against 3.6% on placebo."],
+    ["f", "statins-ldl"],
+    ["c", "relative-risk"],
+    ["c", "nnt"],
+    ["p", "Because the relative reduction stays roughly constant, the absolute benefit depends on where you start: the higher your risk, the more a treatment gains you."],
+    ["key", "Ask how a treatment changes your own absolute risk over a stated period, not only by what percentage."]
+   ],
+   "check": {"q": "Why does the same relative risk reduction give different benefits to different people?", "o": ["Drugs work differently in everyone", "Absolute benefit depends on the starting risk", "Relative risks are unreliable", "It does not"], "k": 1, "x": "A constant relative reduction removes more events when the starting risk is higher."}},
+  {"id": "md-2", "t": "The hidden trade in screening",
+   "body": [
+    ["p", "Screening sounds like an unmixed good: find disease early, treat it, save lives. The trials show a trade."],
+    ["f", "mammography-screening"],
+    ["p", "Mammography probably reduces breast cancer deaths modestly, at the cost of overdiagnosis: finding cancers that would never have caused harm, which are then treated. Estimates range from one death avoided per 2,000 women invited for 10 years to one per 235 invited for 20 years, depending on whose analysis you accept."],
+    ["c", "overdiagnosis"],
+    ["p", "An invitation to a single screening colonoscopy lowered colorectal cancer risk over 10 years by about 18%, with no significant effect on cancer deaths, and fewer than half of those invited attended. In absolute terms, one cancer was prevented for every 455 people invited."],
+    ["f", "colonoscopy-screening"],
+    ["key", "For any screening test, ask for two numbers per 1,000 people: deaths avoided, and people diagnosed and treated unnecessarily."]
+   ],
+   "check": {"q": "What is overdiagnosis?", "o": ["A false-positive test result", "Diagnosing a disease that would never have caused symptoms or death", "Diagnosing the wrong disease", "Testing too often"], "k": 1, "x": "Overdiagnosed disease is real but would never have harmed the person; it can only be counted in trials, as extra diagnoses in the screened group."}},
+  {"id": "md-3", "t": "Expectation as a drug",
+   "body": [
+    ["p", "Compared with no treatment at all, placebos have at most small effects, mostly on symptoms people report themselves, such as pain and nausea."],
+    ["f", "placebo-effect"],
+    ["p", "Expecting harm can matter more. People who had stopped statins because of side effects took statins and identical placebo tablets in blinded trials. The placebo reproduced about 90% of the symptoms they had attributed to the statin."],
+    ["f", "statin-nocebo"],
+    ["c", "placebo"],
+    ["p", "Expectation shapes what observers see as well. Despite its reputation, sugar did not measurably change children's behaviour or thinking in double-blind trials."],
+    ["f", "sugar-hyperactivity"],
+    ["key", "Before blaming a pill or a food for how you feel, ask what a blinded comparison found."]
+   ],
+   "check": {"q": "In blinded trials with people who had stopped statins because of side effects, how much of the symptom burden did placebo reproduce?", "o": ["About 10%", "About 50%", "About 90%", "None"], "k": 2, "x": "About 90%: most symptoms attributed to statins also appeared on identical placebo tablets."}},
+  {"id": "md-4", "t": "When the evidence is settled",
+   "body": [
+    ["p", "Not everything is uncertain. Some questions have been asked so thoroughly that the answer is clear."],
+    ["p", "Among all children born in Denmark over 12 years, those given the MMR vaccine were no more likely to be diagnosed with autism than unvaccinated children, including children at higher risk. The upper confidence limit excludes any increase larger than about 2%."],
+    ["f", "mmr-autism"],
+    ["p", "Australia's national health research council found no condition for which there is reliable evidence that homeopathy works. And lifelong smoking shortens life by about ten years, while stopping, even in middle age, recovers most of that."],
+    ["f", "homeopathy"],
+    ["f", "smoking-mortality"],
+    ["key", "Uncertainty is not evenly spread: on some questions the evidence is about as strong as evidence gets."]
+   ],
+   "check": {"q": "What did the study of all Danish children born over 12 years find about MMR and autism?", "o": ["A small increase in risk", "No increase, including in higher-risk children", "An increase only in boys", "Too few children to tell"], "k": 1, "x": "No increase; the upper confidence limit excluded any increase larger than about 2%."}}
+ ]}
+]

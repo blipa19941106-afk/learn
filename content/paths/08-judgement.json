@@ -1,0 +1,39 @@
+[
+{"id": "judgement", "t": "Thinking under uncertainty", "s": "Built-in biases, false patterns and keeping score", "area": "think",
+ "lessons": [
+  {"id": "jd-1", "t": "Built-in tilts",
+   "body": [
+    ["p", "On average, people weigh a loss about twice as heavily as an equal gain. Many refuse a coin flip to win 100 or lose 100, and accept only when the possible win is about 200."],
+    ["f", "loss-aversion"],
+    ["p", "Once people know how something turned out, they judge the outcome as more predictable than they would have beforehand. Across 95 studies, this hindsight bias averages d = 0.39."],
+    ["f", "hindsight-bias"],
+    ["p", "Memory itself can be rewritten. After deliberate, repeated suggestion, about three in ten people come to remember a childhood event that never happened."],
+    ["f", "false-memories"],
+    ["key", "Write down what you expect before you know the outcome; memory will not keep an honest record for you."]
+   ],
+   "check": {"q": "On average, how much more heavily do people weigh a loss than an equal gain?", "o": ["About the same", "About twice as heavily", "About five times", "Ten times"], "k": 1, "x": "Roughly 1.8 to 2.1 times as heavily."}},
+  {"id": "jd-2", "t": "Patterns that are not there",
+   "body": [
+    ["p", "Some famous patterns are produced partly by the way the data were analysed."],
+    ["f", "dunning-kruger"],
+    ["p", "The Dunning-Kruger graph, in which the least skilled overestimate themselves most, appears even with random data, through regression to the mean and the general tendency to rate oneself above average. Tested in ways that avoid this, any genuine effect is small or absent."],
+    ["c", "regression-to-mean"],
+    ["p", "Errors can run the other way. The classic evidence that basketball players' hot streaks are an illusion relied on a statistic that is biased in short sequences; correcting the bias reverses the original study's conclusion."],
+    ["f", "hot-hand"],
+    ["p", "And the famous hungry judges, who granted parole far less often late in a session, may owe much of their pattern to the order in which cases were heard."],
+    ["f", "hungry-judges"],
+    ["key", "When a pattern is striking, ask whether the analysis itself could have produced it."]
+   ],
+   "check": {"q": "Why does the classic Dunning-Kruger pattern appear even with random data?", "o": ["Random data are always biased", "Regression to the mean, plus a general tendency to rate oneself above average", "Unskilled people answer at random", "It does not"], "k": 1, "x": "Grouping people by measured skill and comparing their self-ratings produces the pattern through regression to the mean."}},
+  {"id": "jd-3", "t": "Keeping score",
+   "body": [
+    ["p", "In a two-year geopolitical forecasting tournament, probability training, teamwork and grouping the best forecasters together appeared to improve accuracy. A 2024 reanalysis argues that much of the training and teaming benefit disappears, so the size of those gains is contested."],
+    ["f", "forecasting-tournament"],
+    ["p", "What is not contested is the method: write probabilities down, then score them against what happened. Calibration can only be seen by those who keep score."],
+    ["c", "calibration"],
+    ["p", "The guess-first cards in Priors are a small version of this. Each time you guess the size of an effect, the app records whether you expected too much, too little or about right, and over a few weeks your lean appears on the You tab."],
+    ["key", "Turn opinions into numbers you can check."]
+   ],
+   "check": {"q": "What is calibration?", "o": ["Being right most of the time", "Confidence that matches how often you are right", "Never changing your mind", "Making bold predictions"], "k": 1, "x": "A calibrated forecaster's 70% predictions come true about 70% of the time."}}
+ ]}
+]

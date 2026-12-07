@@ -1,0 +1,54 @@
+[
+{"id": "mind", "t": "Mood and the mind", "s": "Treatments, emotions and well-being, sized honestly", "area": "mind",
+ "lessons": [
+  {"id": "mn-1", "t": "Treating depression",
+   "body": [
+    ["p", "Antidepressants outperform placebo for acute major depression in adults, but the average advantage is modest and seems concentrated in a minority: roughly 15 in 100 treated people gain a large benefit they would not have had on placebo."],
+    ["f", "antidepressants-efficacy"],
+    ["p", "The main psychotherapies for adult depression all work better than usual care or waiting, and differ little from each other. Exercise reduces depressive symptoms in trials by a moderate amount, although nearly all of those trials are at risk of bias."],
+    ["f", "psychotherapy-depression"],
+    ["f", "exercise-depression"],
+    ["p", "The popular explanation has not held up: there is no consistent evidence that depression is caused by low serotonin, although the serotonin system may still be involved in more complex ways."],
+    ["f", "serotonin-theory"],
+    ["key", "Several treatments for depression work, none for everyone; the useful comparison is between real options."]
+   ],
+   "check": {"q": "How do the main psychotherapies for adult depression compare with one another?", "o": ["CBT is far better than the rest", "They differ little", "Only medication works", "None beats waiting"], "k": 1, "x": "All work better than usual care or waiting, and they differ little from each other."}},
+  {"id": "mn-2", "t": "What makes therapy work",
+   "body": [
+    ["p", "Across 295 studies, the quality of the working alliance between therapist and client correlated with outcome at about r = 0.28, whatever the type of therapy."],
+    ["f", "therapeutic-alliance"],
+    ["c", "correlation"],
+    ["p", "The format matters less than many expect. Compared within the same trials, therapist-guided internet CBT produced outcomes equivalent to face-to-face CBT across a range of conditions. For anxiety disorders, CBT reduces symptoms more than a psychological or pill placebo, by a moderate margin that recent trials suggest may be smaller."],
+    ["f", "internet-cbt"],
+    ["f", "cbt-anxiety"],
+    ["key", "Look for a therapist you can work with, and do not dismiss guided online therapy."]
+   ],
+   "check": {"q": "How did therapist-guided internet CBT compare with face-to-face CBT in head-to-head trials?", "o": ["Much worse", "Equivalent", "Much better", "It has never been compared"], "k": 1, "x": "Equivalent outcomes: g = 0.02 in the latest pooling."}},
+  {"id": "mn-3", "t": "Handling strong feelings",
+   "body": [
+    ["p", "'Let it out' is common advice for anger, and the evidence points the other way. Activities that lower physiological arousal, such as slow breathing and meditation, reduce anger and aggression; arousing ones, such as hitting a bag, do not."],
+    ["f", "venting-anger"],
+    ["p", "Across 306 experiments, changing how a situation is interpreted worked better than suppressing the expression of feelings, and redirecting attention had no effect on average."],
+    ["f", "emotion-regulation"],
+    ["p", "Some popular practices help modestly. Mindfulness programmes produce small improvements in anxiety, depression and pain compared with non-specific active controls. Writing about emotionally important experiences has a positive but very small average effect."],
+    ["f", "mindfulness-meditation"],
+    ["f", "expressive-writing"],
+    ["c", "active-control"],
+    ["key", "Calm the body first, then rethink the situation; do not try to drain anger by expressing it."]
+   ],
+   "check": {"q": "What did a meta-analysis find for arousing activities, such as hitting a punching bag, on anger?", "o": ["They reduced anger strongly", "No reduction overall", "They worked only for men", "They beat slow breathing"], "k": 1, "x": "No reduction overall; calming activities had g = 0.63."}},
+  {"id": "mn-4", "t": "Money, screens and happiness",
+   "body": [
+    ["p", "For most people, day-to-day happiness keeps rising with income on a logarithmic scale: each doubling of income goes with about the same increase. Swedish lottery winners reported higher life satisfaction for more than a decade after a large win, with smaller effects on everyday happiness."],
+    ["f", "income-happiness"],
+    ["f", "lottery-wealth"],
+    ["p", "Screens take more blame than the data support. Across very large surveys, digital technology use accounts for at most 0.4% of the variation in adolescent well-being. In a randomised test, deactivating Facebook for four weeks produced small but significant gains in well-being."],
+    ["f", "screens-wellbeing"],
+    ["f", "facebook-deactivation"],
+    ["p", "Gratitude exercises improve well-being a little compared with doing nothing, but no more than other pleasant activities."],
+    ["f", "gratitude-interventions"],
+    ["key", "Many things affect well-being a little; very few affect it a lot."]
+   ],
+   "check": {"q": "In very large surveys, how much of the variation in adolescent well-being does digital technology use account for?", "o": ["About 25%", "About 10%", "At most 0.4%", "None at all"], "k": 2, "x": "At most 0.4%, which the authors judge too small on average to justify policy by itself."}}
+ ]}
+]

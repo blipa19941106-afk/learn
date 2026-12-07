@@ -140,8 +140,15 @@ ids = {f["id"] for f in findings}
 
 
 def load(name):
+    """Reads content/<name> and, if present, every .json list in content/<name without .json>/ in file-name order."""
     p = os.path.join(ROOT, "content", name)
-    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else []
+    out = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else []
+    d = p[:-5]
+    if os.path.isdir(d):
+        for f in sorted(os.listdir(d)):
+            if f.endswith(".json"):
+                out += json.load(open(os.path.join(d, f), encoding="utf-8"))
+    return out
 
 
 def need(owner, fid):
@@ -197,8 +204,10 @@ for p in load("paths.json"):
             if not (isinstance(chk.get("k"), int) and 0 <= chk["k"] < len(chk["o"])):
                 err(f"{ls['id']}: bad check")
             check = {"q": chk["q"], "options": chk["o"], "answer": chk["k"], "explain": chk.get("x", "")}
+        # Reading time counts the prose plus the embedded finding and concept cards (about 45 and 25 words each).
         words = sum(len(b.get("x", "").split()) + sum(len(i.split()) for i in b.get("items", [])) for b in blocks)
-        lessons.append({"id": ls["id"], "title": ls["t"], "minutes": max(2, round(words / 200)), "blocks": blocks, "findings": refs, "check": check})
+        words += sum(45 if b["t"] == "f" else 25 if b["t"] == "c" else 0 for b in blocks)
+        lessons.append({"id": ls["id"], "title": ls["t"], "minutes": max(2, -(-words // 200)), "blocks": blocks, "findings": refs, "check": check})
     paths.append({"id": p["id"], "title": p["t"], "subtitle": p["s"], "area": p["area"], "lessons": lessons})
 
 principles = []

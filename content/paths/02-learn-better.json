@@ -1,0 +1,50 @@
+[
+{"id": "learn-better", "t": "Learn more in the same time", "s": "What memory research says about studying", "area": "think",
+ "lessons": [
+  {"id": "lb-1", "t": "Stop re-reading",
+   "body": [
+    ["p", "Most people prepare by re-reading and highlighting. A large review of ten common study techniques found that these are among the least useful. The two techniques rated highest were practice testing and spreading practice out over time."],
+    ["f", "learning-techniques"],
+    ["p", "Practice testing means retrieval: closing the book and trying to recall. Across many experiments, recalling produced better long-term retention than spending the same time re-reading, with an effect of about g = 0.50."],
+    ["f", "testing-effect"],
+    ["key", "Spend study time recalling rather than re-reading: the same minutes buy more lasting memory."],
+    ["p", "Review in Priors works this way. Each question asks you to recall before you reveal the answer, and the schedule brings the question back as you are likely to forget it."],
+    ["q", "What did you last study by re-reading? How could you turn it into questions?"]
+   ],
+   "check": {"q": "Which two techniques had the strongest support in a review of ten study methods?", "o": ["Highlighting and re-reading", "Summarising and imagery", "Practice testing and distributed practice", "Mnemonics and highlighting"], "k": 2, "x": "Practice testing and distributed practice; highlighting and re-reading, the most popular, had little support."}},
+  {"id": "lb-2", "t": "Space it out, mix it up",
+   "body": [
+    ["p", "Spreading study of the same material over time beats cramming it into one session. The surprising part is that the best gap is not fixed: it grows with how long you need to remember."],
+    ["f", "spacing-effect"],
+    ["p", "For something you need next week, review it over a few days. For something you want to keep for years, the gaps should grow longer. The review schedule in Priors does this for you: answers you recall push the next review further away, and answers you forget bring it back soon."],
+    ["h", "Mix instead of blocking"],
+    ["p", "A related idea is interleaving: practising different kinds of problems in mixed order rather than one kind at a time. On average it improves later performance by a moderate amount (g = 0.42), and more for visual categories, where the hard part is telling similar things apart."],
+    ["f", "interleaving"],
+    ["key", "Spacing helps you keep what you learn; mixing helps you recognise which kind of problem you are facing."]
+   ],
+   "check": {"q": "You need to remember something for a year. What does the spacing research suggest?", "o": ["Study it intensively for one week", "Review it at gaps of a few minutes", "Use gaps that grow longer as you learn it", "Gaps make no difference"], "k": 2, "x": "The best gap scales with how long you need to remember, so long-term retention calls for longer gaps."}},
+  {"id": "lb-3", "t": "Guess first",
+   "body": [
+    ["p", "It seems pointless to answer a question before learning the material, since you will probably be wrong. Yet answering questions before studying, even with wrong guesses, improves later memory for those answers by about half a standard deviation."],
+    ["f", "prequestion-effect"],
+    ["p", "The benefit is specific: prequestions helped memory for the facts that were asked about (g = 0.54) but not for the rest of the material (g = 0.04)."],
+    ["p", "That is why Priors asks you to guess the size of an effect before showing the result. A wrong guess is not a failure; it is part of how the answer sticks. Your guesses also build the calibration record on the You tab."],
+    ["c", "calibration"],
+    ["key", "Before you read, write down the questions you want answered, and guess."]
+   ],
+   "check": {"q": "Prequestions improved memory for which material?", "o": ["Everything in the lesson", "Only the facts that were asked about", "Nothing, if the guesses were wrong", "Only material read twice"], "k": 1, "x": "g = 0.54 for the questioned facts and 0.04 for the rest."}},
+  {"id": "lb-4", "t": "Myths about learning",
+   "body": [
+    ["p", "Some of the most popular ideas about learning have little or no support."],
+    ["f", "learning-styles"],
+    ["p", "There is no adequate evidence that teaching people in their preferred style, visual, auditory or otherwise, improves learning. Yet teachers interested in brain science endorsed, on average, about half of common myths about the brain and learning, and knowing more about the brain did not protect them."],
+    ["f", "neuromyths"],
+    ["p", "Brain-training games make you better at the games, with little evidence that the gains transfer to everyday thinking. Listening to Mozart does not make you smarter. Even the famous finding that handwritten notes beat laptop notes did not hold up in direct replications."],
+    ["f", "brain-training"],
+    ["f", "laptop-notes"],
+    ["c", "surrogate-outcome"],
+    ["key", "Getting better at a task is not the same as getting smarter; ask whether a gain carries over to what you care about."]
+   ],
+   "check": {"q": "What did direct replications find about handwritten versus typed lecture notes?", "o": ["Handwriting clearly wins", "Typing clearly wins", "Small, non-significant differences", "Neither helps at all"], "k": 2, "x": "The 2014 advantage for handwriting did not hold up: the differences were small and not significant."}}
+ ]}
+]

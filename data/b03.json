@@ -1,334 +1,425 @@
 [
-{
-"id": "sitting-and-activity",
-"a": "body",
-"s": "Exercise",
-"t": "Sitting all day: how much activity offsets it",
-"c": "Long daily sitting is associated with higher mortality mainly in inactive people; high levels of physical activity appear to cancel the association.",
-"f": "A harmonised meta-analysis of 16 studies (1,005,791 people, follow-up 2 to 18 years). About 60 to 75 minutes of moderate activity a day eliminated the excess mortality associated with sitting more than 8 hours. The highest risk was among inactive people however long they sat. A later meta-analysis using accelerometers (44,370 people, 3,451 deaths) put the offsetting amount lower, at about 30 to 40 minutes of moderate-to-vigorous activity a day.",
-"g": "B",
-"gw": "Very large harmonised data with a consistent pattern, confirmed with device measures. Observational, and the self-report and device estimates of the offsetting dose differ by a factor of two.",
-"e": "In the least active groups mortality was 12 to 59% higher depending on sitting time; in the most active quartile sitting time made no difference.",
-"n": "It does not show that standing desks or breaking up sitting lower mortality. The protective variable was total activity.",
-"m": [
-"\"Sitting is the new smoking.\" The association disappears in active people and is far smaller than smoking's.",
-"Taking 60 to 75 minutes as the required dose. Device-based data suggest 30 to 40."
-],
-"u": "If your work is seated, the priority is daily moderate-to-vigorous movement, roughly half an hour or more, not the chair.",
-"src": [
-[
-"Ekelund U, Steene-Johannessen J, Brown WJ, et al.",
-2016,
-"Does physical activity attenuate, or even eliminate, the detrimental association of sitting time with mortality? A harmonised meta-analysis of data from more than 1 million men and women",
-"The Lancet 388(10051):1302-1310",
-"10.1016/S0140-6736(16)30370-1"
-],
-[
-"",
-2020,
-"Joint associations of accelerometer measured physical activity and sedentary time with all-cause mortality: a harmonised meta-analysis in more than 44 000 middle-aged and older individuals",
-"Full text on PubMed Central",
-"https://pmc.ncbi.nlm.nih.gov/articles/PMC7719907"
-]
-],
-"q": [
-[
-"In which group did sitting time show no association with mortality?",
-"The most active quartile (about 60 to 75 minutes of moderate activity a day by self-report)."
-],
-[
-"How did accelerometer data change the estimate of the offsetting dose?",
-"It fell to about 30 to 40 minutes of moderate-to-vigorous activity a day."
-]
-]
-},
-{
-"id": "fitness-mortality",
-"a": "body",
-"s": "Exercise",
-"t": "Cardiorespiratory fitness predicts survival",
-"c": "Measured aerobic fitness is one of the strongest predictors of mortality: each 1-MET higher capacity goes with about 13% lower risk of death.",
-"f": "A meta-analysis of 33 studies in healthy adults (102,980 participants and 6,910 deaths for all-cause mortality). Per 1-MET higher maximal aerobic capacity (about 1 km/h faster running speed), the pooled risk ratio was 0.87 (95% CI 0.84 to 0.90) for death and 0.85 (0.82 to 0.88) for cardiovascular events. The authors suggest a minimum of about 7.9 METs for meaningful protection.",
-"g": "B",
-"gw": "Objective exposure measured by exercise testing, large pooled sample, graded relation. Observational: fitness partly reflects genes and pre-existing health.",
-"e": "Substantial and graded. A difference of 3 METs corresponds to roughly a third lower mortality risk.",
-"n": "It does not show how much of the benefit you obtain by training fitness up, as opposed to being born with it.",
-"m": [
-"Assuming activity volume and fitness are the same thing. Fitness is the stronger predictor.",
-"Reading the association as fully causal."
-],
-"u": "Fitness can be trained at any age. Including some sustained, harder aerobic work is the direct way to raise it.",
-"src": [
-[
-"Kodama S, Saito K, Tanaka S, et al.",
-2009,
-"Cardiorespiratory fitness as a quantitative predictor of all-cause mortality and cardiovascular events in healthy men and women: a meta-analysis",
-"JAMA 301(19):2024-2035",
-"10.1001/jama.2009.681"
-]
-],
-"q": [
-[
-"What is the pooled risk ratio for death per 1-MET higher fitness?",
-"0.87 (95% CI 0.84 to 0.90), about 13% lower risk."
-],
-[
-"Why can this not be read as the effect of training?",
-"Fitness also reflects heredity and existing health, and the data are observational."
-]
-]
-},
-{
-"id": "vitamin-d-vital",
-"a": "body",
-"s": "Nutrition",
-"t": "Vitamin D supplements for cancer and heart disease",
-"c": "In generally healthy older adults, daily vitamin D does not reduce cancer or cardiovascular events.",
-"f": "The VITAL trial randomised 25,871 US adults (men 50+, women 55+) to 2,000 IU vitamin D3 daily or placebo for a median of 5.3 years. Invasive cancer: 793 versus 824 cases (HR 0.96, 95% CI 0.88 to 1.06). Major cardiovascular events: 396 versus 409 (HR 0.97, 0.85 to 1.12). All-cause mortality HR 0.99. A possible reduction in cancer death (HR 0.83, 0.67 to 1.02) was a secondary endpoint and not significant.",
-"g": "A",
-"gw": "A very large placebo-controlled RCT with hard endpoints and narrow confidence intervals around no effect.",
-"e": "None detectable on the primary outcomes. The interval rules out more than about a 12 to 15% reduction.",
-"n": "It does not address people with true deficiency, bone outcomes in deficient groups, or doses given to treat a diagnosed problem.",
-"m": [
-"Inferring benefit from observational links between low vitamin D and disease. Illness and inactivity lower vitamin D.",
-"Presenting the secondary cancer-death signal as an established effect."
-],
-"u": "No reason to take vitamin D to prevent cancer or heart disease if you are not deficient. Deficiency itself is a medical question.",
-"src": [
-[
-"Manson JE, Cook NR, Lee I-M, et al.",
-2019,
-"Vitamin D supplements and prevention of cancer and cardiovascular disease",
-"New England Journal of Medicine 380(1):33-44",
-"https://pubmed.ncbi.nlm.nih.gov/30415629/"
-]
-],
-"q": [
-[
-"What were the hazard ratios for cancer and for major cardiovascular events?",
-"0.96 (0.88 to 1.06) and 0.97 (0.85 to 1.12): no effect."
-],
-[
-"Why did observational studies suggest vitamin D was protective?",
-"Confounding and reverse causation: healthier, more active people have higher vitamin D levels."
-]
-]
-},
-{
-"id": "time-restricted-eating",
-"a": "body",
-"s": "Nutrition",
-"t": "Time-restricted eating versus plain calorie restriction",
-"c": "Restricting eating to an 8-hour window adds no significant weight loss beyond cutting the same calories without a time limit.",
-"f": "A 12-month RCT assigned 139 adults with obesity in China to calorie restriction with eating only between 8:00 and 16:00, or to the same calorie restriction with no time rule. Weight loss was 8.0 kg versus 6.3 kg; the difference of 1.8 kg (95% CI -4.0 to 0.4, P = 0.11) was not significant. Body fat and metabolic risk factors did not differ.",
-"g": "B",
-"gw": "A year-long randomised trial with good retention (85%), but only 139 people; a small advantage cannot be excluded.",
-"e": "No reliable added effect. Both groups lost 6 to 8 kg because both ate fewer calories.",
-"n": "It does not test time restriction without calorie counting, where a shorter window may simply make people eat less, and it does not address prolonged fasting.",
-"m": [
-"Crediting the eating window for weight loss that comes from eating less.",
-"Concluding that time-restricted eating fails. It worked as well as the alternative."
-],
-"u": "Use an eating window if it makes eating less easier for you. Do not expect metabolic benefits beyond the calorie deficit.",
-"src": [
-[
-"Liu D, Huang Y, Huang C, et al.",
-2022,
-"Calorie restriction with or without time-restricted eating in weight loss",
-"New England Journal of Medicine 386(16):1495-1504",
-"10.1056/NEJMoa2114833"
-]
-],
-"q": [
-[
-"What was the difference in weight loss between the two groups at 12 months?",
-"1.8 kg in favour of time restriction, not statistically significant (CI -4.0 to 0.4)."
-],
-[
-"What does the trial imply about how eating windows produce weight loss?",
-"Through reduced calorie intake, not through timing itself."
-]
-]
-},
-{
-"id": "semaglutide-step1",
-"a": "body",
-"s": "Nutrition",
-"t": "GLP-1 drugs for obesity: the semaglutide trial",
-"c": "Weekly semaglutide 2.4 mg produces about 15% average weight loss over 68 weeks, far beyond any earlier drug or diet trial.",
-"f": "STEP 1 randomised 1,961 adults with obesity or overweight with a related condition, without diabetes, 2:1 to semaglutide or placebo, both with lifestyle support. Mean weight change at week 68 was -14.9% versus -2.4%. More participants on semaglutide stopped treatment because of gastrointestinal events (4.5% versus 0.8%). The trial was funded by the manufacturer.",
-"g": "A",
-"gw": "A large double-blind RCT with a very large effect. Funded by the manufacturer, and outcomes after stopping lie outside this trial.",
-"e": "Very large: 12.5 percentage points more weight loss than placebo. For a 100 kg person, about 15 kg against 2.4 kg.",
-"n": "The trial does not show what happens after stopping, and it did not test long-term safety over many years.",
-"m": [
-"Treating the drug as a short course. The trial tested continuous treatment.",
-"Assuming the average applies to everyone. Individual response varies widely."
-],
-"u": "These drugs are an effective medical treatment for obesity. The decision involves side effects, cost and probable long-term use, and belongs with a physician.",
-"p": "Prescription-only treatment. Whether it fits your situation is a medical decision.",
-"src": [
-[
-"Wilding JPH, Batterham RL, Calanna S, et al.",
-2021,
-"Once-weekly semaglutide in adults with overweight or obesity",
-"New England Journal of Medicine 384(11):989-1002",
-"10.1056/NEJMoa2032183"
-]
-],
-"q": [
-[
-"What were the mean weight changes in the two arms of STEP 1?",
-"-14.9% with semaglutide and -2.4% with placebo at 68 weeks."
-],
-[
-"Name two limits on interpreting the trial.",
-"Manufacturer-funded; no information on weight after stopping or on very long-term safety."
-]
-]
-},
-{
-"id": "alcohol-mortality",
-"a": "body",
-"s": "Alcohol and substances",
-"t": "Is moderate drinking good for you?",
-"c": "The apparent protective effect of light drinking largely disappears once studies stop counting former drinkers and sick people as abstainers.",
-"f": "A meta-analysis of 107 cohort studies (more than 4.8 million participants). After adjusting for former-drinker bias and other study-quality features, neither occasional drinkers (RR 0.96, 95% CI 0.86 to 1.06) nor low-volume drinkers up to 24 g of ethanol a day (RR 0.93, P = .07) had significantly lower mortality than lifetime non-drinkers. Risk rose significantly from 45 g a day (RR 1.19) and at 65 g or more (RR 1.35), and from 25 g a day in women.",
-"g": "B",
-"gw": "Very large and it directly models the known biases. Still observational, and the question remains controversial.",
-"e": "At low intake: no clear benefit and no clear harm for mortality. At 45 g or more a day (roughly three or more drinks): about 20 to 35% higher mortality.",
-"n": "It does not show that one drink a day is dangerous, and all-cause mortality hides opposing effects on different diseases.",
-"m": [
-"\"A glass of wine a day protects the heart.\" Much of that signal came from an unhealthy comparison group.",
-"\"No safe level\" read as \"any amount is very harmful\". At low doses the absolute risk is small."
-],
-"u": "Do not drink for health. If you drink, risk climbs clearly beyond about two drinks a day, earlier for women.",
-"d": "The authors describe the idea that low-dose drinking protects against death as still controversial. Observational studies tend to show moderate drinkers outliving abstainers; this analysis attributes that to who ends up classified as an abstainer, and the authors add that Mendelian randomisation studies find no evidence of cardioprotection.",
-"src": [
-[
-"Zhao J, Stockwell T, Naimi T, Churchill S, Clay J, Sherk A",
-2023,
-"Association between daily alcohol intake and risk of all-cause mortality: a systematic review and meta-analyses",
-"JAMA Network Open 6(3):e236185",
-"10.1001/jamanetworkopen.2023.6185"
-]
-],
-"q": [
-[
-"What is former-drinker bias?",
-"Counting people who quit drinking, often because of illness, as abstainers, which makes abstainers look less healthy and moderate drinkers look protected."
-],
-[
-"From what intake did mortality rise significantly?",
-"From about 45 g ethanol a day overall (RR 1.19), and from 25 g a day in women."
-]
-]
-},
-{
-"id": "smoking-mortality",
-"a": "body",
-"s": "Alcohol and substances",
-"t": "Smoking: ten years of life",
-"c": "Lifelong cigarette smoking shortens life by about ten years, and stopping, even in middle age, recovers most of that.",
-"f": "The British Doctors Study followed 34,439 male doctors from 1951 to 2001. Smokers died on average about 10 years younger than lifelong non-smokers. Stopping at age 60, 50, 40 or 30 gained about 3, 6, 9 or 10 years of life expectancy. Among men born in the 1920s, the probability of dying in middle age was 43% for smokers against 15% for non-smokers.",
-"g": "A",
-"gw": "Fifty years of prospective follow-up, a huge and specific effect with a dose-response relation, replicated in many populations. No trial is possible, but the causal case is as strong as epidemiology gets.",
-"e": "Very large: about a decade of life, and nearly a threefold difference in the chance of dying in middle age.",
-"n": "The cohort is male British doctors followed from 1951. Other populations lie outside this study.",
-"m": [
-"\"The damage is done, so quitting late is pointless.\" Stopping at 50 regained about 6 years.",
-"Comparing other lifestyle risks to smoking. Almost none come close."
-],
-"u": "Stopping is the single largest health gain available to a smoker, at any age. Cessation aids improve the odds (see the entries on quitting).",
-"src": [
-[
-"Doll R, Peto R, Boreham J, Sutherland I",
-2004,
-"Mortality in relation to smoking: 50 years' observations on male British doctors",
-"BMJ 328(7455):1519",
-"10.1136/bmj.38142.554479.AE"
-]
-],
-"q": [
-[
-"How many years of life did stopping at age 50 regain?",
-"About 6 years (3 at age 60, 9 at 40, 10 at 30)."
-],
-[
-"What design gives this finding its strength despite the lack of a trial?",
-"A 50-year prospective cohort with a very large, graded, replicated effect."
-]
-]
-},
-{
-"id": "e-cigarettes-cessation",
-"a": "body",
-"s": "Alcohol and substances",
-"t": "E-cigarettes to stop smoking",
-"c": "Nicotine e-cigarettes help more smokers quit for at least six months than nicotine patches or gum do.",
-"f": "The Cochrane living systematic review found high-certainty evidence that nicotine e-cigarettes beat nicotine replacement therapy. Per 100 people trying to quit, about 8 to 11 succeed with nicotine e-cigarettes, against about 6 with nicotine replacement, 6 with nicotine-free e-cigarettes and 4 with behavioural support only or none. Nicotine versus nicotine-free devices: RR 1.46 (95% CI 1.09 to 1.96). The review found no evidence of increased serious harm from using them to quit; its authors say longer-term studies are still needed.",
-"g": "A",
-"gw": "Many RCTs, a continuously updated Cochrane review, and a high GRADE rating for the main comparison. Long-term safety evidence is thin.",
-"e": "Modest in absolute terms: about 2 to 5 more quitters per 100 than with patches or gum. Most attempts still fail.",
-"n": "It does not show that vaping is harmless, or that it is advisable for people who do not smoke. Long-term effects are unknown.",
-"m": [
-"\"Vaping is as bad as smoking\" and \"vaping is safe\". Neither matches the evidence."
-],
-"u": "For a smoker who has failed with other aids, switching completely to a regulated nicotine e-cigarette is a supported route.",
-"src": [
-[
-"Lindson N, Butler AR, McRobbie H, et al.",
-2024,
-"Electronic cigarettes for smoking cessation",
-"Cochrane Database of Systematic Reviews, Issue 1, CD010216",
-"10.1002/14651858.CD010216.pub8"
-]
-],
-"q": [
-[
-"Per 100 quit attempts, how many succeed with nicotine e-cigarettes versus nicotine replacement?",
-"About 8 to 11 versus about 6."
-],
-[
-"What does the review not establish?",
-"Long-term safety of vaping."
-]
-]
-},
-{
-"id": "dementia-risk-factors",
-"a": "body",
-"s": "Ageing",
-"t": "How much dementia is preventable?",
-"c": "About 45% of dementia cases worldwide are statistically attributable to 14 modifiable risk factors, but that figure is a model-based ceiling, not a demonstrated effect of intervention.",
-"f": "The 2024 Lancet Commission reviewed the evidence and added high LDL cholesterol and untreated vision loss to its earlier 12 factors: less education, hearing loss, hypertension, smoking, obesity, depression, physical inactivity, diabetes, excessive alcohol, traumatic brain injury, air pollution and social isolation. Population attributable fractions were combined to 45%, with hearing loss and high LDL cholesterol contributing most, at about 7% each.",
-"g": "C",
-"gw": "Authoritative synthesis, but the 45% rests on observational associations assumed to be causal and independent. The Commission itself describes the 45% as a theoretical reduction.",
-"e": "Up to 45% at population level if every factor were eliminated, which cannot happen. For one person no single factor shifts risk by much.",
-"n": "It does not show that correcting these factors in late life prevents dementia, and it does not apply attributable fractions to individuals.",
-"m": [
-"\"Half of dementia is your own fault.\" The calculation is about populations and includes childhood education and air quality.",
-"Treating each percentage as a proven causal effect. Depression and isolation can be early symptoms."
-],
-"u": "Blood pressure, hearing, LDL cholesterol, smoking and activity are worth managing for many reasons; lower dementia risk is a plausible extra.",
-"src": [
-[
-"Livingston G, Huntley J, Liu KY, et al.",
-2024,
-"Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission",
-"The Lancet 404(10452):572-628",
-"10.1016/S0140-6736(24)01296-0"
-]
-],
-"q": [
-[
-"What does the 45% figure represent?",
-"A combined population attributable fraction for 14 risk factors, assuming causality: a theoretical maximum."
-],
-[
-"Give one reason the figure may overstate preventability.",
-"Reverse causation: early disease can produce the risk factors (inactivity, depression, isolation)."
-]
-]
-}
+ {
+  "id": "sitting-and-activity",
+  "a": "body",
+  "s": "Exercise",
+  "t": "Sitting all day: how much activity offsets it",
+  "c": "Long daily sitting is associated with higher mortality mainly in inactive people; high levels of physical activity appear to cancel the association.",
+  "f": "A harmonised meta-analysis of 16 studies (1,005,791 people, follow-up 2 to 18 years). About 60 to 75 minutes of moderate activity a day eliminated the excess mortality associated with sitting more than 8 hours. The highest risk was among inactive people however long they sat. A later meta-analysis using accelerometers (44,370 people, 3,451 deaths) put the offsetting amount lower, at about 30 to 40 minutes of moderate-to-vigorous activity a day.",
+  "g": "B",
+  "gw": "Very large harmonised data with a consistent pattern, confirmed with device measures. Observational, and the self-report and device estimates of the offsetting dose differ by a factor of two.",
+  "e": "In the least active groups mortality was 12 to 59% higher depending on sitting time; in the most active quartile sitting time made no difference.",
+  "n": "It does not show that standing desks or breaking up sitting lower mortality. The protective variable was total activity.",
+  "m": [
+   "\"Sitting is the new smoking.\" The association disappears in active people and is far smaller than smoking's.",
+   "Taking 60 to 75 minutes as the required dose. Device-based data suggest 30 to 40."
+  ],
+  "u": "If your work is seated, the priority is daily moderate-to-vigorous movement, roughly half an hour or more, not the chair.",
+  "src": [
+   [
+    "Ekelund U, Steene-Johannessen J, Brown WJ, et al.",
+    2016,
+    "Does physical activity attenuate, or even eliminate, the detrimental association of sitting time with mortality? A harmonised meta-analysis of data from more than 1 million men and women",
+    "The Lancet 388(10051):1302-1310",
+    "10.1016/S0140-6736(16)30370-1"
+   ],
+   [
+    "",
+    2020,
+    "Joint associations of accelerometer measured physical activity and sedentary time with all-cause mortality: a harmonised meta-analysis in more than 44 000 middle-aged and older individuals",
+    "Full text on PubMed Central",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719907"
+   ]
+  ],
+  "q": [
+   [
+    "In which group did sitting time show no association with mortality?",
+    "The most active quartile (about 60 to 75 minutes of moderate activity a day by self-report)."
+   ],
+   [
+    "How did accelerometer data change the estimate of the offsetting dose?",
+    "It fell to about 30 to 40 minutes of moderate-to-vigorous activity a day."
+   ]
+  ]
+ },
+ {
+  "id": "fitness-mortality",
+  "a": "body",
+  "s": "Exercise",
+  "t": "Cardiorespiratory fitness predicts survival",
+  "c": "Measured aerobic fitness is one of the strongest predictors of mortality: each 1-MET higher capacity goes with about 13% lower risk of death.",
+  "f": "A meta-analysis of 33 studies in healthy adults (102,980 participants and 6,910 deaths for all-cause mortality). Per 1-MET higher maximal aerobic capacity (about 1 km/h faster running speed), the pooled risk ratio was 0.87 (95% CI 0.84 to 0.90) for death and 0.85 (0.82 to 0.88) for cardiovascular events. The authors suggest a minimum of about 7.9 METs for meaningful protection.",
+  "g": "B",
+  "gw": "Objective exposure measured by exercise testing, large pooled sample, graded relation. Observational: fitness partly reflects genes and pre-existing health.",
+  "e": "Substantial and graded. A difference of 3 METs corresponds to roughly a third lower mortality risk.",
+  "n": "It does not show how much of the benefit you obtain by training fitness up, as opposed to being born with it.",
+  "m": [
+   "Assuming activity volume and fitness are the same thing. Fitness is the stronger predictor.",
+   "Reading the association as fully causal."
+  ],
+  "u": "Fitness can be trained at any age. Including some sustained, harder aerobic work is the direct way to raise it.",
+  "src": [
+   [
+    "Kodama S, Saito K, Tanaka S, et al.",
+    2009,
+    "Cardiorespiratory fitness as a quantitative predictor of all-cause mortality and cardiovascular events in healthy men and women: a meta-analysis",
+    "JAMA 301(19):2024-2035",
+    "10.1001/jama.2009.681"
+   ]
+  ],
+  "q": [
+   [
+    "What is the pooled risk ratio for death per 1-MET higher fitness?",
+    "0.87 (95% CI 0.84 to 0.90), about 13% lower risk."
+   ],
+   [
+    "Why can this not be read as the effect of training?",
+    "Fitness also reflects heredity and existing health, and the data are observational."
+   ]
+  ],
+  "pr": {
+   "q": "Each 1-MET higher aerobic capacity goes with how much lower risk of death?",
+   "o": [
+    "About 1%",
+    "About 13%",
+    "About 50%"
+   ],
+   "k": 1,
+   "ord": true,
+   "x": "About 13%: a difference of 3 METs corresponds to roughly a third lower risk."
+  }
+ },
+ {
+  "id": "vitamin-d-vital",
+  "a": "body",
+  "s": "Nutrition",
+  "t": "Vitamin D supplements for cancer and heart disease",
+  "c": "In generally healthy older adults, daily vitamin D does not reduce cancer or cardiovascular events.",
+  "f": "The VITAL trial randomised 25,871 US adults (men 50+, women 55+) to 2,000 IU vitamin D3 daily or placebo for a median of 5.3 years. Invasive cancer: 793 versus 824 cases (HR 0.96, 95% CI 0.88 to 1.06). Major cardiovascular events: 396 versus 409 (HR 0.97, 0.85 to 1.12). All-cause mortality HR 0.99. A possible reduction in cancer death (HR 0.83, 0.67 to 1.02) was a secondary endpoint and not significant.",
+  "g": "A",
+  "gw": "A very large placebo-controlled RCT with hard endpoints and narrow confidence intervals around no effect.",
+  "e": "None detectable on the primary outcomes. The interval rules out more than about a 12 to 15% reduction.",
+  "n": "It does not address people with true deficiency, bone outcomes in deficient groups, or doses given to treat a diagnosed problem.",
+  "m": [
+   "Inferring benefit from observational links between low vitamin D and disease. Illness and inactivity lower vitamin D.",
+   "Presenting the secondary cancer-death signal as an established effect."
+  ],
+  "u": "No reason to take vitamin D to prevent cancer or heart disease if you are not deficient. Deficiency itself is a medical question.",
+  "src": [
+   [
+    "Manson JE, Cook NR, Lee I-M, et al.",
+    2019,
+    "Vitamin D supplements and prevention of cancer and cardiovascular disease",
+    "New England Journal of Medicine 380(1):33-44",
+    "https://pubmed.ncbi.nlm.nih.gov/30415629/"
+   ]
+  ],
+  "q": [
+   [
+    "What were the hazard ratios for cancer and for major cardiovascular events?",
+    "0.96 (0.88 to 1.06) and 0.97 (0.85 to 1.12): no effect."
+   ],
+   [
+    "Why did observational studies suggest vitamin D was protective?",
+    "Confounding and reverse causation: healthier, more active people have higher vitamin D levels."
+   ]
+  ],
+  "pr": {
+   "q": "In healthy older adults, what did daily vitamin D do to cancer and cardiovascular events?",
+   "o": [
+    "No detectable reduction",
+    "About a 15% reduction",
+    "About a 40% reduction"
+   ],
+   "k": 0,
+   "ord": true,
+   "x": "No detectable effect; the interval rules out more than about a 12 to 15% reduction."
+  }
+ },
+ {
+  "id": "time-restricted-eating",
+  "a": "body",
+  "s": "Nutrition",
+  "t": "Time-restricted eating versus plain calorie restriction",
+  "c": "Restricting eating to an 8-hour window adds no significant weight loss beyond cutting the same calories without a time limit.",
+  "f": "A 12-month RCT assigned 139 adults with obesity in China to calorie restriction with eating only between 8:00 and 16:00, or to the same calorie restriction with no time rule. Weight loss was 8.0 kg versus 6.3 kg; the difference of 1.8 kg (95% CI -4.0 to 0.4, P = 0.11) was not significant. Body fat and metabolic risk factors did not differ.",
+  "g": "B",
+  "gw": "A year-long randomised trial with good retention (85%), but only 139 people; a small advantage cannot be excluded.",
+  "e": "No reliable added effect. Both groups lost 6 to 8 kg because both ate fewer calories.",
+  "n": "It does not test time restriction without calorie counting, where a shorter window may simply make people eat less, and it does not address prolonged fasting.",
+  "m": [
+   "Crediting the eating window for weight loss that comes from eating less.",
+   "Concluding that time-restricted eating fails. It worked as well as the alternative."
+  ],
+  "u": "Use an eating window if it makes eating less easier for you. Do not expect metabolic benefits beyond the calorie deficit.",
+  "src": [
+   [
+    "Liu D, Huang Y, Huang C, et al.",
+    2022,
+    "Calorie restriction with or without time-restricted eating in weight loss",
+    "New England Journal of Medicine 386(16):1495-1504",
+    "10.1056/NEJMoa2114833"
+   ]
+  ],
+  "q": [
+   [
+    "What was the difference in weight loss between the two groups at 12 months?",
+    "1.8 kg in favour of time restriction, not statistically significant (CI -4.0 to 0.4)."
+   ],
+   [
+    "What does the trial imply about how eating windows produce weight loss?",
+    "Through reduced calorie intake, not through timing itself."
+   ]
+  ],
+  "pr": {
+   "q": "Beyond the same calorie cut, how much extra weight loss did an 8-hour eating window add?",
+   "o": [
+    "None reliable",
+    "About 3 kg",
+    "About 10 kg"
+   ],
+   "k": 0,
+   "ord": true,
+   "x": "No reliable added effect: both groups lost 6 to 8 kg because both ate fewer calories."
+  }
+ },
+ {
+  "id": "semaglutide-step1",
+  "a": "body",
+  "s": "Nutrition",
+  "t": "GLP-1 drugs for obesity: the semaglutide trial",
+  "c": "Weekly semaglutide 2.4 mg produces about 15% average weight loss over 68 weeks, far beyond any earlier drug or diet trial.",
+  "f": "STEP 1 randomised 1,961 adults with obesity or overweight with a related condition, without diabetes, 2:1 to semaglutide or placebo, both with lifestyle support. Mean weight change at week 68 was -14.9% versus -2.4%. More participants on semaglutide stopped treatment because of gastrointestinal events (4.5% versus 0.8%). The trial was funded by the manufacturer.",
+  "g": "A",
+  "gw": "A large double-blind RCT with a very large effect. Funded by the manufacturer, and outcomes after stopping lie outside this trial.",
+  "e": "Very large: 12.5 percentage points more weight loss than placebo. For a 100 kg person, about 15 kg against 2.4 kg.",
+  "n": "The trial does not show what happens after stopping, and it did not test long-term safety over many years.",
+  "m": [
+   "Treating the drug as a short course. The trial tested continuous treatment.",
+   "Assuming the average applies to everyone. Individual response varies widely."
+  ],
+  "u": "These drugs are an effective medical treatment for obesity. The decision involves side effects, cost and probable long-term use, and belongs with a physician.",
+  "p": "Prescription-only treatment. Whether it fits your situation is a medical decision.",
+  "src": [
+   [
+    "Wilding JPH, Batterham RL, Calanna S, et al.",
+    2021,
+    "Once-weekly semaglutide in adults with overweight or obesity",
+    "New England Journal of Medicine 384(11):989-1002",
+    "10.1056/NEJMoa2032183"
+   ]
+  ],
+  "q": [
+   [
+    "What were the mean weight changes in the two arms of STEP 1?",
+    "-14.9% with semaglutide and -2.4% with placebo at 68 weeks."
+   ],
+   [
+    "Name two limits on interpreting the trial.",
+    "Manufacturer-funded; no information on weight after stopping or on very long-term safety."
+   ]
+  ],
+  "pr": {
+   "q": "What average weight loss did weekly semaglutide 2.4 mg produce over 68 weeks?",
+   "o": [
+    "About 3%",
+    "About 8%",
+    "About 15%",
+    "About 30%"
+   ],
+   "k": 2,
+   "ord": true,
+   "x": "About 15%, against 2.4% on placebo."
+  }
+ },
+ {
+  "id": "alcohol-mortality",
+  "a": "body",
+  "s": "Alcohol and substances",
+  "t": "Is moderate drinking good for you?",
+  "c": "The apparent protective effect of light drinking largely disappears once studies stop counting former drinkers and sick people as abstainers.",
+  "f": "A meta-analysis of 107 cohort studies (more than 4.8 million participants). After adjusting for former-drinker bias and other study-quality features, neither occasional drinkers (RR 0.96, 95% CI 0.86 to 1.06) nor low-volume drinkers up to 24 g of ethanol a day (RR 0.93, P = .07) had significantly lower mortality than lifetime non-drinkers. Risk rose significantly from 45 g a day (RR 1.19) and at 65 g or more (RR 1.35), and from 25 g a day in women.",
+  "g": "B",
+  "gw": "Very large and it directly models the known biases. Still observational, and the question remains controversial.",
+  "e": "At low intake: no clear benefit and no clear harm for mortality. At 45 g or more a day (roughly three or more drinks): about 20 to 35% higher mortality.",
+  "n": "It does not show that one drink a day is dangerous, and all-cause mortality hides opposing effects on different diseases.",
+  "m": [
+   "\"A glass of wine a day protects the heart.\" Much of that signal came from an unhealthy comparison group.",
+   "\"No safe level\" read as \"any amount is very harmful\". At low doses the absolute risk is small."
+  ],
+  "u": "Do not drink for health. If you drink, risk climbs clearly beyond about two drinks a day, earlier for women.",
+  "d": "The authors describe the idea that low-dose drinking protects against death as still controversial. Observational studies tend to show moderate drinkers outliving abstainers; this analysis attributes that to who ends up classified as an abstainer, and the authors add that Mendelian randomisation studies find no evidence of cardioprotection.",
+  "src": [
+   [
+    "Zhao J, Stockwell T, Naimi T, Churchill S, Clay J, Sherk A",
+    2023,
+    "Association between daily alcohol intake and risk of all-cause mortality: a systematic review and meta-analyses",
+    "JAMA Network Open 6(3):e236185",
+    "10.1001/jamanetworkopen.2023.6185"
+   ]
+  ],
+  "q": [
+   [
+    "What is former-drinker bias?",
+    "Counting people who quit drinking, often because of illness, as abstainers, which makes abstainers look less healthy and moderate drinkers look protected."
+   ],
+   [
+    "From what intake did mortality rise significantly?",
+    "From about 45 g ethanol a day overall (RR 1.19), and from 25 g a day in women."
+   ]
+  ],
+  "pr": {
+   "q": "When former drinkers and sick people are no longer counted as abstainers, what happens to the apparent benefit of light drinking?",
+   "o": [
+    "It grows",
+    "It stays the same",
+    "It largely disappears"
+   ],
+   "k": 2,
+   "ord": false,
+   "x": "It largely disappears; at 45 g or more a day, mortality is about 20 to 35% higher."
+  }
+ },
+ {
+  "id": "smoking-mortality",
+  "a": "body",
+  "s": "Alcohol and substances",
+  "t": "Smoking: ten years of life",
+  "c": "Lifelong cigarette smoking shortens life by about ten years, and stopping, even in middle age, recovers most of that.",
+  "f": "The British Doctors Study followed 34,439 male doctors from 1951 to 2001. Smokers died on average about 10 years younger than lifelong non-smokers. Stopping at age 60, 50, 40 or 30 gained about 3, 6, 9 or 10 years of life expectancy. Among men born in the 1920s, the probability of dying in middle age was 43% for smokers against 15% for non-smokers.",
+  "g": "A",
+  "gw": "Fifty years of prospective follow-up, a huge and specific effect with a dose-response relation, replicated in many populations. No trial is possible, but the causal case is as strong as epidemiology gets.",
+  "e": "Very large: about a decade of life, and nearly a threefold difference in the chance of dying in middle age.",
+  "n": "The cohort is male British doctors followed from 1951. Other populations lie outside this study.",
+  "m": [
+   "\"The damage is done, so quitting late is pointless.\" Stopping at 50 regained about 6 years.",
+   "Comparing other lifestyle risks to smoking. Almost none come close."
+  ],
+  "u": "Stopping is the single largest health gain available to a smoker, at any age. Cessation aids improve the odds (see the entries on quitting).",
+  "src": [
+   [
+    "Doll R, Peto R, Boreham J, Sutherland I",
+    2004,
+    "Mortality in relation to smoking: 50 years' observations on male British doctors",
+    "BMJ 328(7455):1519",
+    "10.1136/bmj.38142.554479.AE"
+   ]
+  ],
+  "q": [
+   [
+    "How many years of life did stopping at age 50 regain?",
+    "About 6 years (3 at age 60, 9 at 40, 10 at 30)."
+   ],
+   [
+    "What design gives this finding its strength despite the lack of a trial?",
+    "A 50-year prospective cohort with a very large, graded, replicated effect."
+   ]
+  ],
+  "pr": {
+   "q": "On average, how much life does lifelong cigarette smoking cost?",
+   "o": [
+    "About 1 year",
+    "About 4 years",
+    "About 10 years",
+    "About 20 years"
+   ],
+   "k": 2,
+   "ord": true,
+   "x": "About ten years, and stopping, even in middle age, recovers most of that."
+  }
+ },
+ {
+  "id": "e-cigarettes-cessation",
+  "a": "body",
+  "s": "Alcohol and substances",
+  "t": "E-cigarettes to stop smoking",
+  "c": "Nicotine e-cigarettes help more smokers quit for at least six months than nicotine patches or gum do.",
+  "f": "The Cochrane living systematic review found high-certainty evidence that nicotine e-cigarettes beat nicotine replacement therapy. Per 100 people trying to quit, about 8 to 11 succeed with nicotine e-cigarettes, against about 6 with nicotine replacement, 6 with nicotine-free e-cigarettes and 4 with behavioural support only or none. Nicotine versus nicotine-free devices: RR 1.46 (95% CI 1.09 to 1.96). The review found no evidence of increased serious harm from using them to quit; its authors say longer-term studies are still needed.",
+  "g": "A",
+  "gw": "Many RCTs, a continuously updated Cochrane review, and a high GRADE rating for the main comparison. Long-term safety evidence is thin.",
+  "e": "Modest in absolute terms: about 2 to 5 more quitters per 100 than with patches or gum. Most attempts still fail.",
+  "n": "It does not show that vaping is harmless, or that it is advisable for people who do not smoke. Long-term effects are unknown.",
+  "m": [
+   "\"Vaping is as bad as smoking\" and \"vaping is safe\". Neither matches the evidence."
+  ],
+  "u": "For a smoker who has failed with other aids, switching completely to a regulated nicotine e-cigarette is a supported route.",
+  "src": [
+   [
+    "Lindson N, Butler AR, McRobbie H, et al.",
+    2024,
+    "Electronic cigarettes for smoking cessation",
+    "Cochrane Database of Systematic Reviews, Issue 1, CD010216",
+    "10.1002/14651858.CD010216.pub8"
+   ]
+  ],
+  "q": [
+   [
+    "Per 100 quit attempts, how many succeed with nicotine e-cigarettes versus nicotine replacement?",
+    "About 8 to 11 versus about 6."
+   ],
+   [
+    "What does the review not establish?",
+    "Long-term safety of vaping."
+   ]
+  ],
+  "pr": {
+   "q": "Compared with patches or gum, how many more smokers per 100 quit for six months with nicotine e-cigarettes?",
+   "o": [
+    "None",
+    "About 2 to 5",
+    "About 20",
+    "About 50"
+   ],
+   "k": 1,
+   "ord": true,
+   "x": "About 2 to 5 more per 100: modest, and most attempts still fail."
+  }
+ },
+ {
+  "id": "dementia-risk-factors",
+  "a": "body",
+  "s": "Ageing",
+  "t": "How much dementia is preventable?",
+  "c": "About 45% of dementia cases worldwide are statistically attributable to 14 modifiable risk factors, but that figure is a model-based ceiling, not a demonstrated effect of intervention.",
+  "f": "The 2024 Lancet Commission reviewed the evidence and added high LDL cholesterol and untreated vision loss to its earlier 12 factors: less education, hearing loss, hypertension, smoking, obesity, depression, physical inactivity, diabetes, excessive alcohol, traumatic brain injury, air pollution and social isolation. Population attributable fractions were combined to 45%, with hearing loss and high LDL cholesterol contributing most, at about 7% each.",
+  "g": "C",
+  "gw": "Authoritative synthesis, but the 45% rests on observational associations assumed to be causal and independent. The Commission itself describes the 45% as a theoretical reduction.",
+  "e": "Up to 45% at population level if every factor were eliminated, which cannot happen. For one person no single factor shifts risk by much.",
+  "n": "It does not show that correcting these factors in late life prevents dementia, and it does not apply attributable fractions to individuals.",
+  "m": [
+   "\"Half of dementia is your own fault.\" The calculation is about populations and includes childhood education and air quality.",
+   "Treating each percentage as a proven causal effect. Depression and isolation can be early symptoms."
+  ],
+  "u": "Blood pressure, hearing, LDL cholesterol, smoking and activity are worth managing for many reasons; lower dementia risk is a plausible extra.",
+  "src": [
+   [
+    "Livingston G, Huntley J, Liu KY, et al.",
+    2024,
+    "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission",
+    "The Lancet 404(10452):572-628",
+    "10.1016/S0140-6736(24)01296-0"
+   ]
+  ],
+  "q": [
+   [
+    "What does the 45% figure represent?",
+    "A combined population attributable fraction for 14 risk factors, assuming causality: a theoretical maximum."
+   ],
+   [
+    "Give one reason the figure may overstate preventability.",
+    "Reverse causation: early disease can produce the risk factors (inactivity, depression, isolation)."
+   ]
+  ],
+  "pr": {
+   "q": "What share of dementia cases worldwide is statistically attributable to 14 modifiable risk factors?",
+   "o": [
+    "About 5%",
+    "About 45%",
+    "About 90%"
+   ],
+   "k": 1,
+   "ord": true,
+   "x": "About 45%, a model-based ceiling rather than a demonstrated effect of intervention."
+  }
+ }
 ]

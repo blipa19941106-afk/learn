@@ -1,0 +1,48 @@
+[
+{"id": "people", "t": "Other people", "s": "Connection, strangers, groups and judging others", "area": "people",
+ "lessons": [
+  {"id": "pp-1", "t": "Connection and health",
+   "body": [
+    ["p", "People with stronger social relationships are about 50% more likely to be alive at follow-up than those with weaker ones, an association comparable in size to well-known risk factors."],
+    ["f", "social-relationships-mortality"],
+    ["c", "confounding"],
+    ["p", "Friendships take time to build. One study estimated that moving from acquaintance to casual friend took about 50 hours together, to friend about 90, and to close friend more than 200, with time spent working together counting for less."],
+    ["f", "friendship-hours"],
+    ["key", "Treat friendship like anything else you care about: it needs regular hours."]
+   ],
+   "check": {"q": "Roughly how many hours together did it take to become close friends, by Hall's estimate?", "o": ["About 20", "About 50", "About 90", "More than 200"], "k": 3, "x": "More than 200 hours; about 50 for a casual friend and 90 for a friend."}},
+  {"id": "pp-2", "t": "Strangers are kinder than we expect",
+   "body": [
+    ["p", "Commuters randomly asked to talk with a stranger had a more positive journey than those asked to keep to themselves, while other commuters predicted the opposite. In London, people hesitated to start conversations because they expected others to be uninterested."],
+    ["f", "talking-to-strangers"],
+    ["p", "Going deeper helps rather than hurts. Strangers who discussed personal questions found the conversation less awkward and more connecting than they had expected, and ended happier than after small talk."],
+    ["f", "deep-conversations"],
+    ["p", "Thanks follows the same pattern. People who wrote gratitude letters underestimated how surprised and pleased the recipients would be, and overestimated how awkward they would feel."],
+    ["f", "gratitude-letters"],
+    ["key", "Our forecasts of other people's interest in us are too pessimistic, and they keep us quiet."]
+   ],
+   "check": {"q": "What did people who wrote gratitude letters underestimate?", "o": ["How awkward recipients would feel", "How positive and surprised recipients would feel", "How long the letter would take", "Nothing: their predictions were accurate"], "k": 1, "x": "They underestimated recipients' surprise and positive feelings, and overestimated their awkwardness."}},
+  {"id": "pp-3", "t": "Groups and authority",
+   "body": [
+    ["p", "Most people will follow an experimenter's instructions to give what they believe are painful electric shocks to a stranger, and this held in a replication half a century later."],
+    ["f", "milgram-obedience"],
+    ["p", "The Stanford prison experiment, often cited alongside it, does not show that ordinary people spontaneously become cruel when given power: the guards were coached, and the data were collected and reported selectively."],
+    ["f", "stanford-prison-experiment"],
+    ["p", "The bystander effect also looks different in real life. In real public conflicts someone almost always stepped in, and more bystanders made help more likely, not less."],
+    ["f", "bystander-intervention"],
+    ["key", "Situations shape behaviour powerfully, but the most famous demonstrations are not equally sound."]
+   ],
+   "check": {"q": "In real public conflicts, how often did at least one bystander intervene?", "o": ["About 1 in 10", "About half", "About 9 in 10", "Almost never when many were present"], "k": 2, "x": "About 9 in 10 incidents, and more bystanders made help more likely."}},
+  {"id": "pp-4", "t": "Reading people",
+   "body": [
+    ["p", "Across studies with 24,483 judges, people correctly told lies from truths 54% of the time, barely above the 50% expected by chance."],
+    ["f", "lie-detection"],
+    ["p", "Confidence can be a better signal than its reputation suggests, under the right conditions. An eyewitness's confidence at the first, properly conducted identification is a strong indicator of accuracy; confidence expressed later, or after a flawed procedure, is not."],
+    ["f", "eyewitness-confidence"],
+    ["p", "Predicting how people will perform is harder than it looks. Selection methods predict job performance less well than the classic figures claimed, and structured interviews now rank above cognitive ability tests."],
+    ["f", "hiring-validity"],
+    ["key", "Be humble about judging people from a conversation, and trust first, careful judgements over later, confident ones."]
+   ],
+   "check": {"q": "When is an eyewitness's confidence a good guide to accuracy?", "o": ["Always", "At the first, properly conducted identification", "At trial, after preparation", "Never"], "k": 1, "x": "Initial confidence under good procedures is strongly related to accuracy; later confidence is not."}}
+ ]}
+]

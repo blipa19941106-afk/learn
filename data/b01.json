@@ -1,300 +1,393 @@
 [
-{
-"id": "sleep-duration-mortality",
-"a": "body",
-"s": "Sleep",
-"t": "Sleep duration and risk of death",
-"c": "People who habitually sleep short or long hours die somewhat earlier than those sleeping about 7 hours, but the long-sleep link is probably a marker of illness, not a cause.",
-"f": "A meta-analysis pooled 16 prospective studies (27 cohorts, 1,382,999 people, 112,566 deaths, follow-up 4 to 25 years). Sleep was self-reported once at baseline. Short sleepers had a 12% higher relative risk of death (RR 1.12, 95% CI 1.06 to 1.18). Long sleepers also had raised risk, which the authors interpret mainly as a sign of underlying disease.",
-"g": "B",
-"gw": "Very large and consistent, but observational, with self-reported sleep measured once and heterogeneity between studies. Confounding by illness, depression and shift work cannot be removed.",
-"e": "Small. RR 1.12 means that if 100 comparable 7-hour sleepers die over a follow-up period, about 112 short sleepers do. For an individual this is a minor shift in risk.",
-"n": "It does not show that sleeping more would extend your life, and it does not identify an optimal number of hours for a given person.",
-"m": [
-"Reading the U-shape as proof that long sleep is harmful. Sick people sleep longer.",
-"Treating a 12% relative increase as a large personal risk."
-],
-"u": "Treat persistent short sleep as a modest, plausible risk factor worth fixing. Treat a new need for long sleep as a reason to check health, not as a habit to cut.",
-"src": [
-[
-"Cappuccio FP, D'Elia L, Strazzullo P, Miller MA",
-2010,
-"Sleep duration and all-cause mortality: a systematic review and meta-analysis of prospective studies",
-"Sleep 33(5):585-592",
-"10.1093/sleep/33.5.585"
-]
-],
-"q": [
-[
-"What was the pooled relative risk of death for short sleepers, and what kind of studies produced it?",
-"RR 1.12 (95% CI 1.06 to 1.18), from prospective observational cohorts with self-reported sleep."
-],
-[
-"Why is the long-sleep association usually not read as causal?",
-"Long sleep is often a consequence of underlying illness, so the association reflects reverse causation and confounding."
-]
-]
-},
-{
-"id": "sleep-deprivation-cognition",
-"a": "body",
-"s": "Sleep",
-"t": "One night without sleep: what it does to thinking",
-"c": "Short-term total sleep deprivation impairs sustained attention strongly and complex reasoning much less.",
-"f": "A meta-analysis of 70 articles (147 cognitive tests) on under 48 hours of total sleep deprivation. Effects ranged from small and non-significant for reasoning accuracy (g = -0.125, CI -0.27 to 0.02) to large for lapses in simple attention (g = -0.776, CI -0.96 to -0.60). Time awake was the only significant moderator.",
-"g": "A",
-"gw": "Many controlled laboratory experiments with a consistent pattern across domains.",
-"e": "Large for vigilance (g about -0.78), near zero for reasoning accuracy. The damage is concentrated in staying on task, which is what matters for driving and monitoring work.",
-"n": "It covers acute total deprivation in the laboratory, not chronic mild restriction, and laboratory tasks are not real-world performance.",
-"m": [
-"\"I can still think clearly, so I am fine.\" Reasoning survives while attention lapses multiply.",
-"Generalising these effect sizes to losing one hour of sleep."
-],
-"u": "After a night without sleep, avoid tasks where a few seconds of inattention is costly, above all driving. Do not use your sense of reasoning ability as the test.",
-"es": {
-"k": "g",
-"v": 0.776
-},
-"src": [
-[
-"Lim J, Dinges DF",
-2010,
-"A meta-analysis of the impact of short-term sleep deprivation on cognitive variables",
-"Psychological Bulletin 136(3):375-389",
-"10.1037/a0018883"
-]
-],
-"q": [
-[
-"Which cognitive domain is hit hardest by acute sleep deprivation, and how large is the effect?",
-"Lapses in simple (sustained) attention, g about -0.78, a large effect."
-],
-[
-"What happened to reasoning accuracy?",
-"A small, statistically non-significant decline (g about -0.13)."
-]
-]
-},
-{
-"id": "cbt-insomnia",
-"a": "body",
-"s": "Sleep",
-"t": "CBT for chronic insomnia",
-"c": "Cognitive behavioural therapy for insomnia (CBT-I) produces clinically meaningful, lasting improvements in chronic insomnia without drugs.",
-"f": "A meta-analysis of 20 RCTs (1,162 adults, mean age 56) of face-to-face multicomponent CBT-I against inactive controls. After treatment, sleep onset latency improved by 19 minutes, wake after sleep onset by 26 minutes and sleep efficiency by 9.9 percentage points. Total sleep time rose by a non-significant 7.6 minutes. Gains appeared to persist; no adverse outcomes were reported.",
-"g": "A",
-"gw": "Many RCTs with consistent results. Limits: participants cannot be blinded, outcomes come from sleep diaries, and trials with comorbid insomnia were excluded from this review.",
-"e": "Moderate and practically relevant: about 20 minutes faster to fall asleep and 26 fewer minutes awake at night. Sleep becomes more consolidated, not much longer.",
-"n": "It does not show that CBT-I lengthens sleep, and this review does not cover insomnia that accompanies another medical or psychiatric disorder.",
-"m": [
-"Equating CBT-I with sleep hygiene tips. The active parts are sleep restriction and stimulus control.",
-"Expecting more total hours of sleep."
-],
-"u": "For insomnia lasting months, structured CBT-I is the first thing to try before long-term sleeping pills. A GP or sleep clinic can refer.",
-"p": "Persistent insomnia, especially with low mood, loud snoring or breathing pauses, deserves a medical assessment.",
-"src": [
-[
-"Trauer JM, Qian MY, Doyle JS, Rajaratnam SMW, Cunnington D",
-2015,
-"Cognitive behavioral therapy for chronic insomnia: a systematic review and meta-analysis",
-"Annals of Internal Medicine 163(3):191-204",
-"10.7326/M14-2841"
-]
-],
-"q": [
-[
-"Which sleep measures improve most with CBT-I, and which barely changes?",
-"Sleep onset latency (about 19 min) and wake after sleep onset (about 26 min) improve; total sleep time barely changes (about 8 min, not significant)."
-],
-[
-"Name one limit of the trial evidence.",
-"No blinding and diary-based outcomes; comorbid insomnia was excluded."
-]
-]
-},
-{
-"id": "sleep-improves-mental-health",
-"a": "body",
-"s": "Sleep",
-"t": "Improving sleep improves mental health",
-"c": "Interventions that successfully improve sleep also reduce depression, anxiety and rumination, which supports a causal role of sleep in mental health.",
-"f": "A meta-analysis of 65 RCTs (72 interventions, 8,608 participants) restricted to trials in which sleep actually improved. Effects: composite mental health g = -0.53, depression g = -0.63, anxiety g = -0.51, rumination g = -0.49, with smaller effects on stress and psychotic symptoms (g = -0.26). Larger sleep gains went with larger mental-health gains.",
-"g": "B",
-"gw": "Randomised evidence and a dose-response pattern, but the review selected trials where sleep improved, most interventions were CBT-I (which may act through other routes), and outcomes are self-reported without blinding.",
-"e": "Medium. g = -0.63 for depression: about 74% of treated participants score below the control-group average on depressive symptoms.",
-"n": "It does not show that sleep is the main cause of any mental disorder, or that sleep treatment can replace treatment of the disorder itself.",
-"m": [
-"\"Fix sleep and depression is cured.\" The effect is a medium reduction in symptoms.",
-"Ignoring that CBT-I also contains general therapeutic elements."
-],
-"u": "If low mood or anxiety comes with poor sleep, treating the sleep problem directly is a reasonable and evidence-based part of the plan.",
-"p": "Depression or anxiety that impairs daily life needs assessment by a clinician; sleep work is an addition, not a substitute.",
-"es": {
-"k": "g",
-"v": 0.63
-},
-"src": [
-[
-"Scott AJ, Webb TL, Martyn-St James M, Rowse G, Weich S",
-2021,
-"Improving sleep quality leads to better mental health: a meta-analysis of randomised controlled trials",
-"Sleep Medicine Reviews 60:101556",
-"10.1016/j.smrv.2021.101556"
-]
-],
-"q": [
-[
-"Why does this meta-analysis support causation better than cohort studies do?",
-"It uses randomised trials that manipulated sleep, and found a dose-response relation between sleep gains and mental-health gains."
-],
-[
-"What selection choice limits the conclusion?",
-"Only trials in which the intervention actually improved sleep were included."
-]
-]
-},
-{
-"id": "caffeine-sleep",
-"a": "body",
-"s": "Sleep",
-"t": "Caffeine and the following night",
-"c": "Caffeine taken later in the day measurably shortens and lightens that night's sleep.",
-"f": "A meta-analysis of 24 experimental studies. Caffeine reduced total sleep time by 45 minutes and sleep efficiency by 7%, lengthened sleep onset by 9 minutes and wake after sleep onset by 12 minutes, and reduced deep sleep. From the dose-timing model, a cup of coffee (107 mg) should be taken at least 8.8 hours before bed to avoid a reduction in total sleep time.",
-"g": "B",
-"gw": "Controlled experiments, but small samples, often high doses and young healthy volunteers; the cut-off times are model estimates, not directly tested thresholds.",
-"e": "Moderate on average: about three quarters of an hour less sleep. The effect shrinks by roughly 3 minutes for each extra hour between caffeine and bed.",
-"n": "It does not show the effect for habitual consumers at their usual dose, and individual sensitivity varies widely.",
-"m": [
-"\"I fall asleep fine after coffee, so it does not affect me.\" Sleep depth and duration can fall without trouble falling asleep.",
-"Treating 8.8 hours as a precise personal rule."
-],
-"u": "If sleep is poor, the cheapest experiment is to stop caffeine after late morning for two weeks and compare.",
-"src": [
-[
-"Gardiner C, Weakley J, Burke LM, Roach GD, Sargent C, Maniar N, Townshend A, Halson SL",
-2023,
-"The effect of caffeine on subsequent sleep: a systematic review and meta-analysis",
-"Sleep Medicine Reviews 69:101764",
-"10.1016/j.smrv.2023.101764"
-]
-],
-"q": [
-[
-"By how much did caffeine reduce total sleep time on average?",
-"About 45 minutes."
-],
-[
-"Why should the 8.8-hour cut-off be treated as approximate?",
-"It is derived from a dose-timing regression across small experiments, and people differ in caffeine sensitivity."
-]
-]
-},
-{
-"id": "melatonin",
-"a": "body",
-"s": "Sleep",
-"t": "Melatonin for insomnia: a small effect",
-"c": "Melatonin helps people with primary sleep disorders fall asleep only a few minutes faster than placebo.",
-"f": "A meta-analysis of 19 placebo-controlled RCTs (1,683 participants). Melatonin reduced sleep latency by 7.06 minutes (95% CI 4.37 to 9.75), increased total sleep time by 8.25 minutes (CI 1.74 to 14.75) and improved rated sleep quality slightly (SMD 0.22). Effects did not fade with continued use.",
-"g": "A",
-"gw": "Placebo-controlled trials with a consistent, precisely estimated result. The estimate is solid; it is just small.",
-"e": "Small: 7 minutes faster to sleep, 8 minutes more sleep. Smaller than CBT-I and than prescription hypnotics.",
-"n": "The review covers primary sleep disorders only. It does not address jet lag or shift work.",
-"m": [
-"Treating melatonin as a strong sleeping pill.",
-"Assuming a higher dose must work better for ordinary insomnia."
-],
-"u": "Expect little from melatonin for ordinary insomnia: the benefit is real but a matter of minutes.",
-"src": [
-[
-"Ferracioli-Oda E, Qawasmi A, Bloch MH",
-2013,
-"Meta-analysis: melatonin for the treatment of primary sleep disorders",
-"PLoS ONE 8(5):e63773",
-"10.1371/journal.pone.0063773"
-]
-],
-"q": [
-[
-"How many minutes faster did people fall asleep with melatonin than with placebo?",
-"About 7 minutes (95% CI 4.4 to 9.8)."
-],
-[
-"Is this a weak evidence base or a weak effect?",
-"A weak effect: the evidence is placebo-controlled and consistent, the benefit is small."
-]
-]
-},
-{
-"id": "activity-mortality-dose",
-"a": "body",
-"s": "Exercise",
-"t": "Physical activity and mortality: the dose-response curve",
-"c": "Most of the mortality benefit of physical activity comes from moving out of inactivity; returns flatten at about 3 to 5 times the recommended minimum, and very high volumes show no excess risk.",
-"f": "Pooled data from 6 cohorts (661,137 adults, median follow-up 14.2 years). Compared with no leisure-time activity, people doing less than the recommended minimum already had 20% lower mortality. Benefit levelled off around 3 to 5 times the minimum, and there was no excess risk at 10 or more times the minimum.",
-"g": "B",
-"gw": "Very large with a clear, replicated dose-response, but observational and self-reported. Healthier people exercise more, so part of the association is confounding and reverse causation.",
-"e": "Large for an exposure association: about 20% lower mortality even below guideline levels. The steepest part of the curve is at the bottom.",
-"n": "It does not prove that starting to exercise produces the full difference seen between active and inactive people.",
-"m": [
-"\"If I cannot do 150 minutes a week it is pointless.\" The first minutes carry the largest association.",
-"\"Too much endurance exercise is dangerous.\" No excess mortality appeared at 10 times the minimum."
-],
-"u": "If you are inactive, a small regular amount is the highest-value change. If you are already active, more brings diminishing returns for longevity.",
-"src": [
-[
-"Arem H, Moore SC, Patel A, et al.",
-2015,
-"Leisure time physical activity and mortality: a detailed pooled analysis of the dose-response relationship",
-"JAMA Internal Medicine 175(6):959-967",
-"10.1001/jamainternmed.2015.0533"
-]
-],
-"q": [
-[
-"Where on the activity scale is the mortality curve steepest?",
-"At the bottom: going from none to some activity (about 20% lower mortality even below the recommended minimum)."
-],
-[
-"What did the study find at 10 times the recommended minimum?",
-"No excess mortality risk."
-]
-]
-},
-{
-"id": "steps-mortality",
-"a": "body",
-"s": "Exercise",
-"t": "Daily steps: where the benefit levels off",
-"c": "More daily steps go with lower mortality up to about 6,000 to 8,000 steps for people over 60 and 8,000 to 10,000 for younger adults; 10,000 is not a threshold.",
-"f": "A meta-analysis of 15 cohorts with device-measured steps (47,471 adults, 3,013 deaths, median follow-up 7.1 years). Against the lowest quartile (median 3,553 steps), hazard ratios were 0.60, 0.55 and 0.47 for the higher quartiles (medians 5,801, 7,842 and 10,901). Stepping rate added nothing once volume was accounted for.",
-"g": "B",
-"gw": "Device-measured exposure and harmonised analysis are strengths. Still observational: frail people walk less, so reverse causation inflates the estimate.",
-"e": "Large association: about 40% lower mortality in the second quartile than the first. The gain per extra step falls sharply after 6,000 to 10,000 depending on age.",
-"n": "It does not show that adding steps causes the full reduction, and it says nothing about fitness or strength.",
-"m": [
-"Treating 10,000 as a scientific target. The paper notes there was little evidence behind it.",
-"Assuming pace matters more than total volume."
-],
-"u": "If you walk under 4,000 steps a day, adding 2,000 is where the association is strongest.",
-"src": [
-[
-"Paluch AE, Bajpai S, Bassett DR, et al.",
-2022,
-"Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
-"Lancet Public Health 7(3):e219-e228",
-"10.1016/S2468-2667(21)00302-9"
-]
-],
-"q": [
-[
-"At roughly what step counts does the mortality curve flatten for older and for younger adults?",
-"About 6,000 to 8,000 for those 60 and over; 8,000 to 10,000 for those under 60."
-],
-[
-"Why might the hazard ratios overstate the causal effect of walking?",
-"Reverse causation: people in poor health walk less and die sooner."
-]
-]
-}
+ {
+  "id": "sleep-duration-mortality",
+  "a": "body",
+  "s": "Sleep",
+  "t": "Sleep duration and risk of death",
+  "c": "People who habitually sleep short or long hours die somewhat earlier than those sleeping about 7 hours, but the long-sleep link is probably a marker of illness, not a cause.",
+  "f": "A meta-analysis pooled 16 prospective studies (27 cohorts, 1,382,999 people, 112,566 deaths, follow-up 4 to 25 years). Sleep was self-reported once at baseline. Short sleepers had a 12% higher relative risk of death (RR 1.12, 95% CI 1.06 to 1.18). Long sleepers also had raised risk, which the authors interpret mainly as a sign of underlying disease.",
+  "g": "B",
+  "gw": "Very large and consistent, but observational, with self-reported sleep measured once and heterogeneity between studies. Confounding by illness, depression and shift work cannot be removed.",
+  "e": "Small. RR 1.12 means that if 100 comparable 7-hour sleepers die over a follow-up period, about 112 short sleepers do. For an individual this is a minor shift in risk.",
+  "n": "It does not show that sleeping more would extend your life, and it does not identify an optimal number of hours for a given person.",
+  "m": [
+   "Reading the U-shape as proof that long sleep is harmful. Sick people sleep longer.",
+   "Treating a 12% relative increase as a large personal risk."
+  ],
+  "u": "Treat persistent short sleep as a modest, plausible risk factor worth fixing. Treat a new need for long sleep as a reason to check health, not as a habit to cut.",
+  "src": [
+   [
+    "Cappuccio FP, D'Elia L, Strazzullo P, Miller MA",
+    2010,
+    "Sleep duration and all-cause mortality: a systematic review and meta-analysis of prospective studies",
+    "Sleep 33(5):585-592",
+    "10.1093/sleep/33.5.585"
+   ]
+  ],
+  "q": [
+   [
+    "What was the pooled relative risk of death for short sleepers, and what kind of studies produced it?",
+    "RR 1.12 (95% CI 1.06 to 1.18), from prospective observational cohorts with self-reported sleep."
+   ],
+   [
+    "Why is the long-sleep association usually not read as causal?",
+    "Long sleep is often a consequence of underlying illness, so the association reflects reverse causation and confounding."
+   ]
+  ],
+  "pr": {
+   "q": "Compared with people who sleep about 7 hours, how much higher is the risk of death for habitual short sleepers?",
+   "o": [
+    "No higher",
+    "About 12% higher",
+    "About 50% higher",
+    "About twice as high"
+   ],
+   "k": 1,
+   "ord": true,
+   "x": "RR 1.12: where 100 comparable 7-hour sleepers die, about 112 short sleepers do."
+  }
+ },
+ {
+  "id": "sleep-deprivation-cognition",
+  "a": "body",
+  "s": "Sleep",
+  "t": "One night without sleep: what it does to thinking",
+  "c": "Short-term total sleep deprivation impairs sustained attention strongly and complex reasoning much less.",
+  "f": "A meta-analysis of 70 articles (147 cognitive tests) on under 48 hours of total sleep deprivation. Effects ranged from small and non-significant for reasoning accuracy (g = -0.125, CI -0.27 to 0.02) to large for lapses in simple attention (g = -0.776, CI -0.96 to -0.60). Time awake was the only significant moderator.",
+  "g": "A",
+  "gw": "Many controlled laboratory experiments with a consistent pattern across domains.",
+  "e": "Large for vigilance (g about -0.78), near zero for reasoning accuracy. The damage is concentrated in staying on task, which is what matters for driving and monitoring work.",
+  "n": "It covers acute total deprivation in the laboratory, not chronic mild restriction, and laboratory tasks are not real-world performance.",
+  "m": [
+   "\"I can still think clearly, so I am fine.\" Reasoning survives while attention lapses multiply.",
+   "Generalising these effect sizes to losing one hour of sleep."
+  ],
+  "u": "After a night without sleep, avoid tasks where a few seconds of inattention is costly, above all driving. Do not use your sense of reasoning ability as the test.",
+  "es": {
+   "k": "g",
+   "v": 0.776
+  },
+  "src": [
+   [
+    "Lim J, Dinges DF",
+    2010,
+    "A meta-analysis of the impact of short-term sleep deprivation on cognitive variables",
+    "Psychological Bulletin 136(3):375-389",
+    "10.1037/a0018883"
+   ]
+  ],
+  "q": [
+   [
+    "Which cognitive domain is hit hardest by acute sleep deprivation, and how large is the effect?",
+    "Lapses in simple (sustained) attention, g about -0.78, a large effect."
+   ],
+   [
+    "What happened to reasoning accuracy?",
+    "A small, statistically non-significant decline (g about -0.13)."
+   ]
+  ],
+  "pr": {
+   "q": "After a night without sleep, which kind of thinking suffers most?",
+   "o": [
+    "Sustained attention",
+    "Complex reasoning",
+    "Both equally",
+    "Neither"
+   ],
+   "k": 0,
+   "ord": false,
+   "x": "Vigilance drops sharply (g about -0.78); reasoning accuracy barely changes."
+  }
+ },
+ {
+  "id": "cbt-insomnia",
+  "a": "body",
+  "s": "Sleep",
+  "t": "CBT for chronic insomnia",
+  "c": "Cognitive behavioural therapy for insomnia (CBT-I) produces clinically meaningful, lasting improvements in chronic insomnia without drugs.",
+  "f": "A meta-analysis of 20 RCTs (1,162 adults, mean age 56) of face-to-face multicomponent CBT-I against inactive controls. After treatment, sleep onset latency improved by 19 minutes, wake after sleep onset by 26 minutes and sleep efficiency by 9.9 percentage points. Total sleep time rose by a non-significant 7.6 minutes. Gains appeared to persist; no adverse outcomes were reported.",
+  "g": "A",
+  "gw": "Many RCTs with consistent results. Limits: participants cannot be blinded, outcomes come from sleep diaries, and trials with comorbid insomnia were excluded from this review.",
+  "e": "Moderate and practically relevant: about 20 minutes faster to fall asleep and 26 fewer minutes awake at night. Sleep becomes more consolidated, not much longer.",
+  "n": "It does not show that CBT-I lengthens sleep, and this review does not cover insomnia that accompanies another medical or psychiatric disorder.",
+  "m": [
+   "Equating CBT-I with sleep hygiene tips. The active parts are sleep restriction and stimulus control.",
+   "Expecting more total hours of sleep."
+  ],
+  "u": "For insomnia lasting months, structured CBT-I is the first thing to try before long-term sleeping pills. A GP or sleep clinic can refer.",
+  "p": "Persistent insomnia, especially with low mood, loud snoring or breathing pauses, deserves a medical assessment.",
+  "src": [
+   [
+    "Trauer JM, Qian MY, Doyle JS, Rajaratnam SMW, Cunnington D",
+    2015,
+    "Cognitive behavioral therapy for chronic insomnia: a systematic review and meta-analysis",
+    "Annals of Internal Medicine 163(3):191-204",
+    "10.7326/M14-2841"
+   ]
+  ],
+  "q": [
+   [
+    "Which sleep measures improve most with CBT-I, and which barely changes?",
+    "Sleep onset latency (about 19 min) and wake after sleep onset (about 26 min) improve; total sleep time barely changes (about 8 min, not significant)."
+   ],
+   [
+    "Name one limit of the trial evidence.",
+    "No blinding and diary-based outcomes; comorbid insomnia was excluded."
+   ]
+  ],
+  "pr": {
+   "q": "After CBT for chronic insomnia, how much faster do people fall asleep on average?",
+   "o": [
+    "About 2 minutes",
+    "About 20 minutes",
+    "About an hour",
+    "About two hours"
+   ],
+   "k": 1,
+   "ord": true,
+   "x": "About 20 minutes faster, with 26 fewer minutes awake at night."
+  }
+ },
+ {
+  "id": "sleep-improves-mental-health",
+  "a": "body",
+  "s": "Sleep",
+  "t": "Improving sleep improves mental health",
+  "c": "Interventions that successfully improve sleep also reduce depression, anxiety and rumination, which supports a causal role of sleep in mental health.",
+  "f": "A meta-analysis of 65 RCTs (72 interventions, 8,608 participants) restricted to trials in which sleep actually improved. Effects: composite mental health g = -0.53, depression g = -0.63, anxiety g = -0.51, rumination g = -0.49, with smaller effects on stress and psychotic symptoms (g = -0.26). Larger sleep gains went with larger mental-health gains.",
+  "g": "B",
+  "gw": "Randomised evidence and a dose-response pattern, but the review selected trials where sleep improved, most interventions were CBT-I (which may act through other routes), and outcomes are self-reported without blinding.",
+  "e": "Medium. g = -0.63 for depression: about 74% of treated participants score below the control-group average on depressive symptoms.",
+  "n": "It does not show that sleep is the main cause of any mental disorder, or that sleep treatment can replace treatment of the disorder itself.",
+  "m": [
+   "\"Fix sleep and depression is cured.\" The effect is a medium reduction in symptoms.",
+   "Ignoring that CBT-I also contains general therapeutic elements."
+  ],
+  "u": "If low mood or anxiety comes with poor sleep, treating the sleep problem directly is a reasonable and evidence-based part of the plan.",
+  "p": "Depression or anxiety that impairs daily life needs assessment by a clinician; sleep work is an addition, not a substitute.",
+  "es": {
+   "k": "g",
+   "v": 0.63
+  },
+  "src": [
+   [
+    "Scott AJ, Webb TL, Martyn-St James M, Rowse G, Weich S",
+    2021,
+    "Improving sleep quality leads to better mental health: a meta-analysis of randomised controlled trials",
+    "Sleep Medicine Reviews 60:101556",
+    "10.1016/j.smrv.2021.101556"
+   ]
+  ],
+  "q": [
+   [
+    "Why does this meta-analysis support causation better than cohort studies do?",
+    "It uses randomised trials that manipulated sleep, and found a dose-response relation between sleep gains and mental-health gains."
+   ],
+   [
+    "What selection choice limits the conclusion?",
+    "Only trials in which the intervention actually improved sleep were included."
+   ]
+  ],
+  "pr": {
+   "q": "When interventions improve sleep, what happens to depression?",
+   "o": [
+    "Nothing",
+    "It improves moderately (g about 0.6)",
+    "It disappears"
+   ],
+   "k": 1,
+   "ord": true,
+   "x": "g = -0.63 for depression: about 74% of treated participants score below the control average."
+  }
+ },
+ {
+  "id": "caffeine-sleep",
+  "a": "body",
+  "s": "Sleep",
+  "t": "Caffeine and the following night",
+  "c": "Caffeine taken later in the day measurably shortens and lightens that night's sleep.",
+  "f": "A meta-analysis of 24 experimental studies. Caffeine reduced total sleep time by 45 minutes and sleep efficiency by 7%, lengthened sleep onset by 9 minutes and wake after sleep onset by 12 minutes, and reduced deep sleep. From the dose-timing model, a cup of coffee (107 mg) should be taken at least 8.8 hours before bed to avoid a reduction in total sleep time.",
+  "g": "B",
+  "gw": "Controlled experiments, but small samples, often high doses and young healthy volunteers; the cut-off times are model estimates, not directly tested thresholds.",
+  "e": "Moderate on average: about three quarters of an hour less sleep. The effect shrinks by roughly 3 minutes for each extra hour between caffeine and bed.",
+  "n": "It does not show the effect for habitual consumers at their usual dose, and individual sensitivity varies widely.",
+  "m": [
+   "\"I fall asleep fine after coffee, so it does not affect me.\" Sleep depth and duration can fall without trouble falling asleep.",
+   "Treating 8.8 hours as a precise personal rule."
+  ],
+  "u": "If sleep is poor, the cheapest experiment is to stop caffeine after late morning for two weeks and compare.",
+  "src": [
+   [
+    "Gardiner C, Weakley J, Burke LM, Roach GD, Sargent C, Maniar N, Townshend A, Halson SL",
+    2023,
+    "The effect of caffeine on subsequent sleep: a systematic review and meta-analysis",
+    "Sleep Medicine Reviews 69:101764",
+    "10.1016/j.smrv.2023.101764"
+   ]
+  ],
+  "q": [
+   [
+    "By how much did caffeine reduce total sleep time on average?",
+    "About 45 minutes."
+   ],
+   [
+    "Why should the 8.8-hour cut-off be treated as approximate?",
+    "It is derived from a dose-timing regression across small experiments, and people differ in caffeine sensitivity."
+   ]
+  ],
+  "pr": {
+   "q": "On average, how much sleep does caffeine taken later in the day cost that night?",
+   "o": [
+    "About 5 minutes",
+    "About 45 minutes",
+    "About 2 hours",
+    "About 4 hours"
+   ],
+   "k": 1,
+   "ord": true,
+   "x": "About three quarters of an hour, shrinking by roughly 3 minutes for each extra hour between caffeine and bed."
+  }
+ },
+ {
+  "id": "melatonin",
+  "a": "body",
+  "s": "Sleep",
+  "t": "Melatonin for insomnia: a small effect",
+  "c": "Melatonin helps people with primary sleep disorders fall asleep only a few minutes faster than placebo.",
+  "f": "A meta-analysis of 19 placebo-controlled RCTs (1,683 participants). Melatonin reduced sleep latency by 7.06 minutes (95% CI 4.37 to 9.75), increased total sleep time by 8.25 minutes (CI 1.74 to 14.75) and improved rated sleep quality slightly (SMD 0.22). Effects did not fade with continued use.",
+  "g": "A",
+  "gw": "Placebo-controlled trials with a consistent, precisely estimated result. The estimate is solid; it is just small.",
+  "e": "Small: 7 minutes faster to sleep, 8 minutes more sleep. Smaller than CBT-I and than prescription hypnotics.",
+  "n": "The review covers primary sleep disorders only. It does not address jet lag or shift work.",
+  "m": [
+   "Treating melatonin as a strong sleeping pill.",
+   "Assuming a higher dose must work better for ordinary insomnia."
+  ],
+  "u": "Expect little from melatonin for ordinary insomnia: the benefit is real but a matter of minutes.",
+  "src": [
+   [
+    "Ferracioli-Oda E, Qawasmi A, Bloch MH",
+    2013,
+    "Meta-analysis: melatonin for the treatment of primary sleep disorders",
+    "PLoS ONE 8(5):e63773",
+    "10.1371/journal.pone.0063773"
+   ]
+  ],
+  "q": [
+   [
+    "How many minutes faster did people fall asleep with melatonin than with placebo?",
+    "About 7 minutes (95% CI 4.4 to 9.8)."
+   ],
+   [
+    "Is this a weak evidence base or a weak effect?",
+    "A weak effect: the evidence is placebo-controlled and consistent, the benefit is small."
+   ]
+  ],
+  "pr": {
+   "q": "Compared with placebo, how much faster does melatonin help people with sleep disorders fall asleep?",
+   "o": [
+    "About 7 minutes",
+    "About 30 minutes",
+    "About an hour"
+   ],
+   "k": 0,
+   "ord": true,
+   "x": "About 7 minutes faster, with 8 minutes more sleep."
+  }
+ },
+ {
+  "id": "activity-mortality-dose",
+  "a": "body",
+  "s": "Exercise",
+  "t": "Physical activity and mortality: the dose-response curve",
+  "c": "Most of the mortality benefit of physical activity comes from moving out of inactivity; returns flatten at about 3 to 5 times the recommended minimum, and very high volumes show no excess risk.",
+  "f": "Pooled data from 6 cohorts (661,137 adults, median follow-up 14.2 years). Compared with no leisure-time activity, people doing less than the recommended minimum already had 20% lower mortality. Benefit levelled off around 3 to 5 times the minimum, and there was no excess risk at 10 or more times the minimum.",
+  "g": "B",
+  "gw": "Very large with a clear, replicated dose-response, but observational and self-reported. Healthier people exercise more, so part of the association is confounding and reverse causation.",
+  "e": "Large for an exposure association: about 20% lower mortality even below guideline levels. The steepest part of the curve is at the bottom.",
+  "n": "It does not prove that starting to exercise produces the full difference seen between active and inactive people.",
+  "m": [
+   "\"If I cannot do 150 minutes a week it is pointless.\" The first minutes carry the largest association.",
+   "\"Too much endurance exercise is dangerous.\" No excess mortality appeared at 10 times the minimum."
+  ],
+  "u": "If you are inactive, a small regular amount is the highest-value change. If you are already active, more brings diminishing returns for longevity.",
+  "src": [
+   [
+    "Arem H, Moore SC, Patel A, et al.",
+    2015,
+    "Leisure time physical activity and mortality: a detailed pooled analysis of the dose-response relationship",
+    "JAMA Internal Medicine 175(6):959-967",
+    "10.1001/jamainternmed.2015.0533"
+   ]
+  ],
+  "q": [
+   [
+    "Where on the activity scale is the mortality curve steepest?",
+    "At the bottom: going from none to some activity (about 20% lower mortality even below the recommended minimum)."
+   ],
+   [
+    "What did the study find at 10 times the recommended minimum?",
+    "No excess mortality risk."
+   ]
+  ],
+  "pr": {
+   "q": "Where is the mortality benefit of physical activity steepest?",
+   "o": [
+    "Moving out of inactivity",
+    "Going from moderate to high activity",
+    "At very high volumes"
+   ],
+   "k": 0,
+   "ord": false,
+   "x": "At the bottom of the curve: about 20% lower mortality even below guideline levels."
+  }
+ },
+ {
+  "id": "steps-mortality",
+  "a": "body",
+  "s": "Exercise",
+  "t": "Daily steps: where the benefit levels off",
+  "c": "More daily steps go with lower mortality up to about 6,000 to 8,000 steps for people over 60 and 8,000 to 10,000 for younger adults; 10,000 is not a threshold.",
+  "f": "A meta-analysis of 15 cohorts with device-measured steps (47,471 adults, 3,013 deaths, median follow-up 7.1 years). Against the lowest quartile (median 3,553 steps), hazard ratios were 0.60, 0.55 and 0.47 for the higher quartiles (medians 5,801, 7,842 and 10,901). Stepping rate added nothing once volume was accounted for.",
+  "g": "B",
+  "gw": "Device-measured exposure and harmonised analysis are strengths. Still observational: frail people walk less, so reverse causation inflates the estimate.",
+  "e": "Large association: about 40% lower mortality in the second quartile than the first. The gain per extra step falls sharply after 6,000 to 10,000 depending on age.",
+  "n": "It does not show that adding steps causes the full reduction, and it says nothing about fitness or strength.",
+  "m": [
+   "Treating 10,000 as a scientific target. The paper notes there was little evidence behind it.",
+   "Assuming pace matters more than total volume."
+  ],
+  "u": "If you walk under 4,000 steps a day, adding 2,000 is where the association is strongest.",
+  "src": [
+   [
+    "Paluch AE, Bajpai S, Bassett DR, et al.",
+    2022,
+    "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
+    "Lancet Public Health 7(3):e219-e228",
+    "10.1016/S2468-2667(21)00302-9"
+   ]
+  ],
+  "q": [
+   [
+    "At roughly what step counts does the mortality curve flatten for older and for younger adults?",
+    "About 6,000 to 8,000 for those 60 and over; 8,000 to 10,000 for those under 60."
+   ],
+   [
+    "Why might the hazard ratios overstate the causal effect of walking?",
+    "Reverse causation: people in poor health walk less and die sooner."
+   ]
+  ],
+  "pr": {
+   "q": "For adults over 60, at roughly how many daily steps does the mortality benefit level off?",
+   "o": [
+    "About 3,000",
+    "About 6,000 to 8,000",
+    "About 10,000",
+    "Above 15,000"
+   ],
+   "k": 1,
+   "ord": true,
+   "x": "About 6,000 to 8,000 for people over 60, and 8,000 to 10,000 for younger adults."
+  }
+ }
 ]

@@ -1,0 +1,60 @@
+[
+{"id": "change-behaviour", "t": "Changing what you do", "s": "Habits, plans, defaults and rewards, with honest effect sizes", "area": "act",
+ "lessons": [
+  {"id": "cb-1", "t": "Habits take longer than you think",
+   "body": [
+    ["p", "The idea that a habit forms in 21 days has no empirical basis. When 96 volunteers repeated a daily behaviour of their choice in a consistent context, it took a median of 66 days to become automatic, ranging from 18 to 254 days."],
+    ["stat", "66 days", "median time for a new daily behaviour to become automatic"],
+    ["f", "habit-formation"],
+    ["p", "Two details are encouraging. Automaticity grew fastest with the early repetitions, and missing a single opportunity did not materially affect the process."],
+    ["p", "Lapses are where efforts tend to stall. In a megastudy of 61,293 gym members testing 53 programmes, the best performer gave a small reward for coming back after a missed workout, and almost no effects lasted after the four-week programmes ended."],
+    ["f", "megastudy-exercise"],
+    ["key", "Plan the day after a miss, and give a new routine about two months."]
+   ],
+   "check": {"q": "In the habit study, what happened when people missed a single day?", "o": ["They had to start again", "It did not materially affect habit formation", "It sped up automaticity", "Most gave up"], "k": 1, "x": "Missing a single opportunity did not materially affect the process."}},
+  {"id": "cb-2", "t": "Plans and records",
+   "body": [
+    ["p", "Intending to do something and doing it are different. Deciding in advance when, where and how you will act, as in 'if it is seven on a weekday morning, I put on my running shoes', raises the chance of acting beyond the intention alone."],
+    ["f", "implementation-intentions"],
+    ["p", "The published effect is d = 0.65, best treated as an upper estimate. Plans help people act on goals they already hold; they do little when commitment is weak."],
+    ["p", "Records help too. Across 138 randomised studies, interventions that prompted people to monitor their progress improved goal attainment (d = 0.40), especially when progress was recorded physically or reported to others."],
+    ["f", "progress-monitoring"],
+    ["key", "Write an if-then plan for the action, and keep a record of the behaviour you want to change."],
+    ["q", "Pick one goal you already hold. What is its if-then sentence?"]
+   ],
+   "check": {"q": "In the progress-monitoring meta-analysis, what made monitoring more effective?", "o": ["Keeping it private and mental", "Recording it physically or reporting it to others", "Tracking only the final result", "Checking once a month"], "k": 1, "x": "Effects were larger when progress was physically recorded or reported to others."}},
+  {"id": "cb-3", "t": "The power of the default",
+   "body": [
+    ["p", "Whatever happens unless you act is, for most people, what happens. Across 58 studies, pre-selecting an option shifted choices by d = 0.68 on average; with two options, the authors translate that as the default being chosen about 27% more often."],
+    ["f", "defaults"],
+    ["p", "The average hides a wide spread: several studies found no effect and two found the opposite. The wider nudge literature is also inflated by publication bias, and corrected for it the average nudge effect shrinks towards zero."],
+    ["f", "nudges"],
+    ["c", "heterogeneity"],
+    ["p", "Government nudge units, which count every trial they run, give the most sobering figure: an average gain of 1.4 percentage points, about a sixth of the 8.7 points reported in academic journals. Real, cheap and small."],
+    ["f", "nudge-units-at-scale"],
+    ["key", "Set good defaults in your own life, and expect a smaller effect than the headlines promise."]
+   ],
+   "check": {"q": "What was the average effect of nudges run at scale by government units?", "o": ["About zero", "About 1.4 percentage points", "About 9 percentage points", "About 27 percentage points"], "k": 1, "x": "1.4 percentage points, against 8.7 in academic journals."}},
+  {"id": "cb-4", "t": "When rewards help, and when they backfire",
+   "body": [
+    ["p", "Money can work. In the 2025 Cochrane review, financial incentives for stopping smoking raised quit rates at six months or more from about 7 in 100 to 10 in 100, and the effect persisted after the payments stopped."],
+    ["f", "incentives-smoking"],
+    ["p", "Rewards can also drain motivation. In 128 experiments, expected tangible rewards for doing something people already found interesting reduced their later free-choice interest in it. Praise did the opposite."],
+    ["f", "rewards-motivation"],
+    ["p", "The two findings fit together. Stopping smoking is not something people do for enjoyment; reading or playing an instrument may be. Even the researchers who dispute the undermining effect found harm from expected, tangible rewards for interesting tasks, and benefit from rewards for dull ones."],
+    ["key", "Reward what is dull or hard to start; praise, rather than pay, what is already enjoyed."]
+   ],
+   "check": {"q": "Across 128 experiments, what did positive feedback do to intrinsic motivation?", "o": ["Reduced it strongly", "Nothing", "Increased it", "Affected only children"], "k": 2, "x": "Positive feedback increased free-choice behaviour (d = 0.33) and self-reported interest (d = 0.31)."}},
+  {"id": "cb-5", "t": "Recovery is the rule",
+   "body": [
+    ["p", "Addiction is often described as a lifelong condition. Population data tell a different story. In a large US survey, the estimated lifetime probability of remission from dependence was 84% for nicotine, 91% for alcohol, 97% for cannabis and 99% for cocaine."],
+    ["f", "dependence-remission"],
+    ["p", "The catch is time: half of the cases had remitted about 26 years after nicotine dependence began, 14 for alcohol, 6 for cannabis and 5 for cocaine. That is a reason to use what helps, not to wait."],
+    ["p", "For smoking, nicotine e-cigarettes help more people quit than patches or gum, and incentives raise quit rates. For alcohol, programmes that help people engage with Alcoholics Anonymous produce continuous abstinence more often than CBT-type treatments, and do about as well on other outcomes."],
+    ["f", "e-cigarettes-cessation"],
+    ["f", "twelve-step"],
+    ["key", "Most people recover; the question is how to make it happen sooner."]
+   ],
+   "check": {"q": "What is the estimated lifetime chance of remission for people who have been dependent on alcohol?", "o": ["About 25%", "About 50%", "About 90%", "About 99%"], "k": 2, "x": "90.6%, with half of cases remitting about 14 years after dependence began."}}
+ ]}
+]

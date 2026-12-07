@@ -1,0 +1,78 @@
+[
+{"id": "read-a-study", "t": "How to read a study", "s": "Five habits for judging a finding yourself", "area": "evidence",
+ "lessons": [
+  {"id": "rs-1", "t": "How big is it?",
+   "body": [
+    ["p", "The first question to ask about any finding is not whether it is real but how big it is. A result can be statistically reliable and still too small to matter, or large enough to change what you do."],
+    ["p", "Take screens and teenagers. Across very large surveys, digital technology use is associated with lower adolescent well-being. The association is reliable, because the samples are enormous. It is also tiny: at most 0.4% of the variation in well-being."],
+    ["f", "screens-wellbeing"],
+    ["c", "effect-size"],
+    ["h", "Two ways of saying how big"],
+    ["p", "When a study compares averages, the effect is often given as a standardised difference, d or g: the gap between the groups in standard deviations. Retrieval practice has g of about 0.50, which means roughly 69% of people who practise recalling material outperform the average person who re-reads it. Priors shows every d this way, as two curves and as the chance that one person beats another."],
+    ["c", "cohens-d"],
+    ["p", "When a study counts events, such as deaths or successful quit attempts, the effect is usually a ratio. A risk ratio of 1.52 for quitting smoking with financial incentives sounds impressive. In people, it means about 10 in 100 quit instead of 7 in 100."],
+    ["stat", "7 to 10", "smokers in 100 who quit: without incentives, and with them"],
+    ["c", "absolute-risk"],
+    ["key", "Ask for the size of an effect in units you can picture: people out of 100, minutes, kilograms, points on a scale."]
+   ],
+   "check": {"q": "A huge survey finds a highly significant link between a habit and mood that explains 0.3% of the variation in mood. What follows?", "o": ["The habit strongly affects mood", "The link is reliable but very small", "The study must be wrong", "The habit has no relationship with mood"], "k": 1, "x": "Large samples make tiny associations statistically reliable. Significance says the link is unlikely to be chance; the effect size says how much it matters."}},
+  {"id": "rs-2", "t": "Who was compared with whom?",
+   "body": [
+    ["p", "For decades, observational studies suggested that hormone therapy cut women's risk of heart disease by 40 to 50%. When a randomised trial finally tested it, combined hormone therapy increased the risk by 29%."],
+    ["f", "hrt-observational-vs-trial"],
+    ["p", "How can careful studies get the direction wrong? Women who chose hormone therapy differed from those who did not in ways that also affected their hearts. That is confounding: a third factor driving both the exposure and the outcome."],
+    ["c", "confounding"],
+    ["p", "Alcohol is a second example. Light drinkers seemed to outlive abstainers, until researchers noticed that the abstainers included former drinkers who had stopped because they were ill. Counted properly, the protective effect of light drinking largely disappears."],
+    ["f", "alcohol-mortality"],
+    ["h", "Why randomisation is different"],
+    ["p", "When chance decides who receives a treatment, the groups end up alike on average in everything, including things nobody thought to measure. That is why one good trial can overturn many observational studies, and why observational findings about diet, sleep or coffee carry lower grades in Priors even when their samples are huge."],
+    ["c", "randomised-trial"],
+    ["key", "Before believing that A causes B, ask how the people with A differed from the people without it, apart from A."],
+    ["q", "Think of a health claim you believe. Was it ever tested by assigning people at random?"]
+   ],
+   "check": {"q": "In many large cohort studies, coffee drinkers have lower mortality than non-drinkers. What is the main reason for caution?", "o": ["The samples are too small", "Coffee drinkers may differ from non-drinkers in other ways", "Coffee has no effects on the body", "Cohort studies cannot measure mortality"], "k": 1, "x": "The coffee evidence is almost all observational, so other differences between drinkers and non-drinkers can produce the association."}},
+  {"id": "rs-3", "t": "Why the published record looks too good",
+   "body": [
+    ["p", "Imagine twenty teams test an idea that is false. By chance, one of them finds a significant result and publishes it; the other nineteen leave their null results in a drawer. Reading the journals, you would see one clean success."],
+    ["c", "publication-bias"],
+    ["p", "This is not hypothetical. Comparing regulators' files with the journals, 94% of antidepressant trials looked positive in print, against 51% in the complete data. The drugs still beat placebo, but the published literature made them look about a third more effective than they are."],
+    ["f", "publication-bias-antidepressants"],
+    ["p", "Registered reports show how large the gap can be. In this format a journal accepts a study before its results exist. In psychology, 96% of standard papers supported their first hypothesis; only 44% of registered reports did."],
+    ["stat", "96% and 44%", "first hypotheses supported: standard papers, and registered reports"],
+    ["f", "registered-reports"],
+    ["h", "Flexibility does the rest"],
+    ["p", "Even without hidden studies, ordinary choices in analysis, such as which outcome to report or which participants to exclude, can push the real false-positive rate from 5% to over 60%. Small studies make things worse: the significant results they produce tend to be exaggerated."],
+    ["c", "forking-paths"],
+    ["f", "nudge-units-at-scale"],
+    ["key", "A literature in which almost everything works is a warning sign. Ask what happened to the studies you cannot see."]
+   ],
+   "check": {"q": "Nudges in journal articles raised take-up by 8.7 percentage points; nudges run by government units, where every trial is counted, by 1.4. What explained most of the gap?", "o": ["Government staff ran the nudges badly", "Selective publication, made worse by low statistical power", "Academic nudges targeted only easy behaviours", "Chance alone"], "k": 1, "x": "Selective publication in the journals, worsened by low power, explained about 70% of the gap."}},
+  {"id": "rs-4", "t": "Has it happened twice?",
+   "body": [
+    ["p", "A single study, however striking, is a first draft. Replication, repeating a study to see whether its result holds, is how science finds out whether the draft was right."],
+    ["c", "replication"],
+    ["p", "When 100 published psychology experiments were repeated, only about a third produced a significant result again, and effects were on average half their original size."],
+    ["f", "replication-crisis"],
+    ["p", "Prestige offers no protection. Of 21 social-science experiments from Nature and Science, repeated with samples about five times larger, 13 replicated, again at about half the original size. Researchers betting in prediction markets correctly forecast 18 of the 21 outcomes, so weak findings were, to some degree, recognisable in advance."],
+    ["f", "social-science-replication"],
+    ["p", "Failures are not spread evenly. When 36 labs re-ran 13 effects, 10 replicated consistently, one weakly and two not at all, and whether an effect replicated depended more on the effect than on the lab or the sample."],
+    ["f", "many-labs-1"],
+    ["list", ["Has anyone repeated it, with a larger sample?", "Was the repeat preregistered?", "Did the effect keep its size, shrink or vanish?"]],
+    ["key", "Give more weight to findings that independent teams have reproduced, and expect a first estimate to shrink."]
+   ],
+   "check": {"q": "In high-powered replications of social-science experiments from Nature and Science, how big were the effects compared with the originals?", "o": ["About a tenth", "About half", "About the same", "About twice as big"], "k": 1, "x": "About 50% of the original effect sizes, with 13 of the 21 replicating."}},
+  {"id": "rs-5", "t": "Reading health news",
+   "body": [
+    ["p", "Most people meet science through headlines. A study of 462 press releases from 20 leading UK universities found that a third or more exaggerated the research in one of three ways, and the news stories mostly followed."],
+    ["list", ["Advice: telling readers to change their behaviour when the study did not test that.", "Causation: saying one thing causes another when the research was correlational.", "Animals to humans: claiming effects in people from studies in animals."]],
+    ["f", "press-release-exaggeration"],
+    ["p", "When a press release made a causal claim from correlational data, 81% of the resulting news stories did too; when it did not, only 18% did. The exaggeration usually began before any journalist touched the story."],
+    ["h", "Turn percentages into people"],
+    ["p", "Risks are easier to judge as counts. People solve diagnostic problems far more often when the numbers are given as counts of people, such as 8 out of 1,000, than as percentages and conditional probabilities, although most still get them wrong."],
+    ["f", "natural-frequencies"],
+    ["c", "base-rate"],
+    ["key", "For any health headline, ask three things: in humans? randomised? how many people out of 1,000?"]
+   ],
+   "check": {"q": "A headline says an ingredient protects against dementia, based on a study in mice. Which exaggeration is this?", "o": ["Exaggerated advice", "Causation from correlation", "Inference from animals to humans", "None of these"], "k": 2, "x": "Claims about people drawn from animal research were one of the three exaggerations tracked; 36% of the press releases contained one."}}
+ ]}
+]

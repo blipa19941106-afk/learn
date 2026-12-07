@@ -1,0 +1,58 @@
+[
+{"id": "body-basics", "t": "Move, sleep, eat", "s": "The evidence on everyday health habits, graded", "area": "body",
+ "lessons": [
+  {"id": "bb-1", "t": "Moving: the first steps count most",
+   "body": [
+    ["p", "Most of the mortality benefit of physical activity comes from moving out of inactivity. The curve is steepest at the bottom: even activity below guideline levels goes with about 20% lower mortality, and the returns flatten at three to five times the recommended minimum."],
+    ["f", "activity-mortality-dose"],
+    ["p", "Steps tell the same story. More daily steps go with lower mortality up to about 6,000 to 8,000 a day for people over 60 and 8,000 to 10,000 for younger adults. Ten thousand is not a threshold."],
+    ["f", "steps-mortality"],
+    ["p", "Strength training adds something of its own: 10 to 17% lower mortality and disease risk, with the largest association at only 30 to 60 minutes a week. And among people who sit for long hours, high levels of activity appear to cancel the extra risk."],
+    ["f", "strength-training-mortality"],
+    ["f", "sitting-and-activity"],
+    ["c", "observational-study"],
+    ["key", "If you are inactive, regular movement of any kind is the biggest gain available; then add a little strength work each week."]
+   ],
+   "check": {"q": "For adults over 60, where does the benefit of daily steps level off?", "o": ["About 2,000 to 3,000", "About 6,000 to 8,000", "At exactly 10,000", "It never levels off"], "k": 1, "x": "About 6,000 to 8,000 steps for people over 60, and 8,000 to 10,000 for younger adults."}},
+  {"id": "bb-2", "t": "Sleep: how much, and how to fix it",
+   "body": [
+    ["p", "People who habitually sleep much less or much more than about seven hours die somewhat earlier. The short-sleep link is modest, and the long-sleep link is probably a marker of illness rather than a cause."],
+    ["f", "sleep-duration-mortality"],
+    ["c", "reverse-causation"],
+    ["p", "A sleepless night mainly damages sustained attention, the ability to stay on task, which is what driving demands. Complex reasoning suffers much less."],
+    ["f", "sleep-deprivation-cognition"],
+    ["h", "What helps"],
+    ["p", "Caffeine taken later in the day costs about three quarters of an hour of sleep on average, and the cost shrinks by roughly 3 minutes for each extra hour between caffeine and bed. For chronic insomnia, CBT-I helps people fall asleep about 20 minutes faster with 26 fewer minutes awake, and the improvement lasts. Melatonin gains about 7 minutes."],
+    ["f", "cbt-insomnia"],
+    ["f", "melatonin"],
+    ["key", "Move caffeine earlier in the day, and for insomnia that persists, look for CBT-I before pills."]
+   ],
+   "check": {"q": "Compared with placebo, how much faster does melatonin help people with sleep disorders fall asleep?", "o": ["About 7 minutes", "About 30 minutes", "About an hour", "Not at all"], "k": 0, "x": "About 7 minutes faster, with 8 minutes more sleep: smaller than CBT-I."}},
+  {"id": "bb-3", "t": "Food: fewer rules than you have heard",
+   "body": [
+    ["p", "Diet advice is full of rules. The best trials support fewer of them than you might expect."],
+    ["p", "Over a year, healthy low-fat and healthy low-carbohydrate diets produced the same average weight loss, and neither genotype nor insulin response predicted who would do better on which. Restricting eating to an eight-hour window added nothing beyond cutting the same calories. Eating breakfast did not help weight loss."],
+    ["f", "low-fat-vs-low-carb"],
+    ["f", "time-restricted-eating"],
+    ["p", "One finding stands out. When people could eat as much as they wanted, an ultra-processed diet led them to eat about 500 kcal more per day than a matched unprocessed diet, with nearly 2 kg difference in weight between the diets after two weeks."],
+    ["f", "ultra-processed-food-trial"],
+    ["p", "Some questions remain genuinely disputed, such as whether people should eat less red and processed meat: one panel judged the evidence too weak to advise change, while most nutrition bodies keep recommending less."],
+    ["f", "red-meat"],
+    ["key", "Choose an eating pattern you can keep, cook from less processed food, and treat single-food rules with caution."]
+   ],
+   "check": {"q": "In a year-long trial, how did healthy low-fat and healthy low-carb diets compare for weight loss?", "o": ["Low-carb was far better", "Low-fat was far better", "About the same", "Neither produced weight loss"], "k": 2, "x": "The difference was 0.7 kg; variation within each diet was far larger than the difference between them."}},
+  {"id": "bb-4", "t": "Supplements and preventive pills",
+   "body": [
+    ["p", "Preventive supplements have been tested in some of the largest trials in medicine, and the results are mostly disappointing."],
+    ["f", "vitamin-d-vital"],
+    ["p", "In generally healthy older adults, daily vitamin D did not reduce cancer or cardiovascular events. Fish-oil capsules have little or no effect on death or cardiovascular events. Antioxidant supplements do not reduce mortality, and in the best-conducted trials beta-carotene and possibly vitamins E and A appear to increase it."],
+    ["f", "omega-3"],
+    ["f", "antioxidant-supplements"],
+    ["p", "The same applies to aspirin. In healthy people aged 70 and over, daily low-dose aspirin did not reduce cardiovascular disease and increased serious bleeding."],
+    ["f", "aspirin-elderly"],
+    ["c", "confidence-interval"],
+    ["key", "For healthy people, preventive pills have a poor record in randomised trials; ask for that evidence before taking one."]
+   ],
+   "check": {"q": "What did the large vitamin D trial find for cancer and cardiovascular events in healthy older adults?", "o": ["A 30% reduction", "A small but clear reduction", "No reduction", "An increase in both"], "k": 2, "x": "No detectable effect on the primary outcomes; the interval ruled out more than about a 12 to 15% reduction."}}
+ ]}
+]

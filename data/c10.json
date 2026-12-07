@@ -1,0 +1,197 @@
+[
+{
+"id": "deep-conversations",
+"a": "people",
+"s": "Social connection",
+"t": "Deep conversations with strangers go better than expected",
+"c": "People expect deep, personal conversations with strangers to be more awkward and less enjoyable than they turn out to be, and they underestimate how interested the other person will be; the miscalibration may keep conversations shallow.",
+"f": "In a series of experiments with more than 1,800 participants, Kardas, Kumar and Epley had pairs of people, mostly strangers, discuss either deep or shallow questions, sometimes assigned and sometimes of their own choosing. Shallow questions were small talk, such as the best TV show seen recently; deep ones invited personal reflection, such as what one would want a crystal ball to reveal about one's life. Both kinds of conversation felt less awkward and more connecting than expected, but the gap between expectation and experience was larger for deep conversations. Deep conversations also left people happier and more connected than shallow ones, whether the topics were assigned or chosen. People underestimated how much strangers would care about their deeper thoughts.",
+"g": "B",
+"gw": "Many experiments from one research group with consistent results; the outcomes are self-reports right after a single conversation.",
+"e": "Conversations went consistently better than expected, with the largest gap for deep topics.",
+"n": "It does not show that every personal question is welcome in every setting, or that one deep conversation changes long-term wellbeing.",
+"m": [
+"\"Small talk is the safe option\": deep talk turned out less awkward than people predicted.",
+"Assuming strangers are indifferent to what you think and feel."
+],
+"u": "With a new acquaintance, try one question that goes beyond small talk, such as what they are hoping for this year. Most people are more interested in that than you expect.",
+"src": [
+["Kardas M, Kumar A, Epley N", 2022, "Overly shallow?: Miscalibrated expectations create a barrier to deeper conversation", "Journal of Personality and Social Psychology", "10.1037/pspa0000281"]
+],
+"q": [
+["What did people mispredict about deep conversations with strangers?", "They expected more awkwardness, less enjoyment and less interest from the other person than they found."],
+["Which left people happier and more connected, deep or shallow conversations?", "Deep ones, whether the topics were assigned or chosen."]
+],
+"pr": {
+"q": "Strangers were paired to discuss either deep, personal questions or small talk. Which left people feeling happier and more connected?",
+"o": ["Small talk", "No difference", "Deep questions"],
+"k": 2,
+"ord": false,
+"x": "Deep questions, and both kinds of conversation went better than people expected."
+}
+},
+{
+"id": "press-release-exaggeration",
+"a": "evidence",
+"s": "Reading science news",
+"x": "think",
+"t": "Health news exaggeration often starts in the press release",
+"c": "A third or more of UK universities' health press releases contained exaggerated advice, causal claims or human inferences from animal studies, and news stories were far more likely to exaggerate when the press release had.",
+"f": "Sumner and colleagues compared 462 health-related press releases issued by 20 leading UK universities in 2011 with the underlying peer-reviewed papers and 668 news stories. 40% of press releases contained exaggerated advice to change behaviour, 33% made causal claims from correlational research, and 36% inferred effects in humans from animal research, in each case beyond what the paper said. When the press release exaggerated, the news exaggerated in 58%, 81% and 86% of cases respectively; when it did not, news exaggerated in 17%, 18% and 10%. There was little evidence that exaggeration in press releases increased news coverage.",
+"g": "B",
+"gw": "A careful retrospective content analysis; observational, so it cannot prove that press releases cause the news exaggeration, and it covers one country and one year.",
+"e": "News exaggerated in 58% to 86% of cases when the press release did, against 10% to 18% when it did not.",
+"n": "It does not show that journalists bear no responsibility, or that the pattern holds beyond UK university health research in 2011.",
+"m": [
+"Blaming journalists alone: much of the exaggeration was already in the universities' own releases.",
+"Assuming a news story's claim matches the paper's."
+],
+"u": "When a health headline gives advice or claims a cause, check what the study measured: was it randomised, was it in humans, did it test the advice? Each of the three exaggerations is easy to spot once you look for it.",
+"src": [
+["Sumner P, Vivian-Griffiths S, Boivin J, Williams A, Venetis CA, Davies A, Ogden J, Whelan L, Hughes B, Dalton B, Boy F, Chambers CD", 2014, "The association between exaggeration in health related science news and academic press releases: retrospective observational study", "BMJ 349:g7015", "10.1136/bmj.g7015"]
+],
+"q": [
+["Which three kinds of exaggeration did the study track?", "Advice to change behaviour, causal claims from correlational research, and inference to humans from animal research."],
+["How often did news exaggerate causal claims when the press release had, and when it had not?", "81% and 18%."]
+],
+"pr": {
+"q": "Of 462 university health press releases, what share made causal claims that went beyond the correlational research they described?",
+"o": ["About 5%", "About 15%", "About a third", "About 80%"],
+"k": 2,
+"ord": true,
+"x": "33%. When a release exaggerated causation, 81% of the resulting news stories did too."
+}
+},
+{
+"id": "registered-reports",
+"a": "evidence",
+"s": "How science goes wrong",
+"t": "Registered reports show how often results should be negative",
+"c": "In psychology, 96% of standard papers reported support for their first hypothesis, against 44% of registered reports, a format in which journals accept a study before its results are known.",
+"f": "Scheel, Schijen and Lakens compared all 71 registered reports published in psychology up to November 2018 with a random sample of 152 hypothesis-testing papers from the standard literature. Looking at the first hypothesis in each article, 96% of standard papers reported a positive result, against 44% of registered reports. Excluding direct replications, the gap stayed almost as large (96% against 50%). The authors suggest that a plausible factor is less publication bias, less inflation of false positives, or both, in registered reports.",
+"g": "B",
+"gw": "The complete population of registered reports against a random sample of standard papers; the two sets may differ in the hypotheses they test, which the authors discuss.",
+"e": "96% against 44% positive results.",
+"n": "It does not prove that the difference consists entirely of false positives: researchers may choose riskier hypotheses for registered reports.",
+"m": [
+"Reading a near-perfect success rate in a literature as evidence that its theories are right.",
+"Assuming a study that \"failed\" was badly done."
+],
+"u": "When nearly every published study in an area works, treat that as a warning sign rather than reassurance. Give extra weight to registered reports, where publication does not depend on the outcome.",
+"src": [
+["Scheel AM, Schijen MRMJ, Lakens D", 2021, "An excess of positive results: comparing the standard psychology literature with registered reports", "Advances in Methods and Practices in Psychological Science 4(2)", "10.1177/25152459211007467"]
+],
+"q": [
+["What share of first hypotheses were supported in standard psychology papers and in registered reports?", "96% and 44%."],
+["What is a registered report?", "A format in which peer review and the decision to publish take place before the results are known."]
+],
+"pr": {
+"q": "In registered reports, journals commit to publishing before results are known. What share of psychology's registered reports supported their first hypothesis?",
+"o": ["About 20%", "About 45%", "About 75%", "About 95%"],
+"k": 1,
+"ord": true,
+"x": "44%, against 96% in standard papers."
+}
+},
+{
+"id": "social-science-replication",
+"a": "evidence",
+"s": "Replication",
+"t": "Replicating social science from Nature and Science",
+"c": "When 21 social-science experiments published in Nature and Science between 2010 and 2015 were repeated with much larger samples, 13 replicated, and the effects averaged about half their original size.",
+"f": "The Social Sciences Replication Project, led by Camerer and colleagues, repeated 21 systematically selected experiments using preregistered analysis plans reviewed by the original authors, with samples on average about five times larger. 13 of the 21 (62%) found a significant effect in the same direction; other criteria gave 57% to 67%. Replication effect sizes averaged about 50% of the originals. Prediction markets, in which researchers bet on the outcomes, correctly predicted 18 of the 21 results.",
+"g": "B",
+"gw": "Strong, preregistered, high-powered replications, but only 21 studies, so the replication rate itself is imprecise.",
+"e": "62% replicated; replication effects about half the original size.",
+"n": "It does not show that the 8 failed findings are certainly false, or that these journals are worse than others; it shows that publication there is no guarantee.",
+"m": [
+"Treating a Nature or Science paper as settled.",
+"Concluding that most social science is wrong: most of these did replicate, at reduced size."
+],
+"u": "As a rough first correction, halve the effect size reported by a single exciting study, and give extra weight to findings that have been independently replicated.",
+"src": [
+["Camerer CF, Dreber A, Holzmeister F, Ho TH, Huber J, Johannesson M, Kirchler M, Nave G, Nosek BA, Pfeiffer T, et al.", 2018, "Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015", "Nature Human Behaviour 2(9):637-644", "10.1038/s41562-018-0399-z"]
+],
+"q": [
+["How many of the 21 Nature and Science experiments replicated?", "13 (62%), with effects about half the original size."],
+["How well did prediction markets forecast the results?", "They correctly predicted 18 of the 21."]
+],
+"pr": {
+"q": "21 social-science experiments from Nature and Science were repeated with samples about five times larger. On average, how big were the replicated effects compared with the originals?",
+"o": ["About a tenth", "About half", "About the same", "Larger"],
+"k": 1,
+"ord": true,
+"x": "About half, and 13 of the 21 replicated at all."
+}
+},
+{
+"id": "hungry-judges",
+"a": "revised",
+"s": "Failed or shrunken findings",
+"v": "Revised",
+"x": "think",
+"t": "The hungry judge effect",
+"c": "A famous study found Israeli parole boards granted about 65% of requests after a food break and almost none just before the next one; critics showed that the order of cases was not random and that a statistical artefact can produce much of the pattern.",
+"f": "Danziger, Levav and Avnaim-Pesso analysed 1,112 parole hearings over ten months. Favourable rulings fell from about 65% at the start of each session to nearly zero by its end, and returned to about 65% after a food break; the authors cautiously suggested mental depletion. Weinshall-Margel and Shapard replied that case order was not random, with prisoners who had no lawyer usually heard last, and that decisions were made by a three-member panel, not a single judge. Glöckner's simulations showed that the pattern can arise as an artefact if favourable rulings take longer, so that a panel tends to break before starting one, and concluded that the size of the effect is overestimated.",
+"g": "D",
+"gw": "One observational dataset with competing explanations: the decline in favourable rulings is in the data, but its cause is disputed.",
+"e": "From about 65% to nearly zero within a session in the original analysis; the simulations suggest the true effect of time since a break is smaller.",
+"n": "The data do not show that hunger or mental depletion caused the decline: the study recorded only when the food breaks happened. Nor do they show that judges in general are swayed this way.",
+"m": [
+"\"Justice depends on what the judge ate for breakfast\": the data cannot separate hunger from the order of cases.",
+"Citing the study as proof of ego depletion, an idea that itself failed large replications."
+],
+"u": "When a single dataset shows a dramatic pattern, ask what else differs between the cases being compared, here the order in which they were heard, before accepting the psychological story.",
+"d": "Whether any effect of breaks remains once case order and session timing are accounted for has not been settled.",
+"src": [
+["Danziger S, Levav J, Avnaim-Pesso L", 2011, "Extraneous factors in judicial decisions", "Proceedings of the National Academy of Sciences 108(17):6889-6892", "10.1073/pnas.1018033108"],
+["Weinshall-Margel K, Shapard J", 2011, "Overlooked factors in the analysis of parole decisions", "Proceedings of the National Academy of Sciences 108(42):E833", "10.1073/pnas.1110910108"],
+["Glöckner A", 2016, "The irrational hungry judge effect revisited: simulations reveal that the magnitude of the effect is overestimated", "Judgment and Decision Making 11(6):601-610", "https://www.cambridge.org/core/product/61CE825D4DC137675BB9CAD04571AE58/core-reader"]
+],
+"q": [
+["What pattern did the parole study report?", "Favourable rulings fell from about 65% to nearly zero within each session and returned to about 65% after a food break."],
+["Name one alternative explanation.", "Case order was not random, with unrepresented prisoners usually last; or favourable rulings take longer, so sessions tend to end before them."]
+],
+"pr": {
+"q": "In the famous parole-board data, what share of requests were granted at the start of a session, right after a food break?",
+"o": ["About 15%", "About 35%", "About 65%", "About 95%"],
+"k": 2,
+"ord": true,
+"x": "About 65%, falling to nearly zero by the end of the session; case order and a statistical artefact may explain much of the drop."
+}
+},
+{
+"id": "birth-order",
+"a": "revised",
+"s": "Popular myths",
+"v": "Myth",
+"x": "people",
+"t": "Birth order does not shape personality",
+"c": "In more than 20,000 adults from three countries, birth order had no effect on extraversion, emotional stability, agreeableness, conscientiousness or imagination; firstborns scored slightly higher only on measured intelligence and self-reported intellect.",
+"f": "Rohrer, Egloff and Schmukle used three large national panels from the United States (5,240 people), Great Britain (4,489) and Germany (10,457), comparing siblings both across families and within the same family, with enough statistical power to detect very small effects. They confirmed that measured intelligence declines slightly from firstborns to later-borns, and found a decline of about a tenth of a standard deviation in self-reported intellect that persisted after controlling for measured intelligence. They consistently found no birth-order effects on extraversion, emotional stability, agreeableness, conscientiousness or imagination. A commentary in the same journal described the work as settling the debate.",
+"g": "A",
+"gw": "Three large national samples, analysed between and within families, with consistent null results for personality.",
+"e": "Essentially zero for the main personality traits; about 0.1 standard deviation for self-reported intellect.",
+"n": "It does not show that family roles never matter for anyone, or that birth order is unrelated to intelligence, where a small decline was confirmed.",
+"m": [
+"\"Firstborns are conscientious leaders, last-borns are rebels\": not supported for these traits.",
+"Explaining a sibling's personality by birth position."
+],
+"u": "Drop birth order as an explanation of personality, your own or anyone else's.",
+"src": [
+["Rohrer JM, Egloff B, Schmukle SC", 2015, "Examining the effects of birth order on personality", "Proceedings of the National Academy of Sciences 112(46):14224-14229", "10.1073/pnas.1506451112"],
+["Damian RI, Roberts BW", 2015, "Settling the debate on birth order and personality", "Proceedings of the National Academy of Sciences 112(46):14119-14120", "10.1073/pnas.1519064112"]
+],
+"q": [
+["Which traits showed no birth-order effect?", "Extraversion, emotional stability, agreeableness, conscientiousness and imagination."],
+["Where did firstborns score slightly higher?", "Measured intelligence and self-reported intellect."]
+],
+"pr": {
+"q": "In 20,186 adults from three countries, how much did birth order affect conscientiousness and extraversion?",
+"o": ["Not at all", "Small effects", "Moderate effects", "Large effects"],
+"k": 0,
+"ord": true,
+"x": "Not at all: no birth-order effects on these traits, in comparisons between or within families."
+}
+}
+]

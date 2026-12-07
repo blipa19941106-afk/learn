@@ -1,404 +1,437 @@
 [
-{
-"id": "natural-frequencies",
-"a": "evidence",
-"s": "Risk and numbers",
-"x": "think",
-"t": "Natural frequencies make probabilities easier",
-"c": "People solve diagnostic probability problems far more often when the numbers are given as counts of people, such as 8 out of 1,000, than as percentages and conditional probabilities, although most still get them wrong.",
-"f": "A meta-analysis reviewing 20 years of research compared Bayesian reasoning problems, such as working out the chance of disease after a positive test, presented as conditional probabilities or as natural frequencies, the joint counts obtained by sampling a population. On average only about 4% of participants reached the correct answer with probabilities, against about 24% with natural frequencies. The format helped consistently, yet three quarters of participants still failed with frequencies.",
-"g": "A",
-"gw": "A meta-analysis of two decades of experiments with a consistent direction of effect; the absolute success rates depend on task wording and population.",
-"e": "Large relative improvement, from about 4% to 24% correct; most people still fail.",
-"n": "It does not show that frequencies make people good at statistical reasoning, only much less bad.",
-"m": [
-"\"People are hopeless with probabilities.\" Presentation format accounts for much of the failure.",
-"Assuming that converting to frequencies is enough; three quarters still went wrong."
-],
-"u": "When you meet a test result or a risk, translate it into counts: out of 1,000 people like me, how many have the condition, how many test positive, and how many of those are true positives?",
-"src": [
-[
-"McDowell M, Jacobs P",
-2017,
-"Meta-analysis of the effect of natural frequencies on Bayesian reasoning",
-"Psychological Bulletin 143(12):1273-1312",
-"10.1037/bul0000126"
-]
-],
-"q": [
-[
-"Roughly what share of people solve Bayesian problems given as probabilities, and as natural frequencies?",
-"About 4% with probabilities, about 24% with natural frequencies."
-],
-[
-"What is a natural frequency?",
-"A count from a sampled population, such as 8 out of 1,000 people, rather than a percentage or a conditional probability."
-]
-],
-"pr": {
-"q": "When the same diagnostic problem is given as natural frequencies instead of probabilities, the share solving it rises from about 4% to about:",
-"o": [
-"8%",
-"24%",
-"70%"
-],
-"k": 1,
-"ord": true,
-"x": "About 24%: a large gain, yet most people still fail."
-}
-},
-{
-"id": "laptop-notes",
-"a": "revised",
-"s": "Failed or shrunken findings",
-"v": "Failed replication",
-"x": "think",
-"t": "Handwritten notes are not clearly better than typed ones",
-"c": "A famous 2014 finding that students who take notes by hand understand lectures better than laptop users did not hold up in direct replications.",
-"f": "In 2014, Mueller and Oppenheimer reported that students who took notes on laptops answered conceptual questions about a lecture worse than students writing by hand, apparently because typists transcribe verbatim. A direct replication of their first study with 142 students (74 laptop, 68 longhand) found, as before, that laptop users wrote more words and more verbatim text, but found no significant difference in quiz performance, factual or conceptual; exploratory meta-analyses of eight similar studies echoed this. An earlier direct replication and extension by Morehead, Dunlosky and Rawson likewise concluded that research has not established whether writing or typing is better.",
-"g": "B",
-"gw": "Two direct replications and a small meta-analysis agree, but all concern short lectures and immediate tests, and samples are modest.",
-"e": "Small and statistically non-significant differences in later quiz performance.",
-"n": "It does not show that laptops are harmless in class: distraction by other applications is a separate question.",
-"m": [
-"\"Typing notes makes you learn less.\" The original advantage for handwriting was not reproduced.",
-"Generalising from immediate quizzes after a 15-minute talk to whole courses."
-],
-"u": "Take notes in whichever medium you will actually review, and summarise in your own words; the medium itself matters less than once claimed.",
-"src": [
-[
-"Urry HL, Crittle CS, Floerke VA, Leonard MZ, Perry CS, Akdilek N, et al.",
-2021,
-"Don't ditch the laptop just yet: a direct replication of Mueller and Oppenheimer's (2014) study 1 plus mini meta-analyses across similar studies",
-"Psychological Science 32(3):326-339",
-"10.1177/0956797620965541"
-],
-[
-"Morehead K, Dunlosky J, Rawson KA",
-2019,
-"How much mightier is the pen than the keyboard for note-taking? A replication and extension of Mueller and Oppenheimer (2014)",
-"Educational Psychology Review 31:753-780",
-"10.1007/s10648-019-09468-2"
-],
-[
-"Mueller PA, Oppenheimer DM",
-2014,
-"The pen is mightier than the keyboard: advantages of longhand over laptop note taking",
-"Psychological Science 25:1159-1168",
-"10.1177/0956797614524581"
-]
-],
-"q": [
-[
-"What did the 2021 direct replication find about longhand and laptop note-taking?",
-"Laptop users still wrote more and more verbatim, but quiz performance did not differ significantly, for facts or concepts."
-],
-[
-"What separate concern about laptops in class does this not address?",
-"Distraction from other applications."
-]
-]
-},
-{
-"id": "hindsight-bias",
-"a": "think",
-"s": "Judgement and decisions",
-"t": "Hindsight bias: I knew it all along",
-"c": "Once people know how something turned out, they judge that outcome as having been more predictable than they would have beforehand; across 95 studies the effect averages d = 0.39.",
-"f": "A meta-analysis of 95 studies (83 published, 12 unpublished) coded 252 effect sizes for hindsight bias, the tendency to see outcomes as more foreseeable after learning them. The overall mean effect was d = 0.39 (95% CI 0.36 to 0.42). Effects were larger for objective probability estimates than for subjective ones, manipulations designed to increase the bias did increase it, and manipulations designed to reduce it did not produce smaller effects. An earlier meta-analysis of 122 studies had found a smaller effect (r = 0.17) that shrank when people were familiar with the task.",
-"g": "A",
-"gw": "Two meta-analyses covering well over a hundred studies agree that the bias is real and moderate.",
-"e": "Moderate: d = 0.39 on average.",
-"es": {
-"k": "d",
-"v": 0.39
-},
-"n": "It does not show that every judgement made after the fact is biased, or how much hindsight distorts real decisions such as court verdicts.",
-"m": [
-"\"It was obvious.\" Outcomes feel more predictable afterwards than they were.",
-"Assuming that warning people about the bias removes it; attempts to reduce it did not reliably work."
-],
-"u": "Before judging a decision by its outcome, write down what was knowable at the time. Keep a record of your own predictions so hindsight cannot rewrite them.",
-"src": [
-[
-"Guilbault RL, Bryant FB, Brockway JH, Posavac EJ",
-2004,
-"A meta-analysis of research on hindsight bias",
-"Basic and Applied Social Psychology 26(2-3):103-117",
-"10.1080/01973533.2004.9646399"
-],
-[
-"Christensen-Szalanski JJJ, Willham CF",
-1991,
-"The hindsight bias: a meta-analysis",
-"Organizational Behavior and Human Decision Processes 48:147-168",
-"10.1016/0749-5978(91)90010-Q"
-]
-],
-"q": [
-[
-"How large is hindsight bias on average across 95 studies?",
-"d = 0.39 (95% CI 0.36 to 0.42)."
-],
-[
-"Did manipulations designed to reduce hindsight bias work?",
-"No; they did not produce reliably smaller effects."
-]
-]
-},
-{
-"id": "neuromyths",
-"a": "think",
-"s": "Learning",
-"t": "Neuromyths are common among teachers",
-"c": "In a survey of teachers interested in brain science, they endorsed on average about half of common myths about the brain and learning, and knowing more about the brain did not protect them.",
-"f": "Researchers surveyed 242 primary and secondary school teachers in the UK and the Netherlands who were interested in the neuroscience of learning, using 32 statements of which 15 were neuromyths. On average the teachers believed 49% of the neuromyths, particularly those tied to commercial educational programmes, while answering about 70% of general-knowledge statements correctly. Greater general knowledge about the brain predicted more, not less, belief in neuromyths. In the UK sample, 93% agreed that individuals learn better when they receive information in their preferred learning style.",
-"g": "B",
-"gw": "A survey of self-selected teachers in two countries; later surveys elsewhere report similarly high prevalence, but samples are not representative.",
-"e": "About half of the myths were endorsed on average.",
-"n": "It does not show how much these beliefs change teaching or harm pupils.",
-"m": [
-"\"Teachers who read about the brain are immune.\" More general knowledge went with more myth belief.",
-"Treating a popular brain-based programme as evidence-based because it uses neuroscience vocabulary."
-],
-"u": "Be wary of educational claims that lean on brain language; ask for evidence from learning outcomes, not from brain scans.",
-"src": [
-[
-"Dekker S, Lee NC, Howard-Jones P, Jolles J",
-2012,
-"Neuromyths in education: prevalence and predictors of misconceptions among teachers",
-"Frontiers in Psychology 3:429",
-"10.3389/fpsyg.2012.00429"
-]
-],
-"q": [
-[
-"What share of neuromyths did teachers endorse on average in Dekker and colleagues' survey?",
-"About 49%."
-],
-[
-"Did greater general knowledge of the brain protect against neuromyths?",
-"No; it predicted more belief in neuromyths."
-]
-]
-},
-{
-"id": "education-iq",
-"a": "people",
-"s": "Personality and intelligence",
-"t": "Education raises intelligence test scores",
-"c": "Quasi-experimental studies covering more than 600,000 people indicate that each additional year of education raises IQ scores by about 1 to 5 points, with effects that persist into old age.",
-"f": "A meta-analysis pooled 142 effect sizes from 42 datasets using designs that get closer to cause than simple correlation: comparisons controlling for earlier intelligence, natural experiments from changes in compulsory schooling laws, and comparisons based on school-entry age cut-offs. Every design showed benefits, of about 1, 2 and 5 IQ points per extra year depending on the design. Effects appeared even in people tested in their 70s and 80s, and the authors called education the most consistent, robust and durable method yet identified for raising intelligence.",
-"g": "B",
-"gw": "Several quasi-experimental designs converge, but none is a randomised trial, and estimates differ by design.",
-"e": "About 1 to 5 IQ points per additional year of education.",
-"n": "It does not show which part of schooling causes the gain, whether it reflects general reasoning or test-specific skills, or that the gain is the same at every level of education.",
-"m": [
-"\"IQ is fixed by genes, so school cannot change it.\" The quasi-experimental evidence says otherwise.",
-"\"Each year of school adds 5 IQ points.\" Estimates range from about 1 to 5 depending on the design."
-],
-"u": "Treat education as one of the few levers with good evidence for raising measured cognitive ability, for yourself and in policy debates.",
-"src": [
-[
-"Ritchie SJ, Tucker-Drob EM",
-2018,
-"How much does education improve intelligence? A meta-analysis",
-"Psychological Science 29(8):1358-1369",
-"10.1177/0956797618774253"
-]
-],
-"q": [
-[
-"How much does an additional year of education raise IQ scores, according to Ritchie and Tucker-Drob?",
-"About 1 to 5 points, depending on the study design."
-],
-[
-"Why do quasi-experimental designs matter here?",
-"Because a simple correlation could arise from brighter children staying in school longer; the designs separate the effect of schooling from prior ability."
-]
-],
-"pr": {
-"q": "In quasi-experimental studies, an extra year of education raises IQ scores by about:",
-"o": [
-"0 points",
-"1 to 5 points",
-"10 to 15 points"
-],
-"k": 1,
-"ord": true,
-"x": "About 1 to 5 points, and the gain persists into old age."
-}
-},
-{
-"id": "flynn-reversal",
-"a": "people",
-"s": "Personality and intelligence",
-"t": "The Flynn effect, and its reversal, come from environment",
-"c": "In Norway, the 20th-century rise in IQ scores, its turning point and the decline among men born after 1975 all appear within families, between brothers, which points to environmental causes rather than changes in who has children.",
-"f": "Population IQ scores rose by about 3 points per decade during the 20th century, a trend called the Flynn effect, but some countries have since seen gains stall or reverse. Using register data and military conscription test scores for Norwegian men born from 1962 to 1991, researchers showed that the rise, the turning point and the subsequent decline can all be fully recovered from differences between brothers in the same family. That rules out explanations based on shifts in the composition of parents, such as lower-scoring people having more children or immigration.",
-"g": "B",
-"gw": "Very large registry data with a strong within-family design, but limited to men in one country, and the specific environmental causes remain unknown.",
-"e": "Within-family trends reproduce the full rise and decline in cohort scores.",
-"n": "It does not identify which environmental factors drove the rise or the decline, and it does not mean people are becoming less capable in every sense.",
-"m": [
-"\"Falling IQ shows that less intelligent people are having more children.\" The decline appears between brothers.",
-"Treating a change in test scores as a change in underlying ability without asking what the tests capture."
-],
-"u": "When you hear a trend in intelligence or test scores explained by genes or demography, ask whether it persists within families.",
-"src": [
-[
-"Bratsberg B, Rogeberg O",
-2018,
-"Flynn effect and its reversal are both environmentally caused",
-"Proceedings of the National Academy of Sciences 115(26):6674-6678",
-"10.1073/pnas.1718793115"
-]
-],
-"q": [
-[
-"What did comparing brothers show about Norway's Flynn effect and its reversal?",
-"Both the rise and the decline appear within families, so they are environmental rather than due to changes in who has children."
-],
-[
-"About how fast did population IQ scores rise during the 20th century?",
-"About 3 points per decade."
-]
-]
-},
-{
-"id": "eyewitness-confidence",
-"a": "think",
-"s": "Memory",
-"t": "When eyewitness confidence can be trusted",
-"c": "An eyewitness's confidence at the first, properly conducted identification is a strong indicator of accuracy; confidence expressed later, or after a flawed procedure, is not.",
-"f": "Mistaken eyewitness identifications played a role in over 70% of the more than 300 DNA exonerations in the United States, and the legal system came to treat eyewitness confidence as uninformative. Reviewing mock-crime and police field studies, Wixted and Wells concluded that under pristine conditions, an initial uncontaminated test with a fair lineup containing one suspect, an administrator who does not know who the suspect is, and an immediate confidence statement, confidence and accuracy are strongly related and high-confidence identifications are remarkably accurate. Under non-pristine conditions, such as an unfair lineup, even a high-confidence identification can be unreliable, and confidence inflates with repetition and feedback.",
-"g": "B",
-"gw": "A synthesis by former opponents of laboratory and field data; field estimates of accuracy rely on indirect methods.",
-"e": "Strong relation between initial confidence and accuracy under pristine conditions.",
-"n": "It does not rescue confident testimony given in court months later, or identifications from biased procedures.",
-"m": [
-"\"Eyewitness confidence means nothing.\" At the first fair test it is highly informative.",
-"Trusting a witness who has grown more certain over time."
-],
-"u": "In any recollection, including your own, weigh the confidence you had at the first recall, not the certainty that grows with retelling.",
-"src": [
-[
-"Wixted JT, Wells GL",
-2017,
-"The relationship between eyewitness confidence and identification accuracy: a new synthesis",
-"Psychological Science in the Public Interest 18(1):10-65",
-"10.1177/1529100616686966"
-]
-],
-"q": [
-[
-"Under what conditions is eyewitness confidence a good guide to accuracy?",
-"At the initial, uncontaminated identification from a fair, double-blind lineup with confidence recorded immediately."
-],
-[
-"Why is confidence expressed in court weak evidence?",
-"Confidence can inflate after the initial identification through feedback and repetition."
-]
-]
-},
-{
-"id": "hot-hand",
-"a": "revised",
-"s": "Failed or shrunken findings",
-"v": "Revised",
-"x": "think",
-"t": "The hot hand fallacy may itself be a fallacy",
-"c": "The classic evidence that basketball players' hot streaks are an illusion relied on a statistic that is biased in short sequences; correcting the bias reverses the original study's conclusion.",
-"f": "In 1985, Gilovich, Vallone and Tversky compared players' shooting after streaks of hits with their shooting after misses, found no difference, and concluded that belief in a hot hand is a cognitive illusion. Miller and Sanjurjo proved that this standard measure is biased: in finite sequences, the proportion of successes recorded immediately after a streak of successes is expected to fall below the true probability, a streak selection bias that grows with streak length and remains substantial for sequence lengths used in such studies. Correcting for it, they found that the long-standing conclusions of the canonical study are reversed.",
-"g": "B",
-"gw": "The statistical bias is mathematically proven; how large and common real hot hands are is still being studied.",
-"e": "Enough to reverse the conclusion of the canonical study once the bias is corrected.",
-"n": "It does not show that streaks are large, or that people perceive them accurately; it removes the classic evidence that they do not exist.",
-"m": [
-"\"Hot hands are a proven illusion.\" The proof relied on a biased measure.",
-"\"So every streak is real.\" People may still overreact to streaks."
-],
-"u": "When a famous bias rests on one clever analysis, remember that the analysis itself can be wrong. Check whether a statistic behaves as expected on random data.",
-"src": [
-[
-"Miller JB, Sanjurjo A",
-2018,
-"Surprised by the hot hand fallacy? A truth in the law of small numbers",
-"Econometrica 86(6):2019-2047",
-"10.3982/ECTA14943"
-]
-],
-"q": [
-[
-"What is the streak selection bias?",
-"In finite sequences, the proportion of successes recorded right after a streak of successes is expected to be below the true success rate."
-],
-[
-"What happened to the canonical hot hand study's conclusion after correcting for the bias?",
-"It was reversed: the data show evidence of a hot hand."
-]
-],
-"pr": {
-"q": "Flip a fair coin four times, then look at the flips that come right after a head. Averaged over many such sequences, what proportion of those flips are heads?",
-"o": [
-"Exactly 50%",
-"Less than 50%",
-"More than 50%"
-],
-"k": 1,
-"ord": false,
-"x": "Less than 50%: in short sequences this streak selection bias makes randomness look streak-averse."
-}
-},
-{
-"id": "lie-detection",
-"a": "people",
-"s": "Social perception",
-"t": "People detect lies only slightly better than chance",
-"c": "Across studies with 24,483 judges, people correctly told lies from truths 54% of the time, barely above the 50% expected by chance.",
-"f": "A meta-analysis of 206 documents covered studies in which people tried to tell lies from truths in real time, without special aids or training. Average accuracy was 54%: 47% of lies were correctly classified as deceptive and 61% of truths as honest, showing a bias towards believing others. Rates of lie detection varied little from study to study, people were more accurate when they could hear rather than only see the speaker, and the mean discrimination ability corresponded to an effect of about d = 0.40.",
-"g": "A",
-"gw": "A very large meta-analysis with remarkably consistent results across studies; most studies used laboratory lies with low stakes.",
-"e": "Small: 54% accuracy against 50% by chance.",
-"es": {
-"k": "d",
-"v": 0.4
-},
-"n": "It does not show that lies can never be detected, for example with evidence or by checking facts; it concerns judging demeanour in real time.",
-"m": [
-"\"Liars avoid eye contact, so you can spot them.\" Demeanour-based judgements are barely better than guessing.",
-"\"I can usually tell when I am being lied to.\" Fewer than half of lies were judged to be lies."
-],
-"u": "Judge claims by checking them against facts and evidence, not by how someone looks while making them.",
-"src": [
-[
-"Bond CF, DePaulo BM",
-2006,
-"Accuracy of deception judgments",
-"Personality and Social Psychology Review 10(3):214-234",
-"10.1207/s15327957pspr1003_2"
-]
-],
-"q": [
-[
-"What was the average accuracy of lie-truth judgements across 206 documents?",
-"54%: 47% of lies and 61% of truths correctly classified."
-],
-[
-"Were people more accurate judging lies they could hear or only see?",
-"Lies they could hear."
-]
-],
-"pr": {
-"q": "Across studies with 24,483 judges, how often did people correctly tell lies from truths?",
-"o": [
-"50%",
-"54%",
-"75%"
-],
-"k": 1,
-"ord": true,
-"x": "54%, barely above chance; people were also biased towards believing others."
-}
-}
+ {
+  "id": "natural-frequencies",
+  "a": "evidence",
+  "s": "Risk and numbers",
+  "x": "think",
+  "t": "Natural frequencies make probabilities easier",
+  "c": "People solve diagnostic probability problems far more often when the numbers are given as counts of people, such as 8 out of 1,000, than as percentages and conditional probabilities, although most still get them wrong.",
+  "f": "A meta-analysis reviewing 20 years of research compared Bayesian reasoning problems, such as working out the chance of disease after a positive test, presented as conditional probabilities or as natural frequencies, the joint counts obtained by sampling a population. On average only about 4% of participants reached the correct answer with probabilities, against about 24% with natural frequencies. The format helped consistently, yet three quarters of participants still failed with frequencies.",
+  "g": "A",
+  "gw": "A meta-analysis of two decades of experiments with a consistent direction of effect; the absolute success rates depend on task wording and population.",
+  "e": "Large relative improvement, from about 4% to 24% correct; most people still fail.",
+  "n": "It does not show that frequencies make people good at statistical reasoning, only much less bad.",
+  "m": [
+   "\"People are hopeless with probabilities.\" Presentation format accounts for much of the failure.",
+   "Assuming that converting to frequencies is enough; three quarters still went wrong."
+  ],
+  "u": "When you meet a test result or a risk, translate it into counts: out of 1,000 people like me, how many have the condition, how many test positive, and how many of those are true positives?",
+  "src": [
+   [
+    "McDowell M, Jacobs P",
+    2017,
+    "Meta-analysis of the effect of natural frequencies on Bayesian reasoning",
+    "Psychological Bulletin 143(12):1273-1312",
+    "10.1037/bul0000126"
+   ]
+  ],
+  "q": [
+   [
+    "Roughly what share of people solve Bayesian problems given as probabilities, and as natural frequencies?",
+    "About 4% with probabilities, about 24% with natural frequencies."
+   ],
+   [
+    "What is a natural frequency?",
+    "A count from a sampled population, such as 8 out of 1,000 people, rather than a percentage or a conditional probability."
+   ]
+  ],
+  "pr": {
+   "q": "When the same diagnostic problem is given as natural frequencies instead of probabilities, the share solving it rises from about 4% to about:",
+   "o": [
+    "8%",
+    "24%",
+    "70%"
+   ],
+   "k": 1,
+   "ord": true,
+   "x": "About 24%: a large gain, yet most people still fail."
+  }
+ },
+ {
+  "id": "laptop-notes",
+  "a": "revised",
+  "s": "Failed or shrunken findings",
+  "v": "Failed replication",
+  "x": "think",
+  "t": "Handwritten notes are not clearly better than typed ones",
+  "c": "A famous 2014 finding that students who take notes by hand understand lectures better than laptop users did not hold up in direct replications.",
+  "f": "In 2014, Mueller and Oppenheimer reported that students who took notes on laptops answered conceptual questions about a lecture worse than students writing by hand, apparently because typists transcribe verbatim. A direct replication of their first study with 142 students (74 laptop, 68 longhand) found, as before, that laptop users wrote more words and more verbatim text, but found no significant difference in quiz performance, factual or conceptual; exploratory meta-analyses of eight similar studies echoed this. An earlier direct replication and extension by Morehead, Dunlosky and Rawson likewise concluded that research has not established whether writing or typing is better.",
+  "g": "B",
+  "gw": "Two direct replications and a small meta-analysis agree, but all concern short lectures and immediate tests, and samples are modest.",
+  "e": "Small and statistically non-significant differences in later quiz performance.",
+  "n": "It does not show that laptops are harmless in class: distraction by other applications is a separate question.",
+  "m": [
+   "\"Typing notes makes you learn less.\" The original advantage for handwriting was not reproduced.",
+   "Generalising from immediate quizzes after a 15-minute talk to whole courses."
+  ],
+  "u": "Take notes in whichever medium you will actually review, and summarise in your own words; the medium itself matters less than once claimed.",
+  "src": [
+   [
+    "Urry HL, Crittle CS, Floerke VA, Leonard MZ, Perry CS, Akdilek N, et al.",
+    2021,
+    "Don't ditch the laptop just yet: a direct replication of Mueller and Oppenheimer's (2014) study 1 plus mini meta-analyses across similar studies",
+    "Psychological Science 32(3):326-339",
+    "10.1177/0956797620965541"
+   ],
+   [
+    "Morehead K, Dunlosky J, Rawson KA",
+    2019,
+    "How much mightier is the pen than the keyboard for note-taking? A replication and extension of Mueller and Oppenheimer (2014)",
+    "Educational Psychology Review 31:753-780",
+    "10.1007/s10648-019-09468-2"
+   ],
+   [
+    "Mueller PA, Oppenheimer DM",
+    2014,
+    "The pen is mightier than the keyboard: advantages of longhand over laptop note taking",
+    "Psychological Science 25:1159-1168",
+    "10.1177/0956797614524581"
+   ]
+  ],
+  "q": [
+   [
+    "What did the 2021 direct replication find about longhand and laptop note-taking?",
+    "Laptop users still wrote more and more verbatim, but quiz performance did not differ significantly, for facts or concepts."
+   ],
+   [
+    "What separate concern about laptops in class does this not address?",
+    "Distraction from other applications."
+   ]
+  ],
+  "pr": {
+   "q": "In direct replications, how did handwritten notes compare with typed notes on later quizzes?",
+   "o": [
+    "Typed notes clearly better",
+    "Small, non-significant differences",
+    "Handwritten notes clearly better"
+   ],
+   "k": 1,
+   "ord": false,
+   "x": "Small and non-significant differences; the 2014 advantage did not hold up."
+  }
+ },
+ {
+  "id": "hindsight-bias",
+  "a": "think",
+  "s": "Judgement and decisions",
+  "t": "Hindsight bias: I knew it all along",
+  "c": "Once people know how something turned out, they judge that outcome as having been more predictable than they would have beforehand; across 95 studies the effect averages d = 0.39.",
+  "f": "A meta-analysis of 95 studies (83 published, 12 unpublished) coded 252 effect sizes for hindsight bias, the tendency to see outcomes as more foreseeable after learning them. The overall mean effect was d = 0.39 (95% CI 0.36 to 0.42). Effects were larger for objective probability estimates than for subjective ones, manipulations designed to increase the bias did increase it, and manipulations designed to reduce it did not produce smaller effects. An earlier meta-analysis of 122 studies had found a smaller effect (r = 0.17) that shrank when people were familiar with the task.",
+  "g": "A",
+  "gw": "Two meta-analyses covering well over a hundred studies agree that the bias is real and moderate.",
+  "e": "Moderate: d = 0.39 on average.",
+  "es": {
+   "k": "d",
+   "v": 0.39
+  },
+  "n": "It does not show that every judgement made after the fact is biased, or how much hindsight distorts real decisions such as court verdicts.",
+  "m": [
+   "\"It was obvious.\" Outcomes feel more predictable afterwards than they were.",
+   "Assuming that warning people about the bias removes it; attempts to reduce it did not reliably work."
+  ],
+  "u": "Before judging a decision by its outcome, write down what was knowable at the time. Keep a record of your own predictions so hindsight cannot rewrite them.",
+  "src": [
+   [
+    "Guilbault RL, Bryant FB, Brockway JH, Posavac EJ",
+    2004,
+    "A meta-analysis of research on hindsight bias",
+    "Basic and Applied Social Psychology 26(2-3):103-117",
+    "10.1080/01973533.2004.9646399"
+   ],
+   [
+    "Christensen-Szalanski JJJ, Willham CF",
+    1991,
+    "The hindsight bias: a meta-analysis",
+    "Organizational Behavior and Human Decision Processes 48:147-168",
+    "10.1016/0749-5978(91)90010-Q"
+   ]
+  ],
+  "q": [
+   [
+    "How large is hindsight bias on average across 95 studies?",
+    "d = 0.39 (95% CI 0.36 to 0.42)."
+   ],
+   [
+    "Did manipulations designed to reduce hindsight bias work?",
+    "No; they did not produce reliably smaller effects."
+   ]
+  ],
+  "pr": {
+   "q": "Across 95 studies, how large is hindsight bias on average?",
+   "o": [
+    "d about 0.05",
+    "d about 0.39",
+    "d about 1.2"
+   ],
+   "k": 1,
+   "ord": true,
+   "x": "d = 0.39, a moderate effect."
+  }
+ },
+ {
+  "id": "neuromyths",
+  "a": "think",
+  "s": "Learning",
+  "t": "Neuromyths are common among teachers",
+  "c": "In a survey of teachers interested in brain science, they endorsed on average about half of common myths about the brain and learning, and knowing more about the brain did not protect them.",
+  "f": "Researchers surveyed 242 primary and secondary school teachers in the UK and the Netherlands who were interested in the neuroscience of learning, using 32 statements of which 15 were neuromyths. On average the teachers believed 49% of the neuromyths, particularly those tied to commercial educational programmes, while answering about 70% of general-knowledge statements correctly. Greater general knowledge about the brain predicted more, not less, belief in neuromyths. In the UK sample, 93% agreed that individuals learn better when they receive information in their preferred learning style.",
+  "g": "B",
+  "gw": "A survey of self-selected teachers in two countries; later surveys elsewhere report similarly high prevalence, but samples are not representative.",
+  "e": "About half of the myths were endorsed on average.",
+  "n": "It does not show how much these beliefs change teaching or harm pupils.",
+  "m": [
+   "\"Teachers who read about the brain are immune.\" More general knowledge went with more myth belief.",
+   "Treating a popular brain-based programme as evidence-based because it uses neuroscience vocabulary."
+  ],
+  "u": "Be wary of educational claims that lean on brain language; ask for evidence from learning outcomes, not from brain scans.",
+  "src": [
+   [
+    "Dekker S, Lee NC, Howard-Jones P, Jolles J",
+    2012,
+    "Neuromyths in education: prevalence and predictors of misconceptions among teachers",
+    "Frontiers in Psychology 3:429",
+    "10.3389/fpsyg.2012.00429"
+   ]
+  ],
+  "q": [
+   [
+    "What share of neuromyths did teachers endorse on average in Dekker and colleagues' survey?",
+    "About 49%."
+   ],
+   [
+    "Did greater general knowledge of the brain protect against neuromyths?",
+    "No; it predicted more belief in neuromyths."
+   ]
+  ],
+  "pr": {
+   "q": "Teachers interested in brain science were shown common neuromyths. On average, how many did they endorse?",
+   "o": [
+    "About a tenth",
+    "About half",
+    "Nearly all"
+   ],
+   "k": 1,
+   "ord": true,
+   "x": "About half, and knowing more about the brain did not protect them."
+  }
+ },
+ {
+  "id": "education-iq",
+  "a": "people",
+  "s": "Personality and intelligence",
+  "t": "Education raises intelligence test scores",
+  "c": "Quasi-experimental studies covering more than 600,000 people indicate that each additional year of education raises IQ scores by about 1 to 5 points, with effects that persist into old age.",
+  "f": "A meta-analysis pooled 142 effect sizes from 42 datasets using designs that get closer to cause than simple correlation: comparisons controlling for earlier intelligence, natural experiments from changes in compulsory schooling laws, and comparisons based on school-entry age cut-offs. Every design showed benefits, of about 1, 2 and 5 IQ points per extra year depending on the design. Effects appeared even in people tested in their 70s and 80s, and the authors called education the most consistent, robust and durable method yet identified for raising intelligence.",
+  "g": "B",
+  "gw": "Several quasi-experimental designs converge, but none is a randomised trial, and estimates differ by design.",
+  "e": "About 1 to 5 IQ points per additional year of education.",
+  "n": "It does not show which part of schooling causes the gain, whether it reflects general reasoning or test-specific skills, or that the gain is the same at every level of education.",
+  "m": [
+   "\"IQ is fixed by genes, so school cannot change it.\" The quasi-experimental evidence says otherwise.",
+   "\"Each year of school adds 5 IQ points.\" Estimates range from about 1 to 5 depending on the design."
+  ],
+  "u": "Treat education as one of the few levers with good evidence for raising measured cognitive ability, for yourself and in policy debates.",
+  "src": [
+   [
+    "Ritchie SJ, Tucker-Drob EM",
+    2018,
+    "How much does education improve intelligence? A meta-analysis",
+    "Psychological Science 29(8):1358-1369",
+    "10.1177/0956797618774253"
+   ]
+  ],
+  "q": [
+   [
+    "How much does an additional year of education raise IQ scores, according to Ritchie and Tucker-Drob?",
+    "About 1 to 5 points, depending on the study design."
+   ],
+   [
+    "Why do quasi-experimental designs matter here?",
+    "Because a simple correlation could arise from brighter children staying in school longer; the designs separate the effect of schooling from prior ability."
+   ]
+  ],
+  "pr": {
+   "q": "In quasi-experimental studies, an extra year of education raises IQ scores by about:",
+   "o": [
+    "0 points",
+    "1 to 5 points",
+    "10 to 15 points"
+   ],
+   "k": 1,
+   "ord": true,
+   "x": "About 1 to 5 points, and the gain persists into old age."
+  }
+ },
+ {
+  "id": "flynn-reversal",
+  "a": "people",
+  "s": "Personality and intelligence",
+  "t": "The Flynn effect, and its reversal, come from environment",
+  "c": "In Norway, the 20th-century rise in IQ scores, its turning point and the decline among men born after 1975 all appear within families, between brothers, which points to environmental causes rather than changes in who has children.",
+  "f": "Population IQ scores rose by about 3 points per decade during the 20th century, a trend called the Flynn effect, but some countries have since seen gains stall or reverse. Using register data and military conscription test scores for Norwegian men born from 1962 to 1991, researchers showed that the rise, the turning point and the subsequent decline can all be fully recovered from differences between brothers in the same family. That rules out explanations based on shifts in the composition of parents, such as lower-scoring people having more children or immigration.",
+  "g": "B",
+  "gw": "Very large registry data with a strong within-family design, but limited to men in one country, and the specific environmental causes remain unknown.",
+  "e": "Within-family trends reproduce the full rise and decline in cohort scores.",
+  "n": "It does not identify which environmental factors drove the rise or the decline, and it does not mean people are becoming less capable in every sense.",
+  "m": [
+   "\"Falling IQ shows that less intelligent people are having more children.\" The decline appears between brothers.",
+   "Treating a change in test scores as a change in underlying ability without asking what the tests capture."
+  ],
+  "u": "When you hear a trend in intelligence or test scores explained by genes or demography, ask whether it persists within families.",
+  "src": [
+   [
+    "Bratsberg B, Rogeberg O",
+    2018,
+    "Flynn effect and its reversal are both environmentally caused",
+    "Proceedings of the National Academy of Sciences 115(26):6674-6678",
+    "10.1073/pnas.1718793115"
+   ]
+  ],
+  "q": [
+   [
+    "What did comparing brothers show about Norway's Flynn effect and its reversal?",
+    "Both the rise and the decline appear within families, so they are environmental rather than due to changes in who has children."
+   ],
+   [
+    "About how fast did population IQ scores rise during the 20th century?",
+    "About 3 points per decade."
+   ]
+  ]
+ },
+ {
+  "id": "eyewitness-confidence",
+  "a": "think",
+  "s": "Memory",
+  "t": "When eyewitness confidence can be trusted",
+  "c": "An eyewitness's confidence at the first, properly conducted identification is a strong indicator of accuracy; confidence expressed later, or after a flawed procedure, is not.",
+  "f": "Mistaken eyewitness identifications played a role in over 70% of the more than 300 DNA exonerations in the United States, and the legal system came to treat eyewitness confidence as uninformative. Reviewing mock-crime and police field studies, Wixted and Wells concluded that under pristine conditions, an initial uncontaminated test with a fair lineup containing one suspect, an administrator who does not know who the suspect is, and an immediate confidence statement, confidence and accuracy are strongly related and high-confidence identifications are remarkably accurate. Under non-pristine conditions, such as an unfair lineup, even a high-confidence identification can be unreliable, and confidence inflates with repetition and feedback.",
+  "g": "B",
+  "gw": "A synthesis by former opponents of laboratory and field data; field estimates of accuracy rely on indirect methods.",
+  "e": "Strong relation between initial confidence and accuracy under pristine conditions.",
+  "n": "It does not rescue confident testimony given in court months later, or identifications from biased procedures.",
+  "m": [
+   "\"Eyewitness confidence means nothing.\" At the first fair test it is highly informative.",
+   "Trusting a witness who has grown more certain over time."
+  ],
+  "u": "In any recollection, including your own, weigh the confidence you had at the first recall, not the certainty that grows with retelling.",
+  "src": [
+   [
+    "Wixted JT, Wells GL",
+    2017,
+    "The relationship between eyewitness confidence and identification accuracy: a new synthesis",
+    "Psychological Science in the Public Interest 18(1):10-65",
+    "10.1177/1529100616686966"
+   ]
+  ],
+  "q": [
+   [
+    "Under what conditions is eyewitness confidence a good guide to accuracy?",
+    "At the initial, uncontaminated identification from a fair, double-blind lineup with confidence recorded immediately."
+   ],
+   [
+    "Why is confidence expressed in court weak evidence?",
+    "Confidence can inflate after the initial identification through feedback and repetition."
+   ]
+  ]
+ },
+ {
+  "id": "hot-hand",
+  "a": "revised",
+  "s": "Failed or shrunken findings",
+  "v": "Revised",
+  "x": "think",
+  "t": "The hot hand fallacy may itself be a fallacy",
+  "c": "The classic evidence that basketball players' hot streaks are an illusion relied on a statistic that is biased in short sequences; correcting the bias reverses the original study's conclusion.",
+  "f": "In 1985, Gilovich, Vallone and Tversky compared players' shooting after streaks of hits with their shooting after misses, found no difference, and concluded that belief in a hot hand is a cognitive illusion. Miller and Sanjurjo proved that this standard measure is biased: in finite sequences, the proportion of successes recorded immediately after a streak of successes is expected to fall below the true probability, a streak selection bias that grows with streak length and remains substantial for sequence lengths used in such studies. Correcting for it, they found that the long-standing conclusions of the canonical study are reversed.",
+  "g": "B",
+  "gw": "The statistical bias is mathematically proven; how large and common real hot hands are is still being studied.",
+  "e": "Enough to reverse the conclusion of the canonical study once the bias is corrected.",
+  "n": "It does not show that streaks are large, or that people perceive them accurately; it removes the classic evidence that they do not exist.",
+  "m": [
+   "\"Hot hands are a proven illusion.\" The proof relied on a biased measure.",
+   "\"So every streak is real.\" People may still overreact to streaks."
+  ],
+  "u": "When a famous bias rests on one clever analysis, remember that the analysis itself can be wrong. Check whether a statistic behaves as expected on random data.",
+  "src": [
+   [
+    "Miller JB, Sanjurjo A",
+    2018,
+    "Surprised by the hot hand fallacy? A truth in the law of small numbers",
+    "Econometrica 86(6):2019-2047",
+    "10.3982/ECTA14943"
+   ]
+  ],
+  "q": [
+   [
+    "What is the streak selection bias?",
+    "In finite sequences, the proportion of successes recorded right after a streak of successes is expected to be below the true success rate."
+   ],
+   [
+    "What happened to the canonical hot hand study's conclusion after correcting for the bias?",
+    "It was reversed: the data show evidence of a hot hand."
+   ]
+  ],
+  "pr": {
+   "q": "Flip a fair coin four times, then look at the flips that come right after a head. Averaged over many such sequences, what proportion of those flips are heads?",
+   "o": [
+    "Exactly 50%",
+    "Less than 50%",
+    "More than 50%"
+   ],
+   "k": 1,
+   "ord": false,
+   "x": "Less than 50%: in short sequences this streak selection bias makes randomness look streak-averse."
+  }
+ },
+ {
+  "id": "lie-detection",
+  "a": "people",
+  "s": "Social perception",
+  "t": "People detect lies only slightly better than chance",
+  "c": "Across studies with 24,483 judges, people correctly told lies from truths 54% of the time, barely above the 50% expected by chance.",
+  "f": "A meta-analysis of 206 documents covered studies in which people tried to tell lies from truths in real time, without special aids or training. Average accuracy was 54%: 47% of lies were correctly classified as deceptive and 61% of truths as honest, showing a bias towards believing others. Rates of lie detection varied little from study to study, people were more accurate when they could hear rather than only see the speaker, and the mean discrimination ability corresponded to an effect of about d = 0.40.",
+  "g": "A",
+  "gw": "A very large meta-analysis with remarkably consistent results across studies; most studies used laboratory lies with low stakes.",
+  "e": "Small: 54% accuracy against 50% by chance.",
+  "es": {
+   "k": "d",
+   "v": 0.4
+  },
+  "n": "It does not show that lies can never be detected, for example with evidence or by checking facts; it concerns judging demeanour in real time.",
+  "m": [
+   "\"Liars avoid eye contact, so you can spot them.\" Demeanour-based judgements are barely better than guessing.",
+   "\"I can usually tell when I am being lied to.\" Fewer than half of lies were judged to be lies."
+  ],
+  "u": "Judge claims by checking them against facts and evidence, not by how someone looks while making them.",
+  "src": [
+   [
+    "Bond CF, DePaulo BM",
+    2006,
+    "Accuracy of deception judgments",
+    "Personality and Social Psychology Review 10(3):214-234",
+    "10.1207/s15327957pspr1003_2"
+   ]
+  ],
+  "q": [
+   [
+    "What was the average accuracy of lie-truth judgements across 206 documents?",
+    "54%: 47% of lies and 61% of truths correctly classified."
+   ],
+   [
+    "Were people more accurate judging lies they could hear or only see?",
+    "Lies they could hear."
+   ]
+  ],
+  "pr": {
+   "q": "Across studies with 24,483 judges, how often did people correctly tell lies from truths?",
+   "o": [
+    "50%",
+    "54%",
+    "75%"
+   ],
+   "k": 1,
+   "ord": true,
+   "x": "54%, barely above chance; people were also biased towards believing others."
+  }
+ }
 ]
