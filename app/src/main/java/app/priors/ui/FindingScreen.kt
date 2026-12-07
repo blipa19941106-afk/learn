@@ -83,6 +83,11 @@ fun FindingScreen(id: String) {
     val col = areaColor(f.area, p.dark)
     LaunchedEffect(id) { app.store.markSeen(id) }
     val saved = id in d.saved
+    // A finding with an unanswered prediction stays closed until the guess is made (or skipped), because the
+    // claim and the details would give the answer away. The card stays on screen after guessing to show the result.
+    val showGuess = remember(id) { f.predict != null && id !in d.guesses }
+    var skipped by remember(id) { mutableStateOf(false) }
+    val locked = showGuess && id !in d.guesses && !skipped
     SubScreen(
         app.areaName(f.area) + " · " + f.sub,
         actions = {
@@ -102,9 +107,26 @@ fun FindingScreen(id: String) {
                 }
                 Spacer(Modifier.height(12.dp))
                 Text(f.title, style = t.title, color = p.ink)
-                Spacer(Modifier.height(12.dp))
-                Text(f.claim, style = t.claim, color = p.ink)
+                if (!showGuess) {
+                    Spacer(Modifier.height(12.dp))
+                    Text(f.claim, style = t.claim, color = p.ink)
+                }
             }
+        }
+        if (showGuess) item {
+            Spacer(Modifier.height(14.dp))
+            GuessCard(f, "Before you read: guess", onRead = null, onNext = null)
+            if (locked) {
+                Text(
+                    "Skip the guess and read",
+                    style = t.ui, color = p.muted,
+                    modifier = Modifier.padding(horizontal = 20.dp, vertical = 6.dp).clickable { skipped = true }.padding(vertical = 8.dp),
+                )
+            }
+        }
+        if (locked) return@SubScreen
+        if (showGuess) item {
+            Text(f.claim, style = t.claim, color = p.ink, modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 18.dp))
         }
         item {
             val gc = gradeColor(f.grade)
@@ -121,10 +143,6 @@ fun FindingScreen(id: String) {
                     Text(f.gradeWhy, style = t.uiS, color = p.muted)
                 }
             }
-        }
-        if (f.predict != null && id !in d.guesses) item {
-            Spacer(Modifier.height(10.dp))
-            GuessCard(f, "Before you read: guess", onRead = null, onNext = null)
         }
         item {
             Heading("What was found", col)

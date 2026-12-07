@@ -10,6 +10,10 @@ finding finding:mammography-screening scroll
 finding-es finding:venting-anger scroll
 review review
 you you
+finding-gate finding:defaults
+practices practices
+practice practice:pc-quit scroll
+concept concept:effect-size
 night
 today-dark today
 finding-dark finding:bmi-mortality scroll

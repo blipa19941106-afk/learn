@@ -131,7 +131,7 @@ fun PathScreen(id: String) {
                 Spacer(Modifier.width(14.dp))
                 Column(Modifier.weight(1f)) {
                     Text(l.title, style = t.titleS, color = p.ink)
-                    Text("${l.minutes} min" + if (l.findings.isNotEmpty()) " · ${l.findings.size} findings" else "", style = t.uiS, color = p.faint)
+                    Text("${l.minutes} min" + if (l.findings.isNotEmpty()) " · ${l.findings.size} finding" + (if (l.findings.size == 1) "" else "s") else "", style = t.uiS, color = p.faint)
                 }
                 Ico(R.drawable.ic_chevron, p.faint, 18.dp)
             }
